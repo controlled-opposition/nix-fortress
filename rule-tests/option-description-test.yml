@@ -1,0 +1,9 @@
+id: option-description
+valid:
+  - 'lib.options.mkOption { type = t; description = "d"; }'
+  - 'lib.options.mkEnableOption "a"'
+invalid:
+  - 'lib.options.mkOption { type = t; }'
+  - 'mkOption { type = t; }'
+  - 'lib.options.mkOption { default.description = 1; }'
+  - 'lib.options.mkOption common'

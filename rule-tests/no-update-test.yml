@@ -1,0 +1,6 @@
+id: no-update
+valid:
+  - 'lib.modules.mkMerge [ a b ]'
+  - 'a ++ b'
+invalid:
+  - 'a // b'

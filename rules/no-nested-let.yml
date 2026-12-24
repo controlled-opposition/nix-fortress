@@ -1,0 +1,9 @@
+id: no-nested-let
+language: nix
+severity: error
+message: Merge or extract this `let`; it is inside another `let`
+rule:
+  kind: let_expression
+  inside:
+    kind: let_expression
+    stopBy: end

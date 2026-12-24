@@ -1,0 +1,6 @@
+id: no-with
+language: nix
+severity: error
+message: Avoid `with`; name the source of every value
+rule:
+  kind: with_expression

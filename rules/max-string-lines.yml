@@ -1,0 +1,9 @@
+id: max-string-lines
+language: nix
+severity: error
+message: Multiline string exceeds 20 lines; move it to its own file
+rule:
+  any:
+    - kind: indented_string_expression
+    - kind: string_expression
+  regex: '(?:[^\n]*\n){21}'

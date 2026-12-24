@@ -1,0 +1,5 @@
+id: no-with
+valid:
+  - '{ a = lib.id 1; }'
+invalid:
+  - 'with lib; id 1'

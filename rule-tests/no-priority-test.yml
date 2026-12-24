@@ -1,0 +1,6 @@
+id: no-priority
+valid:
+  - 'lib.modules.mkDefault 1'
+invalid:
+  - 'lib.modules.mkForce 1'
+  - 'lib.modules.mkOverride 10 1'

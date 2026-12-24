@@ -1,0 +1,9 @@
+id: no-update
+language: nix
+severity: error
+message: Avoid `//`, which silently overwrites keys; use one attrset or `lib.modules.mkMerge`
+rule:
+  kind: binary_expression
+  has:
+    field: operator
+    regex: ^//$

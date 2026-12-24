@@ -1,0 +1,19 @@
+id: max-function-depth
+language: nix
+severity: error
+message: Function is nested more than two deep; extract it
+utils:
+  function:
+    kind: function_expression
+    not:
+      inside:
+        kind: function_expression
+        field: body
+rule:
+  matches: function
+  inside:
+    stopBy: end
+    matches: function
+    inside:
+      stopBy: end
+      matches: function

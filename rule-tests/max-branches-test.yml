@@ -1,0 +1,11 @@
+id: max-branches
+valid:
+  - 'lib.modules.mkIf a { }'
+  - 'a && b'
+  - '{ a = b or c; }'
+invalid:
+  - 'if a then (if b then 1 else 2) else 3'
+  - 'a && b && c'
+  - '{ a = lib.lists.optional b c; d = lib.modules.mkIf e f; }'
+  - 'lib.modules.mkIf (a || b) { }'
+  - '{ a.b = { c = x && y; }; d = [ { e = x || y; } ]; }'

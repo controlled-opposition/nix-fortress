@@ -1,0 +1,5 @@
+id: no-if
+valid:
+  - 'lib.modules.mkIf a { }'
+invalid:
+  - 'if a then 1 else 2'

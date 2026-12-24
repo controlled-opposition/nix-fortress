@@ -1,0 +1,7 @@
+id: no-shell
+valid:
+  - '{ home.file.a.text = "a"; }'
+invalid:
+  - '{ home.activation.a = b; }'
+  - 'pkgs.writeShellApplication { }'
+  - 'pkgs.runCommand "a" { } "b"'

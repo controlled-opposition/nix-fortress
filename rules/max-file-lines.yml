@@ -1,0 +1,7 @@
+id: max-file-lines
+language: nix
+severity: error
+message: File exceeds 100 lines; split it
+rule:
+  kind: source_code
+  regex: '(?:[^\n]*\n){100}[^\n]'

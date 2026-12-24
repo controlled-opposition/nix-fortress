@@ -1,0 +1,9 @@
+id: no-shell
+language: nix
+severity: error
+message: Keep modules free of shell; use Home Manager options
+files:
+  - modules/**
+rule:
+  kind: identifier
+  regex: ^(activation|runCommand.*|writeShell.*|writeScript.*)$

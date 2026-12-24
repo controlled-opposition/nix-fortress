@@ -1,0 +1,20 @@
+id: option-type
+language: nix
+severity: error
+message: Declare `type` directly in every `mkOption`
+rule:
+  kind: apply_expression
+  all:
+    - has:
+        field: function
+        regex: (^|\.)mkOption$
+    - not:
+        has:
+          field: argument
+          has:
+            kind: binding_set
+            has:
+              kind: binding
+              has:
+                field: attrpath
+                regex: ^type$

@@ -1,0 +1,6 @@
+id: no-if
+language: nix
+severity: error
+message: Avoid `if`; guard the whole module with one `lib.modules.mkIf`
+rule:
+  kind: if_expression

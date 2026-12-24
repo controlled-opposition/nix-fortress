@@ -1,0 +1,6 @@
+id: no-rec
+language: nix
+severity: error
+message: Avoid `rec`; use `let` bindings
+rule:
+  kind: rec_attrset_expression

@@ -1,0 +1,6 @@
+id: max-function-depth
+valid:
+  - '{ lib }: map (a: b: a) [ ]'
+  - 'a: b: c: d: a'
+invalid:
+  - '{ lib }: map (a: map (b: b) [ ]) [ ]'

@@ -1,0 +1,7 @@
+id: no-priority
+language: nix
+severity: error
+message: Leave option priority to the consumer
+rule:
+  kind: identifier
+  regex: ^(mkForce|mkOverride)$

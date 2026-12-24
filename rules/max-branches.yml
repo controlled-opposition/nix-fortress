@@ -1,0 +1,34 @@
+id: max-branches
+language: nix
+severity: error
+message: Only one branch is allowed per file; split the file
+utils:
+  branch:
+    any:
+      - kind: if_expression
+      - kind: identifier
+        regex: ^(mkIf|optional|optionals|optionalAttrs|optionalString)$
+      - kind: binary_expression
+        has:
+          field: operator
+          regex: ^(&&|\|\|)$
+  contains-branch:
+    any:
+      - matches: branch
+      - has:
+          stopBy: end
+          matches: branch
+rule:
+  matches: branch
+  any:
+    - inside:
+        stopBy: end
+        matches: branch
+    - follows:
+        stopBy: end
+        matches: contains-branch
+    - inside:
+        stopBy: end
+        follows:
+          stopBy: end
+          matches: contains-branch

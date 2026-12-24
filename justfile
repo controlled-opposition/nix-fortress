@@ -28,9 +28,9 @@ flatness:
 fix: fetch && fmt
     nib check --eval --fix {{ nib_paths }}
 
-# Build the module test
+# Build the module tests
 test:
-    nix build ./dev#checks.x86_64-linux.module --no-link --print-build-logs
+    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig --no-link --print-build-logs
 
 # Run lint and all flake checks
 check: lint
@@ -39,6 +39,10 @@ check: lint
 # Update dev inputs, or only the named ones
 update *inputs:
     nix flake update --flake ./dev {{ inputs }}
+
+# Update mastercomfig's version, hashes and module levels
+update-mastercomfig:
+    update-mastercomfig
 
 [private]
 fetch:

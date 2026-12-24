@@ -1,0 +1,336 @@
+{
+  "preset": [
+    "destitute",
+    "low",
+    "medium",
+    "high",
+    "ultra",
+    "custom"
+  ],
+  "packet_rate": [
+    "congestion",
+    "standard",
+    "max"
+  ],
+  "snapshot_buffer": [
+    "auto",
+    "x2",
+    "x1",
+    "off",
+    "custom",
+    "anim"
+  ],
+  "packet_size": [
+    "small",
+    "conservative",
+    "large"
+  ],
+  "bandwidth": [
+    "128Kbps",
+    "192Kbps",
+    "384Kbps",
+    "512Kbps",
+    "762Kbps",
+    "1.0Mbps",
+    "1.5Mbps",
+    "2.0Mbps",
+    "2.5Mbps",
+    "3.0Mbps",
+    "4.0Mbps",
+    "6.0Mbps"
+  ],
+  "download": [
+    "custom",
+    "all",
+    "nosounds",
+    "mapsonly",
+    "nothing"
+  ],
+  "party_mode": [
+    "open",
+    "request",
+    "invite"
+  ],
+  "lod": [
+    "low",
+    "medium",
+    "high",
+    "ultra"
+  ],
+  "lighting": [
+    "very_low",
+    "low",
+    "medium",
+    "high",
+    "ultra"
+  ],
+  "shading": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "phong": [
+    "off",
+    "on",
+    "rim"
+  ],
+  "shadows": [
+    "off",
+    "low",
+    "medium",
+    "high",
+    "ultra"
+  ],
+  "flashlight": [
+    "off",
+    "on"
+  ],
+  "effects": [
+    "very_low",
+    "low",
+    "medium",
+    "high",
+    "ultra"
+  ],
+  "tracers": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "water": [
+    "very_low",
+    "low",
+    "medium",
+    "high",
+    "ultra"
+  ],
+  "post_processing": [
+    "off",
+    "low",
+    "default",
+    "calm",
+    "vivid",
+    "washed",
+    "dreamy"
+  ],
+  "color_filter": [
+    "off",
+    "grayscale",
+    "desaturated",
+    "warm",
+    "cool"
+  ],
+  "pyrovision": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "romevision": [
+    "off",
+    "on"
+  ],
+  "motion_blur": [
+    "off",
+    "low",
+    "high"
+  ],
+  "anti_aliasing": [
+    "off",
+    "msaa_2x",
+    "msaa_4x",
+    "msaa_8x"
+  ],
+  "characters": [
+    "very_low",
+    "low",
+    "medium",
+    "high"
+  ],
+  "decals": [
+    "off",
+    "low",
+    "medium",
+    "high",
+    "ultra"
+  ],
+  "decals_models": [
+    "off",
+    "low",
+    "medium",
+    "high"
+  ],
+  "decals_art": [
+    "off",
+    "on"
+  ],
+  "sprays": [
+    "off",
+    "on",
+    "keep"
+  ],
+  "sillygibs": [
+    "auto",
+    "off",
+    "on"
+  ],
+  "gibs": [
+    "off",
+    "low",
+    "high"
+  ],
+  "props": [
+    "low",
+    "high",
+    "ultra"
+  ],
+  "ragdolls": [
+    "off",
+    "medium",
+    "high"
+  ],
+  "3dsky": [
+    "off",
+    "on"
+  ],
+  "jigglebones": [
+    "off",
+    "on",
+    "force_on"
+  ],
+  "sheens_speed": [
+    "off",
+    "slow",
+    "medium",
+    "fast"
+  ],
+  "sheens_tint": [
+    "low",
+    "medium",
+    "high",
+    "full"
+  ],
+  "texture_quality": [
+    "low",
+    "medium",
+    "high",
+    "very_high",
+    "ultra"
+  ],
+  "texture_filter": [
+    "blocky",
+    "trilinear",
+    "aniso2x",
+    "aniso4x",
+    "aniso8x",
+    "aniso16x"
+  ],
+  "ropes": [
+    "off",
+    "low",
+    "high",
+    "ultra"
+  ],
+  "fpscap": [
+    "powersaver",
+    "30",
+    "60",
+    "75",
+    "120",
+    "144",
+    "160",
+    "165",
+    "180",
+    "200",
+    "240",
+    "300",
+    "360",
+    "400",
+    "1000",
+    "unlimited"
+  ],
+  "vsync": [
+    "off",
+    "on"
+  ],
+  "hud_player_model": [
+    "off",
+    "on"
+  ],
+  "hud_server_text": [
+    "off",
+    "on"
+  ],
+  "hud_panels": [
+    "off",
+    "low",
+    "high"
+  ],
+  "hud_avatars": [
+    "off",
+    "everyone",
+    "friends"
+  ],
+  "match_hud": [
+    "off",
+    "on"
+  ],
+  "dynamic_background": [
+    "off",
+    "dustbowl"
+  ],
+  "htmlmotd": [
+    "off",
+    "on"
+  ],
+  "messages": [
+    "off",
+    "hide",
+    "on"
+  ],
+  "killfeed": [
+    "off",
+    "on"
+  ],
+  "killstreaks": [
+    "off",
+    "low",
+    "high"
+  ],
+  "hud_contracts": [
+    "custom",
+    "hide",
+    "all",
+    "active"
+  ],
+  "hud_achievement": [
+    "off",
+    "on"
+  ],
+  "console": [
+    "off",
+    "on"
+  ],
+  "outlines": [
+    "off",
+    "low",
+    "medium",
+    "high",
+    "ultra"
+  ],
+  "sound": [
+    "low",
+    "medium",
+    "high",
+    "very_high",
+    "ultra"
+  ],
+  "voice_chat": [
+    "off",
+    "hidden",
+    "on"
+  ],
+  "logo": [
+    "off",
+    "on"
+  ]
+}

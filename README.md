@@ -29,6 +29,22 @@ Then import the module in your Home Manager configuration:
 
 See [`modules/home.nix`](./modules/home.nix) for all options.
 
+### mastercomfig
+
+```nix
+programs.tf2 = {
+  mastercomfig = {
+    enable = true;
+    preset = "high";
+    addons = [ "flat-mouse" ];
+    modules.gibs = "off";
+  };
+  cfg."overrides/autoexec" = "fov_desired 90";
+};
+```
+
+Presets, addons and module levels are checked when you rebuild. Your own `autoexec` and class configs need the `overrides/` prefix. If you have a `tf/custom/comfig-custom` folder from the mastercomfig app, delete its `cfg/app/addons.cfg`, which would take priority over `addons`. See [`modules/mastercomfig/options.nix`](./modules/mastercomfig/options.nix) for all options.
+
 ## Development
 
 The root flake has no inputs. Development dependencies live in [`dev/`](./dev/flake.nix):

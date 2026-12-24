@@ -15,4 +15,14 @@
     ];
     text = builtins.readFile ./flatness.sh;
   };
+
+  update-mastercomfig = pkgs.writeShellApplication {
+    name = "update-mastercomfig";
+    runtimeInputs = [
+      pkgs.curl
+      pkgs.gnugrep
+      pkgs.jq
+    ];
+    text = builtins.readFile ./update-mastercomfig.sh;
+  };
 }

@@ -27,28 +27,35 @@
       pkgs = nixpkgs.legacyPackages.${system};
       formatter = pkgs.nixfmt-tree;
       nibPackage = nib.packages.${system}.default;
-      lintTools = import ./lint-tools.nix {
+      tools = import ./tools.nix {
         inherit pkgs;
         nib = nibPackage;
       };
-      home = home-manager.lib.homeManagerConfiguration {
-        inherit pkgs;
-        modules = [
-          nix-fortress.homeModules.default
-          ./test-home.nix
-        ];
+      mkHome =
+        module:
+        home-manager.lib.homeManagerConfiguration {
+          inherit pkgs;
+          modules = [
+            nix-fortress.homeModules.default
+            module
+          ];
+        };
+      homeConfigurations = {
+        test = mkHome ./test-home.nix;
+        mastercomfig = mkHome ./mastercomfig-home.nix;
       };
     in
     {
-      homeConfigurations.test = home;
+      inherit homeConfigurations;
 
       formatter.${system} = formatter;
 
       devShells.${system}.default = pkgs.mkShellNoCC {
         packages = [
           formatter
-          lintTools.flatness
-          lintTools.strict-nib
+          tools.flatness
+          tools.strict-nib
+          tools.update-mastercomfig
           nibPackage
           pkgs.ast-grep
           pkgs.just
@@ -57,15 +64,23 @@
       };
 
       checks.${system} = {
-        module = import ./module-test.nix { inherit pkgs home; };
+        module = import ./module-test.nix {
+          inherit pkgs;
+          home = homeConfigurations.test;
+        };
 
-        lint = pkgs.runCommand "check-lint" { nativeBuildInputs = [ lintTools.strict-nib ]; } ''
+        mastercomfig = import ./mastercomfig-test.nix {
+          inherit pkgs;
+          home = homeConfigurations.mastercomfig;
+        };
+
+        lint = pkgs.runCommand "check-lint" { nativeBuildInputs = [ tools.strict-nib ]; } ''
           cd ${nix-fortress}
           NIB_EVAL=0 strict-nib --config .nib.toml .
           touch $out
         '';
 
-        flatness = pkgs.runCommand "check-flatness" { nativeBuildInputs = [ lintTools.flatness ]; } ''
+        flatness = pkgs.runCommand "check-flatness" { nativeBuildInputs = [ tools.flatness ]; } ''
           cd ${nix-fortress}
           flatness
           touch $out

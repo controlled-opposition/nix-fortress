@@ -1,0 +1,17 @@
+{
+  "version": "9.100.1",
+  "hashes": {
+    "addon-flat-mouse": "sha256-mQkpxHNn2Z+riys7s0pbBViJHkQnUcnk0r2vo8QVG60=",
+    "addon-lowmem": "sha256-qTSFcyNdps6PRYNtqkvtNeJY2HwGEsbd89yfp4UCc/c=",
+    "addon-no-footsteps": "sha256-7WIWwV2PnwRM79I7vOdfRggQi/NUS+6GHkAAyo8ap2I=",
+    "addon-no-pyroland": "sha256-oWI71JZnRs+w29IjrIgDl6xqtMvejlKS+ZuVpIYI97U=",
+    "addon-no-soundscapes": "sha256-3+Hak/a9Cccd8Vkum7M7BEwHa4oz+rNw+OaSja2+RNk=",
+    "addon-no-tutorial": "sha256-QsMVR1JgBxvrz6L4zb+/rMVV1wjySUc8vbj99UPM6sM=",
+    "addon-null-canceling-movement": "sha256-B3pHn80lMRN4q5hF/JSAdzDLTnyh7MNbYzMURrYmXxU=",
+    "addon-override-1": "sha256-xLx75WJs3SSPtoH8Qbb+TapHdEEhNsGwqUPUoHcbQYM=",
+    "addon-override-2": "sha256-VN5mdl97LGkCAm8mY3DJMsh9AdV+PZqsl9LqCtARqSg=",
+    "addon-override-3": "sha256-lqeoqowZcDAawUEfalNwYrnxJriLVkzSNLVgz6Jb25I=",
+    "addon-transparent-viewmodels": "sha256-nsUBSsGHXM+xwecixZvhisbifLqkqSyF7kIkJFmq6ow=",
+    "base": "sha256-zavIJRhkoasu9/f/7RtE9SgQlW5HbWIYO41+PpYNhlA="
+  }
+}

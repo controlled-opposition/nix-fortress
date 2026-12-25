@@ -17,6 +17,7 @@ let
 in
 {
   imports = [
+    ./hud
     ./mastercomfig
     ./settings
     ./sounds

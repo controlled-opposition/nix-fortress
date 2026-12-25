@@ -7,6 +7,8 @@ pkgs.runCommand "module-test" { } ''
   grep -qx vpk '# spaced mod.vpk'
   grep -qx scheme test-hud/resource/clientscheme.res
 
+  grep -qx unlisted 'unlisted hud/info.vdf'
+
   test ! -L test-hud
   test ! -L test-hud/resource
 

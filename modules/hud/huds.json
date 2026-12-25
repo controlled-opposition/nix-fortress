@@ -1,0 +1,1930 @@
+{
+  "1-shot": {
+    "directory": ".",
+    "folder": "1-shot",
+    "hash": "sha256-7DuDRZwTu1Ck/LgzvP2kDpx3WnA1B9VvnTzH9V/vikg=",
+    "owner": "TF2HUDsArchive",
+    "repo": "1-Shot-Hud",
+    "rev": "b643330e09748a1224cdc80aa9208651e99f0a6a"
+  },
+  "512561891": {
+    "directory": ".",
+    "folder": "512561891",
+    "hash": "sha256-dBxPuoudWOtuHgUEGM0b/DbSeGjbuQHrVwqgn8Jtui4=",
+    "owner": "tekunotri",
+    "repo": "512561891",
+    "rev": "a6579eb01eda1d32e7922f5af37912ee9dde8399"
+  },
+  "7hud": {
+    "directory": ".",
+    "folder": "7hud",
+    "hash": "sha256-u686/no2tI6P/RTUQgTzCLyFNh4Lrg3QJJoqLbyjKIE=",
+    "owner": "Sevin7",
+    "repo": "7hud",
+    "rev": "75daba995a8253d39926ec324e9f26709b27b8b6"
+  },
+  "ace-hud": {
+    "directory": ".",
+    "folder": "ace-hud",
+    "hash": "sha256-mdA6nvecznvg38uAo9JmnennHcrff8EFAKET0WhUGCw=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Ace-Hud",
+    "rev": "de504c3ee4a64e827ce8942e39b68cb37747ab76"
+  },
+  "ahud": {
+    "directory": ".",
+    "folder": "ahud",
+    "hash": "sha256-VmUVwUzjH5j8buMuGbExWlCKpSKKfLpcZ6676t4OsyA=",
+    "owner": "n0kk",
+    "repo": "ahud",
+    "rev": "419f0b4bcfd5c086d35525ec24558b6bdb01f587"
+  },
+  "ahud-cc": {
+    "directory": ".",
+    "folder": "ahud-cc",
+    "hash": "sha256-XC8jjOYsg45mXNNjePvpxgK2x+tmQFQMA0i2yppl57A=",
+    "owner": "jakadak",
+    "repo": "ahud-cc",
+    "rev": "446614b37d27c8b2605a256a6f85d8e193e90813"
+  },
+  "ahud-m0rehud": {
+    "directory": ".",
+    "folder": "ahud-m0rehud",
+    "hash": "sha256-j7Re7kyJQvnl1vonFCbLtwwEe9+tFYbni8txf76RTWc=",
+    "owner": "TF2HUDsArchive",
+    "repo": "ahud-m0rehud",
+    "rev": "bf84a59a59b5974c28ee2d9a0880d7639848c97f"
+  },
+  "aminhud": {
+    "directory": ".",
+    "folder": "aminhud",
+    "hash": "sha256-qqp4wK5n5Q+cTNaTV1E+heEp0FbmRwRUBPQT5glut/M=",
+    "owner": "aminium69",
+    "repo": "AminHUD-BETA",
+    "rev": "45a46f22e3ff7a30bec5d07116dd5243d8f5cf35"
+  },
+  "ants-hud": {
+    "directory": ".",
+    "folder": "ants-hud",
+    "hash": "sha256-gu7qvW3jjFIfPF2+mWISl9fmQ5KOxiZHQ7PLTd5NrX0=",
+    "owner": "AsianAntwan",
+    "repo": "AntsHUD",
+    "rev": "ed6cb37bf0c6c66e4f0e959a23f4c586a08350d0"
+  },
+  "astro-hud": {
+    "directory": ".",
+    "folder": "astro-hud",
+    "hash": "sha256-Ei5CUsonmn9L7izT69Q5trioVY3JxqZjtzocc6WJECs=",
+    "owner": "wat-the-fricc",
+    "repo": "astrohud",
+    "rev": "0aae4c8903a01d1051e9c2e22c8d3a24db6221cc"
+  },
+  "bania-hud": {
+    "directory": ".",
+    "folder": "bania-hud",
+    "hash": "sha256-qNRL3yXNXm7o/eff2sH3Q8HFXxSMK2aawD4/KYCrbAI=",
+    "owner": "HUBM3N",
+    "repo": "Bania-Hud",
+    "rev": "6b5e53b451b02348c1bdbd6d00b00537eaeb8738"
+  },
+  "bast-hud": {
+    "directory": ".",
+    "folder": "bast-hud",
+    "hash": "sha256-MN8Nq7Z1P70MnWSE99bK1lPmEBBZRrjZ9yeAM9o6NV4=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Bast-Hud",
+    "rev": "27ca9594f0bf702a4a474895b66007720fc04b71"
+  },
+  "baz-hud": {
+    "directory": ".",
+    "folder": "baz-hud",
+    "hash": "sha256-lQkpjs3FhBx/GI9F2c8Af1IhuMOpTVF2VQEd5knQycA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Baz-Hud",
+    "rev": "4e5251d92d733cc1d3414dffcc075cf4216bb42c"
+  },
+  "bear-hud": {
+    "directory": ".",
+    "folder": "bear-hud",
+    "hash": "sha256-MiUHr5zyUiqrOA/QwzzARXqu6s3EmjEinvMnjiJHK1E=",
+    "owner": "tf2huds",
+    "repo": "bearhud",
+    "rev": "c8b7a4b3c67eae4279c79902158bbcd0a60688ed"
+  },
+  "berryhud": {
+    "directory": ".",
+    "folder": "berryhud",
+    "hash": "sha256-ebDowaQIS/Eic/Y7MU3WJAKgJostQts8t10f/qjaGpU=",
+    "owner": "hexereii",
+    "repo": "BerryHUD",
+    "rev": "97903dd6de4aa1fbbc834a5f48c37a975c24c020"
+  },
+  "biscotti-hud": {
+    "directory": ".",
+    "folder": "biscotti-hud",
+    "hash": "sha256-xo75TROLEylTjoCsD0BiqwrO3ZZIlQzapkSrcym47Qs=",
+    "owner": "MedicodiBiscotti",
+    "repo": "biscottiHUD",
+    "rev": "394bcda789385da99a02e5897ee0fd1a593a8f24"
+  },
+  "black-hud": {
+    "directory": ".",
+    "folder": "black-hud",
+    "hash": "sha256-7wy8iZS4WjM9BIZSwyOjp6W57cbuS1rZvzIw1udA2EU=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Black-Hud",
+    "rev": "270a4cd062af669c662a7f3b0251d2ff1ab79ee4"
+  },
+  "boats-hud": {
+    "directory": ".",
+    "folder": "boats-hud",
+    "hash": "sha256-isA3h5GJ20gDhEEslrZ7gwrSURuRN16LRqoMGwiGIkg=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Boats-Hud",
+    "rev": "92e4c70c86606bbe15d3069989e27d7c958e9e2f"
+  },
+  "bonerjamz-hud": {
+    "directory": ".",
+    "folder": "bonerjamz-hud",
+    "hash": "sha256-QsDSMXE68ueDbIy/G3Q3w8RFIgfq9oeAtORtiJzaLVo=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Bonerjamz-Hud",
+    "rev": "314ac347613942bc25a35610768f6efccef9cc55"
+  },
+  "boredhud": {
+    "directory": ".",
+    "folder": "boredhud",
+    "hash": "sha256-hUg13iELN0ZkVtRamyr0731Ms8W2HNhjz8oKRevCQNQ=",
+    "owner": "TheStaticVoid",
+    "repo": "boredHUD",
+    "rev": "d25719dc58a39b7d632466d43c586b89014c0a41"
+  },
+  "bothud": {
+    "directory": ".",
+    "folder": "bothud",
+    "hash": "sha256-kPvg30Ynthw5rzxstHgcIBFHadcFxic5Y80zDdcymOA=",
+    "owner": "playmoo",
+    "repo": "bothud",
+    "rev": "1a3a642038025c0dd66f739bec09b6aabb0bf0bd"
+  },
+  "broesel-crsp": {
+    "directory": ".",
+    "folder": "broesel-crsp",
+    "hash": "sha256-CwdPagPy7tIvVuh1fM213hQKJ7t4CafIWII9Dwj2IXI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Crsp-Broesel",
+    "rev": "5c7dd16d9979bc367241fd02d7c7c8bc9da1e544"
+  },
+  "broesel-hud": {
+    "directory": ".",
+    "folder": "broesel-hud",
+    "hash": "sha256-u7bdzbA/9+9tOQIN2erGGn+EOXdtJcdmJiydVR1E1W0=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Broesel-Hud",
+    "rev": "6e33915acac30cfe774a78abfd25a879b90bfb6c"
+  },
+  "broesel-old": {
+    "directory": ".",
+    "folder": "broesel-old",
+    "hash": "sha256-wDCmDokzWo83EumDVOFU5GUUHcOiSBeAWKXn1WKoAxw=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Broesel-Old",
+    "rev": "6b6954d8c9ad6c9de2a9b566e0b8bb07c97eef7c"
+  },
+  "broken-hud": {
+    "directory": ".",
+    "folder": "broken-hud",
+    "hash": "sha256-DcXzP+ICr8M70IlmbCqTsUm2z1C2n4dkXVYg+kRw3uo=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Broken-Hud",
+    "rev": "fc809e41991b32ecafa7490801fdc324ca815594"
+  },
+  "budhud": {
+    "directory": ".",
+    "folder": "budhud",
+    "hash": "sha256-nU9BEw3+j6PaW0+puQvxWtLWR0Ew9f9NGI+oui+rVRQ=",
+    "owner": "rbjaxter",
+    "repo": "budhud",
+    "rev": "16f7be2bb4f0dcbe46ec5f444486ab6a6ea4c7e6"
+  },
+  "buudhud": {
+    "directory": ".",
+    "folder": "buudhud",
+    "hash": "sha256-QnQm3aOkngQtHjyNVa1f53iNfCfh5bfMBRwPSqGFS7E=",
+    "owner": "buudtf2",
+    "repo": "buudhud",
+    "rev": "2ea73447b159d1f7e469cd607e11620b24509c2c"
+  },
+  "bw-hex": {
+    "directory": ".",
+    "folder": "bw-hex",
+    "hash": "sha256-O/s4zEQLgXvYLmgnOQYAalqO9ibn/4qFetPgpR7CFt0=",
+    "owner": "TF2HUDsArchive",
+    "repo": "BW-Hud-Hex",
+    "rev": "a593a6a0f451e1ab6a913508e599b2f25049bc51"
+  },
+  "bw-hud": {
+    "directory": ".",
+    "folder": "bw-hud",
+    "hash": "sha256-FD73DUoS61zCt+v2wgq2t9KFPXOSW6Knp7211Qn5D9E=",
+    "owner": "bw-",
+    "repo": "bwhud",
+    "rev": "e36465793d57369a8bd588512ed133245107cda9"
+  },
+  "bx-hud": {
+    "directory": ".",
+    "folder": "bx-hud",
+    "hash": "sha256-hDWBtqTYERM5MmPwyp1iyUjXduhwbWavhJBpKMj6NpI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "BX-Hud",
+    "rev": "e635b80100b6996e24891a268c613332c76cee27"
+  },
+  "bx-m0re": {
+    "directory": ".",
+    "folder": "bx-m0re",
+    "hash": "sha256-NvQvcNDevhnsw1tg+/pF5xe06a2kKZsCo+GyF7NSUbw=",
+    "owner": "TF2HUDsArchive",
+    "repo": "bx-m0rehud",
+    "rev": "9f6a28ed1bda90a07c797437ad3ca378ae300d96"
+  },
+  "candyhud": {
+    "directory": ".",
+    "folder": "candyhud",
+    "hash": "sha256-WdsoxhRrWknh1LGVHlhzny8JTUf/Bj1GG6M6l/kcE0Y=",
+    "owner": "quickkennedy",
+    "repo": "candyhud",
+    "rev": "c5fd838416babb76634527478fcae4e296d64115"
+  },
+  "casmhud": {
+    "directory": ".",
+    "folder": "casmhud",
+    "hash": "sha256-1cP5JI6wedAhN4iyoC1CTyF5sKTROPUokR1Z6euOnRg=",
+    "owner": "Starcasm12",
+    "repo": "CasmHUD",
+    "rev": "a0a6cc3d06be6d84846bba073005214af64ae64f"
+  },
+  "cb-hud": {
+    "directory": ".",
+    "folder": "cb-hud",
+    "hash": "sha256-dRMu8RzUQl066/OPlTV2hxgYNh4E7Sf5er5RHr6yi1k=",
+    "owner": "TF2HUDsArchive",
+    "repo": "CB-Hud",
+    "rev": "f9ca3c6ad87bb12ffa60bf42c9fa2094df22cb1e"
+  },
+  "cbhud-bowswer5": {
+    "directory": ".",
+    "folder": "cbhud-bowswer5",
+    "hash": "sha256-4o4MeguVg1xQIwZBcxp6YRJDq3lEAtH3A2N02pLQFg8=",
+    "owner": "TF2HUDsArchive",
+    "repo": "CBHud-bowswer5",
+    "rev": "0801e92339d9126e0be862f786cd023089279bb5"
+  },
+  "center-hud": {
+    "directory": ".",
+    "folder": "center-hud",
+    "hash": "sha256-/0bkK4U2zoiZeYP3C9B/t2LN5IIhd61Xgcbw3j5G6xQ=",
+    "owner": "RoseyLemonz",
+    "repo": "center-hud",
+    "rev": "a1435b8e5e5930f3d995ee01ced420ac8195c63f"
+  },
+  "centered-mix": {
+    "directory": ".",
+    "folder": "centered-mix",
+    "hash": "sha256-/pg3Mv0mBhextECKLtdzpu2eetaP7MOFRrONSdmRUIU=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Centred-Mix-Hud",
+    "rev": "706a6935a30a613950d32dfa6ba94b867ae8a9fb"
+  },
+  "chievehud": {
+    "directory": ".",
+    "folder": "chievehud",
+    "hash": "sha256-HTlyYgNlz6yYOiOp4TqbxbNS59ioF233v+JIcOShKoY=",
+    "owner": "HSAnoire34",
+    "repo": "ChieveHUD",
+    "rev": "89c56f3b14b8e8891a3c9b2554c9c9c984511c99"
+  },
+  "ciba-hud": {
+    "directory": "cibahud",
+    "folder": "ciba-hud",
+    "hash": "sha256-RVsEkRQm5sl2wGUIeV2CXLcx35RnJQZ41faZN/vti3k=",
+    "owner": "CibaCity",
+    "repo": "cibahud",
+    "rev": "770eb4b0d1996197d2e41a478c2e1d347255ffb1"
+  },
+  "clip-hud": {
+    "directory": ".",
+    "folder": "clip-hud",
+    "hash": "sha256-65HxfLoElwsZ0Qne4HEIz20SOAdZkN49wF+PDkHPgWk=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Clip-Hud",
+    "rev": "f77879deddad8adbae4ca890bce6f374037c3da3"
+  },
+  "colly-hud": {
+    "directory": ".",
+    "folder": "colly-hud",
+    "hash": "sha256-PuhD8Fxu1BbCe/KjeT8yVG37JZPN3SdncJQZncFKF4Q=",
+    "owner": "omnibombulator",
+    "repo": "collyhud",
+    "rev": "1084699a883c75313f4f2a102b8d8058ec472756"
+  },
+  "colourhud": {
+    "directory": ".",
+    "folder": "colourhud",
+    "hash": "sha256-FHw1VI2yCExm4baufjgTkH2rOmEAWj/HqRlkXPnJKcI=",
+    "owner": "mcolour",
+    "repo": "colourhud",
+    "rev": "8ecb5475c998789adb2f1af4f365f435ce19f096"
+  },
+  "comphud": {
+    "directory": ".",
+    "folder": "comphud",
+    "hash": "sha256-lSmDfkDYU1bMLw061MRU6z53tGtY3yieMt28x+AI5xk=",
+    "owner": "JoeShade",
+    "repo": "CompHUD",
+    "rev": "3356e0fc5e9d106a6e63ecae4980ac658618f564"
+  },
+  "consolehud": {
+    "directory": ".",
+    "folder": "consolehud",
+    "hash": "sha256-YiMFJjpby/OTtlw6BioA0pMaxd3AAAO47du8OI7G9Ew=",
+    "owner": "eternights",
+    "repo": "ConsoleHUD.TF2",
+    "rev": "8c7607f03bbb792299c94ae1c8dc12b2897393d6"
+  },
+  "cosmoshud": {
+    "directory": ".",
+    "folder": "cosmoshud",
+    "hash": "sha256-amMZXytyA8GGqLSvEZUbKXcKf0LDDeq5ZwyJT6OYahg=",
+    "owner": "VermilionCosmos",
+    "repo": "CosmosHUD",
+    "rev": "eb51ddd8025a994d8e080c7b05d002f9b6df6305"
+  },
+  "cs-0-5": {
+    "directory": ".",
+    "folder": "cs-0-5",
+    "hash": "sha256-3gLEvs/ia6gxIgs5Pyp1UBi120gzSmUzyu0BEPKIaXc=",
+    "owner": "lavaOnoes",
+    "repo": "cs-0.5",
+    "rev": "6a1ae9585b3fa5bee1836894c8f33dbeba84f4f9"
+  },
+  "cutehud": {
+    "directory": ".",
+    "folder": "cutehud",
+    "hash": "sha256-8xhRFqHvPUQr0VHD9izKfPZF2rZorPCs2UDKc+uqGS0=",
+    "owner": "quickkennedy",
+    "repo": "cutehud",
+    "rev": "f60ce66b54a0f3700238984dd0c31ecdc2c636a2"
+  },
+  "darhud": {
+    "directory": ".",
+    "folder": "darhud",
+    "hash": "sha256-Kkkq91AIgZjrWUz2YvmV32DjqA4OvAPSe2tdjgkgyX0=",
+    "owner": "DarSitam",
+    "repo": "DarHud",
+    "rev": "d1e757027ae8f9ec2d97b5c1b39be55ff40da1f1"
+  },
+  "delihud-neue": {
+    "directory": ".",
+    "folder": "delihud-neue",
+    "hash": "sha256-Wwp/5C/I4vDE7KKv6t0PZF04VcJTntzTbK8fQjuJjGE=",
+    "owner": "delegacz",
+    "repo": "deliHUDNeue",
+    "rev": "97add5b762bf81191d7e07cb45c4172dc169866b"
+  },
+  "denihud": {
+    "directory": ".",
+    "folder": "denihud",
+    "hash": "sha256-BDBKO8PKullBs/zgsTWxsPcimohzsUUKamPMSXDzrfw=",
+    "owner": "deni294",
+    "repo": "DeniHud",
+    "rev": "7cc059987273924da1d7000187861713564176d2"
+  },
+  "digit-hud": {
+    "directory": ".",
+    "folder": "digit-hud",
+    "hash": "sha256-NtKV71BqiurHhtm/rLYjmtG8qex9Qx0bPTnacTtxMek=",
+    "owner": "digitdaily",
+    "repo": "digithud",
+    "rev": "0ca893239213fa34d4952bc58f05ab80e4ab7033"
+  },
+  "dino-hud": {
+    "directory": ".",
+    "folder": "dino-hud",
+    "hash": "sha256-npbGsjNbnw10ZqkbGUY6t0OmsNcLHiiZSdZ4RcFSnPU=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Dino-Hud",
+    "rev": "b129a8765a3f307b8d64c91017201942738a9310"
+  },
+  "dqzhud": {
+    "directory": ".",
+    "folder": "dqzhud",
+    "hash": "sha256-U2bLd8Z4jirntBRPZHdWhjK1wcIgIcki8cgZwaMfYdM=",
+    "owner": "irodionr",
+    "repo": "dqz_hud",
+    "rev": "4ef445c484dcf07ba135edc644dd627b463f7acf"
+  },
+  "dqzhud-2012": {
+    "directory": ".",
+    "folder": "dqzhud-2012",
+    "hash": "sha256-pvZPrhR+eXlJKUCrZoo3DIk9wSjNnR1Noz7uj6amfHo=",
+    "owner": "irodionr",
+    "repo": "dqz_hud",
+    "rev": "a77fd835520e9e403774d42a944b3519d06a36e4"
+  },
+  "dqzhud-2022": {
+    "directory": ".",
+    "folder": "dqzhud-2022",
+    "hash": "sha256-voj+r98wg+27BGrEeaf4SUg/KR8hCmrPTg1bsUduhkE=",
+    "owner": "irodionr",
+    "repo": "dqz_hud",
+    "rev": "d2f5b443a87011dd6fda584c97f601a9162b8aa2"
+  },
+  "egg-hud": {
+    "directory": ".",
+    "folder": "egg-hud",
+    "hash": "sha256-mbpIoO8B7TjqC6S1Nfro6tw08+7T7Wlne33cIeIQgzA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Egg-Hud",
+    "rev": "ca1f7bedd4b305cd68e88b4213f3485a2a92794a"
+  },
+  "ells-hud": {
+    "directory": ".",
+    "folder": "ells-hud",
+    "hash": "sha256-YboF0pse15dOWrzl4za810aVUIGKMI79dQSEi2VJbZs=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Ells-Hud",
+    "rev": "679326a5e0ccd8c6e42cd23f74dbb54505196bab"
+  },
+  "essentialshud": {
+    "directory": ".",
+    "folder": "essentialshud",
+    "hash": "sha256-YomIpxZw7n0i27Rk65kiKhJNyjPrsTjSA0TLDekyXrU=",
+    "owner": "CriticalFlaw",
+    "repo": "EssentialsHUD",
+    "rev": "05ca6d52aa005f7dc143d08775a86eba801aa3cd"
+  },
+  "evans-hud": {
+    "directory": ".",
+    "folder": "evans-hud",
+    "hash": "sha256-VgSUa6S2kXkNC+jJV2ZCURkyTdm1T/iJjx/1OkJQ2go=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Evans-Hud",
+    "rev": "ef21558ff6d094f0e01eb5c40cfef132c5eb46ac"
+  },
+  "eve-plus": {
+    "directory": ".",
+    "folder": "eve-plus",
+    "hash": "sha256-uZnRLtO1o6lwlSwHBgMB1P2sWP7HZ6r6dEdM58quEWk=",
+    "owner": "RoseyLemonz",
+    "repo": "eve-plus",
+    "rev": "2ca73c1227276fa0f6234b0ead9ec4b92ce30d09"
+  },
+  "evolve-hud": {
+    "directory": ".",
+    "folder": "evolve-hud",
+    "hash": "sha256-JqcZCDIqpYWg72/4gTBdrYHXhJx00BBFxrIpj7oIBUs=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Evolve-Hud",
+    "rev": "a82b70e3fc68ae1894b32a1bc5afb307c35d57c4"
+  },
+  "fk-hud": {
+    "directory": ".",
+    "folder": "fk-hud",
+    "hash": "sha256-fYLl5dYc/e5DcFz20BgvZdyUlf7rXkOv+66jkBgfHGk=",
+    "owner": "TF2HUDsArchive",
+    "repo": "FK-Hud",
+    "rev": "3d2e95b40c0fe2aa58e85ee9fd65d0d207368e95"
+  },
+  "flame-hud": {
+    "directory": ".",
+    "folder": "flame-hud",
+    "hash": "sha256-eWBaMg0vIRo44cHCH8JCQ8UtptQ+pdHK8NDvaSM4WP8=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Flame-Hud",
+    "rev": "94fff01603e960a5351aaa99a0133b483e928852"
+  },
+  "flarepunch": {
+    "directory": ".",
+    "folder": "flarepunch",
+    "hash": "sha256-VoGodYCae56eLfEs29gUbd+q2C45ydUJdOFnpv+TGWI=",
+    "owner": "omnibombulator",
+    "repo": "Flarepunch",
+    "rev": "60ad1bb5a87b656acc5269edebcdebffcdf4c5a4"
+  },
+  "flareshui": {
+    "directory": ".",
+    "folder": "flareshui",
+    "hash": "sha256-g4KcFmtxMllhgCvBt6dqVhAWErK+tnLn8Wq5hRKHWLQ=",
+    "owner": "flareshmoney",
+    "repo": "flareshUI-GREEN",
+    "rev": "6dbc5ba90c0f03fe9f2a9216b5f638dec51d7ee9"
+  },
+  "flawhud": {
+    "directory": ".",
+    "folder": "flawhud",
+    "hash": "sha256-Dymzh65XeXR8+VEvcaT0uo3GLAgcsRvhnk/lPCNlaxQ=",
+    "owner": "CriticalFlaw",
+    "repo": "flawhud",
+    "rev": "7bfa393d2a91c83379875fa3d89aec747f246f41"
+  },
+  "flux-hud": {
+    "directory": ".",
+    "folder": "flux-hud",
+    "hash": "sha256-CDrnC7oE9hbqUWraVc8VokY7vrAO3mZE4Iy84RYjghc=",
+    "owner": "fluxxy",
+    "repo": "fluxhud",
+    "rev": "851c4fd5fcc1ba35c71512920b3cc79d526c5ec9"
+  },
+  "franken-hud": {
+    "directory": ".",
+    "folder": "franken-hud",
+    "hash": "sha256-j4FM7J4PtIZ+T8iayYAAZAH2Em/A6uS9CtfUQ6q88kQ=",
+    "owner": "thekins",
+    "repo": "frankenhud",
+    "rev": "3fe67df40fa75772f15cf07f10bbe26b07d34c97"
+  },
+  "funkehud-reloaded": {
+    "directory": ".",
+    "folder": "funkehud-reloaded",
+    "hash": "sha256-mvn9gHXV3feZV5bAmFSk/PpbtHU6bmJ/Eu5sDhkMatg=",
+    "owner": "Malgreen",
+    "repo": "funkehud-reloaded",
+    "rev": "ab524a189e10b101020b556c1070cff383a38be3"
+  },
+  "g-mang-hud": {
+    "directory": ".",
+    "folder": "g-mang-hud",
+    "hash": "sha256-/33vbCTwO2UzY2vkWBAiNwCSscQ5Q8qtHBe+hMO/LvE=",
+    "owner": "TF2HUDsArchive",
+    "repo": "G-Mang-Hud",
+    "rev": "52fe314fdaadd926129fb9f105209d1850c5ea7c"
+  },
+  "g0r3hud": {
+    "directory": ".",
+    "folder": "g0r3hud",
+    "hash": "sha256-ldOfvzYxIlFwm1ZdixuIjLzfnM2YKQIDpNSIJvBmWbo=",
+    "owner": "TF2HUDsArchive",
+    "repo": "g0R3HUD",
+    "rev": "ab0697e9a55043d83b3471c51216ca0a78b774bb"
+  },
+  "garm3n-7mf": {
+    "directory": ".",
+    "folder": "garm3n-7mf",
+    "hash": "sha256-DicyUyiPh0dShuY6EgAE23d1NUwnKXEbkr4/vw8dZPE=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-7MF",
+    "rev": "458657fe37357491731abc4f1f3fa8fe081c563f"
+  },
+  "garm3n-8mg": {
+    "directory": ".",
+    "folder": "garm3n-8mg",
+    "hash": "sha256-C/nweRwLfFscQZBE2a4YmuyA/VeByQyoikkgpaxJy7I=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-8MG",
+    "rev": "d2b19bd2e94205ed40256c4b61e7d9595e798b7b"
+  },
+  "garm3n-fm-ii": {
+    "directory": ".",
+    "folder": "garm3n-fm-ii",
+    "hash": "sha256-df3FTuResu6l8oHCWBTJm0uSJ68Xhl8DcoMFAxC1/VY=",
+    "owner": "tekunotri",
+    "repo": "Garm3n-FM-II",
+    "rev": "d52d5fcc2510a52350add6f6aaeb31a544c5d0ad"
+  },
+  "garm3n-olx": {
+    "directory": ".",
+    "folder": "garm3n-olx",
+    "hash": "sha256-9/43imcaMbmvCuhQ9nbtxrKSwNo2n4g7Fex0K84QCgk=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-OLX",
+    "rev": "3647296e7e596bc29cd830261c8e52b715b4c39a"
+  },
+  "garm3n-q-m": {
+    "directory": ".",
+    "folder": "garm3n-q-m",
+    "hash": "sha256-TwM4c7yz6bRKvpx1Vmz7HztpZeOt1Kfc9JxyO9GwLxk=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-Q-M",
+    "rev": "e258ba8de17d5858614f4e832043f6d6736e9630"
+  },
+  "garm3n-ql": {
+    "directory": ".",
+    "folder": "garm3n-ql",
+    "hash": "sha256-2BckKTXQqTT1fZixYgqOWx8SZYXH1emQn/Ac4XxTfJM=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-QL",
+    "rev": "84aa94ee3ff906598739870649df43bac9dac907"
+  },
+  "garm3n-ql-edit": {
+    "directory": ".",
+    "folder": "garm3n-ql-edit",
+    "hash": "sha256-4PIUCuwje4MsSawBqcB1vMpTDPuHsv1AOUA6lYavfrA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-QL-Edit",
+    "rev": "9f5aeb246267c5c60452214bec9d1ccf8d583a1c"
+  },
+  "garm3n-r-b": {
+    "directory": ".",
+    "folder": "garm3n-r-b",
+    "hash": "sha256-MgkSMrYAAMS5s7oIqtbF6eVkflZ9MMShSh6tQ66HEWs=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-R-B",
+    "rev": "fb229b8dc84b654ecab84d28f65ba18edb205cea"
+  },
+  "garm3n-rex": {
+    "directory": ".",
+    "folder": "garm3n-rex",
+    "hash": "sha256-FFuztxwqJ/r9H/ENbfehtBhWAnKY8jEiBzdvlO6ziUg=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-REX",
+    "rev": "8916266392e7b9a748039fbd1286afd58896039f"
+  },
+  "garm3n-sdx-2013": {
+    "directory": ".",
+    "folder": "garm3n-sdx-2013",
+    "hash": "sha256-7XrEeaarlPQL/fEUyLqD3Q4aleGgBXCELi0WyPHM/9Q=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-SDX-2013",
+    "rev": "e3fc564223bea4c7e585da4783a58e6f6e8256e2"
+  },
+  "garm3n-tanlight": {
+    "directory": ".",
+    "folder": "garm3n-tanlight",
+    "hash": "sha256-SLWZ948FoTO4TX/xwQRX47yO+rRmqJSBoFaSOib4jsQ=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-TanLight",
+    "rev": "7465589785f8b74815942990de1e18e892f6ee7a"
+  },
+  "garm3n-tcf-xl": {
+    "directory": ".",
+    "folder": "garm3n-tcf-xl",
+    "hash": "sha256-j9/NTMfrHQ226EgnLj0ILn0xu7vT5LIBWo36chmcGCw=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-TCF-XL",
+    "rev": "1e6ba14d5cb79ba4aea062086c1fee5c8c48c0ed"
+  },
+  "garm3n-vip-beavern": {
+    "directory": ".",
+    "folder": "garm3n-vip-beavern",
+    "hash": "sha256-wh/ZY+ijJnSSV8GCGpZ18Fl/joit6TwcgSxLLTkVF5A=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-VIP-Beavern",
+    "rev": "759b4c0a14de2b2347f20654a6b2fd6620041552"
+  },
+  "garm3n-vip-garm3n": {
+    "directory": ".",
+    "folder": "garm3n-vip-garm3n",
+    "hash": "sha256-rfk51vIUO8n9850x9kM6fY3pFQDmmOTjtoibFUORbxo=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-VIP-Garm3n",
+    "rev": "66a32786316be26f2a2083bfcb7933fb7e9eab5e"
+  },
+  "garm3n-vip-konr": {
+    "directory": ".",
+    "folder": "garm3n-vip-konr",
+    "hash": "sha256-yis4Mp8bs6m/sVDJBvbnxCkbnPOrPZDRn8legixeAnI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-VIP-Konr",
+    "rev": "cd6e7474e828d3b134142421f2bba231d54d90a7"
+  },
+  "garm3n-vip-quad": {
+    "directory": ".",
+    "folder": "garm3n-vip-quad",
+    "hash": "sha256-d1abmRfMax07Cv+RutyTHZbBNHx12fcLkyxANc+Z60k=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-VIP-Quad",
+    "rev": "a9e4885bae2ea0a3a1b28841ab951ae480832377"
+  },
+  "garm3n-vip-stefan": {
+    "directory": ".",
+    "folder": "garm3n-vip-stefan",
+    "hash": "sha256-0kV8I9jKHeApkp09LkRa6aa2RIs5J5xLu4JIBYCHzh0=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Garm3n-VIP-Stefan",
+    "rev": "68414fbe6c4c0ad16daf0d1a1e503e18c11c6855"
+  },
+  "gear-hud": {
+    "directory": ".",
+    "folder": "gear-hud",
+    "hash": "sha256-qseOHDiu3FTppIEzIl6j/Iby/UZzQEAW158/W18BQwM=",
+    "owner": "TF2HUDsArchive",
+    "repo": "GeaR-Hud",
+    "rev": "2e3370569d44808aaf7714894eaedc98d4eb280f"
+  },
+  "gearhud": {
+    "directory": ".",
+    "folder": "gearhud",
+    "hash": "sha256-RMhZybFfSmhWGM8mlwQA1MYKwokGgBayj8wVapnyOlM=",
+    "owner": "netbookmillionaire",
+    "repo": "gearhud",
+    "rev": "9bde3d4787898ac37049eaca68112a5cd964ef5e"
+  },
+  "goat-hud": {
+    "directory": ".",
+    "folder": "goat-hud",
+    "hash": "sha256-uisVaTivl0jJz9LIrjPYfWwTlZJRwYpucijlY5lAFOk=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Goat-Hud",
+    "rev": "3b2d16b17de39fdfa9969715d6ef12eed097f8f5"
+  },
+  "goog-hud": {
+    "directory": ".",
+    "folder": "goog-hud",
+    "hash": "sha256-Wk+10P4ZN02TDjzdl9MYs5veyClGUvRPVe4PPnY6mSc=",
+    "owner": "GreySux",
+    "repo": "googhud",
+    "rev": "6716b293715ea9c88573f3914edb76d1d02574f5"
+  },
+  "grape-default-hud": {
+    "directory": ".",
+    "folder": "grape-default-hud",
+    "hash": "sha256-Pk08it8KvciuYitIcDEs1QmLkOYjQxZEQjXyGr9byQs=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Grape-Default-Hud",
+    "rev": "0768812a086044ddff3ecb34d4ce7fb8cecab4b8"
+  },
+  "grape-hud": {
+    "directory": ".",
+    "folder": "grape-hud",
+    "hash": "sha256-eohdyqXUhsqNjHtzYF5CDjxTeYqVWqVV73f6hoPjkdY=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Grape-Hud",
+    "rev": "fa2d300cdd402a979d30f911becde90d6f7f9f50"
+  },
+  "grape-knm0re": {
+    "directory": ".",
+    "folder": "grape-knm0re",
+    "hash": "sha256-NWOsEWyzTQVPDZowGI/xUR0H29Smeria8fMNIDmMgMA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Grape-knm0re",
+    "rev": "da2ecc99d6d112bdb8fb6e7b20c7711a35d5c44c"
+  },
+  "grape-m0re": {
+    "directory": ".",
+    "folder": "grape-m0re",
+    "hash": "sha256-YGaKZpRrqrnCzRe1EiodyzF33EcqA1OsAnQiwM/sTBQ=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Grape-M0rehud",
+    "rev": "35021987433152dc5f785f4f0759cb15abb169dd"
+  },
+  "grape-oxide": {
+    "directory": ".",
+    "folder": "grape-oxide",
+    "hash": "sha256-nmYs3jafPfm5hwugckXPK2XK+isWRwfhrA7OKGAbPEo=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Grape-Oxide",
+    "rev": "7685782aff9c0e309cf7313f9c91cd387626b6ce"
+  },
+  "half-life-2-hud": {
+    "directory": ".",
+    "folder": "half-life-2-hud",
+    "hash": "sha256-Kc0vuBcl9cj/kParXywsA9+Bq6EUNof4SYnROlgxsZ8=",
+    "owner": "VillageGreenPreserver",
+    "repo": "Half-Life-2-Hud",
+    "rev": "621dc077c041a2440ab4e8f928c8abe79894e8be"
+  },
+  "half-life-hud": {
+    "directory": ".",
+    "folder": "half-life-hud",
+    "hash": "sha256-nDC/FjatOrnmyz1xGBK3EoX+VgZFdQlo6WHkAt9Zr7M=",
+    "owner": "VillageGreenPreserver",
+    "repo": "Half-Life-Hud",
+    "rev": "065db38f6b46d8b330d8be26ffc8bc459be013a5"
+  },
+  "helvetica-hud": {
+    "directory": ".",
+    "folder": "helvetica-hud",
+    "hash": "sha256-apxSbgLDUhECoO4cQgtnRr69/dNGIIY6qhbERwLgamo=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Helvetica-Hud",
+    "rev": "5ce2ba403a03c2f2087731d2c48c71ae666821db"
+  },
+  "hexhud": {
+    "directory": ".",
+    "folder": "hexhud",
+    "hash": "sha256-2NqEo1Rcn4lxSvmEx/6bKMPwgH94k6pizC/FI6ATp1c=",
+    "owner": "Hypnootize",
+    "repo": "hexhud",
+    "rev": "b91156b6f207297b9e24a0d3cea9849f214d1ab6"
+  },
+  "hud-fixes": {
+    "directory": ".",
+    "folder": "tf2hud-fixes",
+    "hash": "sha256-G0d4P5tEUy5NXNCW2fRYnahg2ZD7kdkqZMeKhCdvtsI=",
+    "owner": "CriticalFlaw",
+    "repo": "tf2hud-fixes",
+    "rev": "3effd182e94aa07e6df319f7d6e1cbc1411181e3"
+  },
+  "hudas-iscariote": {
+    "directory": ".",
+    "folder": "hudas-iscariote",
+    "hash": "sha256-Jkg0vzDk9kM6C2rkJYJ2OXcVMHtKRN8WfB+0wKHUKIc=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Hudas-Iscariote",
+    "rev": "57819f4852eeba9043d03870b5d5acd94ad29d47"
+  },
+  "huecomundo-hud": {
+    "directory": ".",
+    "folder": "huecomundo-hud",
+    "hash": "sha256-BU8+nj57M6ouWJRuA6aD4c73l7W9GwqJ9ULlwb0n3Vg=",
+    "owner": "Ingalther",
+    "repo": "HuecoMundoHUD",
+    "rev": "f6ecb7705d6d6aee73f3451a81f0c7f3a027403d"
+  },
+  "huehued": {
+    "directory": ".",
+    "folder": "huehued",
+    "hash": "sha256-D2bhqC/uWJ3owCaDhEfJ7rGujPmVk66CGPa9Qrw0ryg=",
+    "owner": "tekunotri",
+    "repo": "huehued",
+    "rev": "6776e558e7f48fd8a00fba4c5fc195da9790abbb"
+  },
+  "hypnotizehud": {
+    "directory": ".",
+    "folder": "hypnotizehud",
+    "hash": "sha256-7IBHz8dVQi7F9ZsEn1Sva64DDF50fiyw5d2IHcfKm24=",
+    "owner": "Hypnootize",
+    "repo": "hypnotizehud",
+    "rev": "82d332540a82ab085ff1a14b9aef774982ac5b9e"
+  },
+  "improved-default-hud": {
+    "directory": ".",
+    "folder": "improved-default-hud",
+    "hash": "sha256-S2u7QXsIIURMHmgtzXE/Frzh2KgzZtdl+ybu+ReSg5g=",
+    "owner": "idhud-tf2",
+    "repo": "idhud",
+    "rev": "cdae3ce5de41e665d07a13d394c46243810088ab"
+  },
+  "isa_hud": {
+    "directory": ".",
+    "folder": "isa_hud",
+    "hash": "sha256-y40WbUe9Lexj2VyYaHcFYldMVkWBUaZDIR+mUW/xWMU=",
+    "owner": "tacogamma",
+    "repo": "isA_HUD",
+    "rev": "19cc607244a21f4fe64857d05fda294f0618a7c9"
+  },
+  "isaac-hud": {
+    "directory": "IsaacHUD",
+    "folder": "isaac-hud",
+    "hash": "sha256-2T0ThAonOX8TcPvLs2QU7krM7nTzbh7Jusn3ZOsspDw=",
+    "owner": "Xeletron",
+    "repo": "Isaac-Hud",
+    "rev": "a9c4b70ae6b02295a2197e04f0edabffaecaf4c7"
+  },
+  "jahud": {
+    "directory": ".",
+    "folder": "jahud",
+    "hash": "sha256-h1h5XHVetBGkzm+9oaWur0JtbFG++5g7Apa0Zspkido=",
+    "owner": "JarateKing",
+    "repo": "jahud-tf2",
+    "rev": "aed90ea2dddd9190d99e50bd537c5ba0e2beb393"
+  },
+  "jishin-hud": {
+    "directory": ".",
+    "folder": "jishin-hud",
+    "hash": "sha256-KlE+q4p0ZVRT+NGHfQOZNU00lYJqGMFjj9/7JmcjMZY=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Jishin-Hud",
+    "rev": "c23c2ab82fe6e7a1691d86cb59128128460d5d4c"
+  },
+  "jofrehud": {
+    "directory": ".",
+    "folder": "jofrehud-main",
+    "hash": "sha256-Tv68Q9+GiJgPqPBNH81uIGHldX9DmfI+mCqQCYiryLY=",
+    "owner": "Jofre-Problem",
+    "repo": "JofreHUD",
+    "rev": "ee162a5fbcde15edfb49800cd2a0ef1f8a496fbe"
+  },
+  "julias-hud": {
+    "directory": ".",
+    "folder": "julias-hud",
+    "hash": "sha256-nQkjRjeKm2Iw2a6BRGtKnY1RQ8ZseEaO1qUcrE3j8mY=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Julias-Hud",
+    "rev": "f59817bd563772e196483341b70935b2626daab5"
+  },
+  "jumphud": {
+    "directory": ".",
+    "folder": "jumphud",
+    "hash": "sha256-mtkRuqh+6zazj4KbksMISyrRcKxXSC3jRDrLiySLPo8=",
+    "owner": "itsmmarc",
+    "repo": "jumphud",
+    "rev": "d9fc53aeacf63a11cdd530ec9df273c3365ac6a3"
+  },
+  "jxhud": {
+    "directory": ".",
+    "folder": "jxhud",
+    "hash": "sha256-vGdG2Lhx22Hkv8nFYV+lGzX7EmKRfBr3k0yKAtqVeUE=",
+    "owner": "JarateKing",
+    "repo": "jx-hud",
+    "rev": "dc5c7bb3cbc4b2e77ff4c7cc318657ed8b793abc"
+  },
+  "ka-hud": {
+    "directory": ".",
+    "folder": "ka-hud",
+    "hash": "sha256-osxaaCAho6pFint0kgsjIJdCV8OXovyE0EJ6vDvnIaE=",
+    "owner": "TF2HUDsArchive",
+    "repo": "kA_Hud",
+    "rev": "168fc99a09e4354a3d44336203c7eb6f2536e37d"
+  },
+  "kbnhud": {
+    "directory": ".",
+    "folder": "kbnhud",
+    "hash": "sha256-FNUnigl8AXV260qCToLgVqKsgxamSxYYBPgQoMYysGg=",
+    "owner": "Jotunn",
+    "repo": "kbnHud",
+    "rev": "66fc21fa5886c2a589d8b7190a0a97b979c19ecd"
+  },
+  "kered-hud": {
+    "directory": ".",
+    "folder": "kered-hud",
+    "hash": "sha256-Az3Zk29UaKJMFAt80xi/2QVtoaVjgx3MorX2SyFR6KM=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Kered-Hud",
+    "rev": "a5fefffadf20eb958cca6d4437fea22f1d86df87"
+  },
+  "kinhud": {
+    "directory": ".",
+    "folder": "kinhud",
+    "hash": "sha256-IKbTDbqB8wV2K56murM7gvZGVBMNfrraa2dDJAgTAaw=",
+    "owner": "kindredtf",
+    "repo": "kinhud",
+    "rev": "ed528471a18eaaea7b97db689050491ab2db3316"
+  },
+  "kn-edit": {
+    "directory": ".",
+    "folder": "kn-edit",
+    "hash": "sha256-XS3TXUhKMxGIqgj5ExBI80fLwfcapb8DkSYSBnChg1g=",
+    "owner": "TF2HUDsArchive",
+    "repo": "KN-Edit",
+    "rev": "55d125662fd0fd86643b77c526f5b856b23f35c7"
+  },
+  "kn-hud": {
+    "directory": ".",
+    "folder": "kn-hud",
+    "hash": "sha256-4sNmPgHre55QKLB3UpwdHTp9Y/UeXyjg8gH68XHksQ4=",
+    "owner": "TF2HUDsArchive",
+    "repo": "KN-Hud",
+    "rev": "1895b99d5dc72e944ed8dbec8f18ef08e3ad787b"
+  },
+  "kn-old": {
+    "directory": ".",
+    "folder": "kn-old",
+    "hash": "sha256-/pm6s9WTknod+g3GBa195vj3vljBNfLP14iWLcLOxrI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "KN-Hud-Old",
+    "rev": "b4c318bcdf02c06c9fed4820283bf8c667d85fb4"
+  },
+  "kx-hud": {
+    "directory": ".",
+    "folder": "kx-hud",
+    "hash": "sha256-Bur4gTYLQkvTDdbemjhR4+V6EIWQ4Xjjbst98LnS7q4=",
+    "owner": "TF2HUDsArchive",
+    "repo": "KX-Hud",
+    "rev": "340480099fe83fba60dd62fbb740afc4ad37c03f"
+  },
+  "lackhud": {
+    "directory": ".",
+    "folder": "lackhud",
+    "hash": "sha256-Pc/TwGt6J7icmwr6daor1CqMyxBHPd9cQcK2Q2zj9RA=",
+    "owner": "tekunotri",
+    "repo": "LackHUD",
+    "rev": "fe3d6f519496cbc15118cd65a873a89e997cc93b"
+  },
+  "leafhud": {
+    "directory": ".",
+    "folder": "leafhud",
+    "hash": "sha256-Z2a5OMi8JFq/MrLj5UTPpwkugZ1HSjimaSH65GpUgMM=",
+    "owner": "RazorLeaf16",
+    "repo": "LeafHUD",
+    "rev": "79d2530c5d2a2aabce98eda70e8f35773635f244"
+  },
+  "lighthud": {
+    "directory": ".",
+    "folder": "lighthud",
+    "hash": "sha256-QZ2TxjNld7sSvZQ90FhD7kVGRwlm10IfdEPh8WJE/24=",
+    "owner": "Hypnootize",
+    "repo": "lighthud",
+    "rev": "d69189f2b1e8cde4afab63b49da6367de462b62a"
+  },
+  "lion-hud": {
+    "directory": ".",
+    "folder": "lion-hud",
+    "hash": "sha256-Pb8T2q7Am3oRhCPTD7iZiH5245zjECeJk4EgCSKjS6I=",
+    "owner": "Jofre-Problem",
+    "repo": "lionHUD",
+    "rev": "09626caf3b58cd2eb16c1474f059a56cf3accb1c"
+  },
+  "lol-lol-lol-hud": {
+    "directory": "LOL !! LOL !! LOL !! hud",
+    "folder": "lol-lol-lol-hud",
+    "hash": "sha256-Ek7tC4Q0rn+Ve9rtkvdkxH09wxwZE0V6v1BVOzwFY7E=",
+    "owner": "Imderry",
+    "repo": "LOL-LOL-LOL-hud",
+    "rev": "2cdcfaf855e209709827013b631a7a0a18dbe1b2"
+  },
+  "m0re-2009": {
+    "directory": ".",
+    "folder": "m0re-2009",
+    "hash": "sha256-AFuHIJcP/3OmDsR5i0H76nEvtC0Zam34U+PKG1D5QVA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "m0re-Old",
+    "rev": "97259d0a6f1ae41e1995c6113c1f94b7fb473b40"
+  },
+  "m0re-black": {
+    "directory": ".",
+    "folder": "m0re-black",
+    "hash": "sha256-f/LamSCCVhapcmzGRLZX84cv9buI4SBvDVp2uA6Kn6o=",
+    "owner": "TF2HUDsArchive",
+    "repo": "m0rehud-Black",
+    "rev": "dc918aa3cc882e464fc7979679b64ecc92a9d0c2"
+  },
+  "m0re-black-2.0": {
+    "directory": ".",
+    "folder": "m0re-black-2.0",
+    "hash": "sha256-RfEa9YfQIKLTRjxmEh0PhezJrqwT4r1ZTxWBWc1TVqI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "m0rehud-Black-2.0",
+    "rev": "b2fa914075da155b883f0d8c02fc39dd8b823e9d"
+  },
+  "m0re-bubble": {
+    "directory": ".",
+    "folder": "m0re-bubble",
+    "hash": "sha256-e72vIqZuyKEomGXndes+Vf1o/6su24LKmoQgjMoBRYE=",
+    "owner": "dbuBBle",
+    "repo": "m0rebuBBle-hud",
+    "rev": "ec100150c5979713289d7a26c0bff7098e0a1694"
+  },
+  "m0re-hypnotize": {
+    "directory": ".",
+    "folder": "m0re-hypnotize",
+    "hash": "sha256-1dAmsWBLu6Wp60K8KULTj1T4rHq4YZrJmB+EkRIEhn0=",
+    "owner": "Hypnootize",
+    "repo": "Hypnotize-m0rehud",
+    "rev": "21e7c1510cf2063b64e10a91dba01c0ec07961d2"
+  },
+  "m0re-maus": {
+    "directory": ".",
+    "folder": "m0re-maus",
+    "hash": "sha256-nfM5BR/plaoU+yVUTe8vdPzZlhjSqJzRDNudvf3VeQI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "m0rehud-maus",
+    "rev": "9f59d1afdbac0d9086977c5cfe18bf7c54d68eb6"
+  },
+  "m0re-quake": {
+    "directory": ".",
+    "folder": "m0re-quake",
+    "hash": "sha256-MTH6tkNblWlslswvf/4PKeXBnL6DbK2Fjw4z7wmqcA8=",
+    "owner": "TF2HUDsArchive",
+    "repo": "m0re-Quake",
+    "rev": "1aca46dd44a367d6abe0f164b35a4c92803c19ea"
+  },
+  "m0re-rockz": {
+    "directory": ".",
+    "folder": "m0re-rockz",
+    "hash": "sha256-/6WROcBHT9N9FI/e1X3N7rHGo/hPBLOv5NBFZY0bDoY=",
+    "owner": "rrkkss",
+    "repo": "m0re-edit",
+    "rev": "431e2e9eb9f37e51fc3c4f679b2c3ed5a54ed5ca"
+  },
+  "m0re-techno": {
+    "directory": ".",
+    "folder": "m0re-techno",
+    "hash": "sha256-8NTlj2fK1BN8U4Vzw9uZqz7HhvW+l0BUXVdFE/Q5tFc=",
+    "owner": "tekunotri",
+    "repo": "m0re_techno",
+    "rev": "2cc17922f0d22545e30fd2a2bcfe7df4a8f3c35d"
+  },
+  "m0rehud": {
+    "directory": ".",
+    "folder": "m0rehud",
+    "hash": "sha256-JeyJMjjtZ5J+wxMXPhoNS3E7uFs1fIJ0Zj5WUU2w7xo=",
+    "owner": "Hypnootize",
+    "repo": "m0rehud",
+    "rev": "4f00092352c34d3317e195db5a5c414b0143a898"
+  },
+  "mannterface": {
+    "directory": ".",
+    "folder": "mannterface",
+    "hash": "sha256-05l0O/901rFpsA4X1jLmfWBXIGp0iee79RWpG2duMO4=",
+    "owner": "AsianAntwan",
+    "repo": "Mannterface",
+    "rev": "ca48016fdb0d5913a466569038cf25ae9dd9515c"
+  },
+  "mannterface-2026": {
+    "directory": ".",
+    "folder": "mannterface-2026",
+    "hash": "sha256-K0Uz3Z0jmNt1Cx1eiHbC18CCg8EHx6FyruamCZX25PY=",
+    "owner": "sasop3",
+    "repo": "mannterface-26.10.02.0",
+    "rev": "57316887044b012fa7b72a80528fe98f76fbd8bc"
+  },
+  "maraschinohud": {
+    "directory": ".",
+    "folder": "maraschinohud",
+    "hash": "sha256-oWl7GZAft4dNk/1xFSE0RwdwHTGYRX7I4jgimOYI2ww=",
+    "owner": "IKEACherry",
+    "repo": "MaraschinoHud",
+    "rev": "e5e035cd5942dd694748db1a2f33e057a5ab5ddb"
+  },
+  "material-hud": {
+    "directory": ".",
+    "folder": "material-hud",
+    "hash": "sha256-KXo6x8We8H8iw2EK2cpOwsVl8io5KQJMcN3ZwDIROOI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Material-Hud",
+    "rev": "11797f6b3dddb15cdb66bd02fad413b8146bbf29"
+  },
+  "maxihud": {
+    "directory": ".",
+    "folder": "maxihud",
+    "hash": "sha256-G31dpXDyCe/NuH49wsptXasIQQBbZBmh3D0FGN5h47A=",
+    "owner": "maxiandrew",
+    "repo": "maxihud",
+    "rev": "e61dcef0db6825b3a9d001a011b836f1c0d848ab"
+  },
+  "med-hud": {
+    "directory": ".",
+    "folder": "med-hud",
+    "hash": "sha256-JT6ZOkINqCjjeI1g2JXkO69rH9Ik9VTzzOJx+ds6fZk=",
+    "owner": "TF2HUDsArchive",
+    "repo": "medHUD",
+    "rev": "a7eb9a0ca8cb5d57bddb5a28ec776d17eba84ab0"
+  },
+  "metro-hud": {
+    "directory": ".",
+    "folder": "metro-hud",
+    "hash": "sha256-bgrQ0dGPXi/xbPXM/whN1qh3YzSEeJMBuZ5HmlTbQ7c=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Metro-Hud",
+    "rev": "a4c0b83c304d792c662fbd0d5ef3c4a70ef17204"
+  },
+  "mhud": {
+    "directory": ".",
+    "folder": "mhud",
+    "hash": "sha256-oZI6D6fjZzlL059Ouw7R0L91yh3gG0kzry51Yg16960=",
+    "owner": "Marblr",
+    "repo": "mHUD",
+    "rev": "ed89a10f71b8e82ad181558cfa4a5700229f3786"
+  },
+  "middlemann": {
+    "directory": ".",
+    "folder": "middlemann",
+    "hash": "sha256-kdAQyecRFI7QWquTP7J8c9bldZzJwIeRivQh9Sjrdjs=",
+    "owner": "Vexcenot",
+    "repo": "-Middle-Mann",
+    "rev": "96dbeffab2fd2674c26c2794f9350cf3e151dba0"
+  },
+  "milky-hud": {
+    "directory": ".",
+    "folder": "milky-hud",
+    "hash": "sha256-nctUHOQSB9uMrBKU0HJ8VNaz2/JL/GCEj9IN2J+6adM=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Milky-Hud",
+    "rev": "4c1ddab412679f41e06e403e32758199bc063923"
+  },
+  "mini-hud": {
+    "directory": ".",
+    "folder": "mini-hud",
+    "hash": "sha256-r9MyDlr5aBdHVOea+krp7LfZPHu3UZHqrgNQ35U4q98=",
+    "owner": "tekunotri",
+    "repo": "Mini-Hud",
+    "rev": "241ba627ef408054c1007d11f3c90bacca5adc9a"
+  },
+  "minthud": {
+    "directory": ".",
+    "folder": "minthud",
+    "hash": "sha256-muEsaIVk4sEck+omF2of637ZIdyKUNgTIUa+3DEFSuI=",
+    "owner": "Mint-tf",
+    "repo": "minthud",
+    "rev": "2a856bf560cf6dcf7dfbe9ddbbd15ba9108f289c"
+  },
+  "mk-hud": {
+    "directory": ".",
+    "folder": "mk-hud",
+    "hash": "sha256-3jQrTCpyKYcEnsncxwby3NV4u3hCPPfSBt9NZho3XTQ=",
+    "owner": "kmarcie",
+    "repo": "mkHUD",
+    "rev": "3f7847ddf7b0265f2b3f43fd4b5df791a46dcfca"
+  },
+  "mn-hud": {
+    "directory": ".",
+    "folder": "mn-hud",
+    "hash": "sha256-IBkRpXLaSdcdTXAfm0Ohtb1BvFom72KlUfevcY01i64=",
+    "owner": "TF2HUDsArchive",
+    "repo": "MN-Hud",
+    "rev": "93e120bbaaedfeb394e252d7219bb6c1bcba2742"
+  },
+  "mono-hud": {
+    "directory": ".",
+    "folder": "mono-hud",
+    "hash": "sha256-pWBMfJwAEeeiTteFp7c/Xxs1mf17Bk+dFm+qDngonf0=",
+    "owner": "VillageGreenPreserver",
+    "repo": "MonoHud",
+    "rev": "3950da85fd720675c6e7dbb151226832f2ac1695"
+  },
+  "nat-ui": {
+    "directory": ".",
+    "folder": "nat-ui",
+    "hash": "sha256-OlzDHT3GTwFrBSCWtDdFUdlBOWhMrwt6BaKvZtf/Gtc=",
+    "owner": "Natalexei",
+    "repo": "Nat-UI",
+    "rev": "39b5e35b6fda3dee876fae8a1c7266ec8158087e"
+  },
+  "noto": {
+    "directory": ".",
+    "folder": "noto",
+    "hash": "sha256-0lAIkaKxeWeB+1WTBxtWtfYh+TwjxTwfXJ2y7v2SyRI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Noto-Hud",
+    "rev": "443290c6300ce7873322138c377fd3f4e371d938"
+  },
+  "noto-kn": {
+    "directory": ".",
+    "folder": "noto-kn",
+    "hash": "sha256-1M1QWuzufYI71i5oUFxac14PpzcYdW0chAkcOw2GNF4=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Noto-KN-Hud",
+    "rev": "761c79bddd25b4cee237709b691f7a8855a34d50"
+  },
+  "nuhud": {
+    "directory": ".",
+    "folder": "nuhud",
+    "hash": "sha256-/gLsYkVZs7kpZl/sh/sp9ygP4ANTKgKLntqWGgyl3mc=",
+    "owner": "n0kk",
+    "repo": "nuhud",
+    "rev": "25568ecfa8178b36850938296ad3c3c79928d19d"
+  },
+  "omp-hud": {
+    "directory": ".",
+    "folder": "omp-hud",
+    "hash": "sha256-AbSnNMn7rOSEXx5C8I12/oaF9q1M6apE4msdZOP+oog=",
+    "owner": "TF2HUDsArchive",
+    "repo": "OMP-Hud",
+    "rev": "e051158f22ba1be5343eb9765451a037c8460589"
+  },
+  "omp-redux": {
+    "directory": ".",
+    "folder": "omp-redux",
+    "hash": "sha256-4M51Tq6bKmm7ImYkcQJkIrk+YrG8Djjq+o9/niDgklY=",
+    "owner": "TF2HUDsArchive",
+    "repo": "OMP-Hud-Redux",
+    "rev": "f80e595605a3a1c334a62d7438005e0d833b870b"
+  },
+  "optive-hud": {
+    "directory": ".",
+    "folder": "optive-hud",
+    "hash": "sha256-8b7/DQ//08KoWHaAxT7rx/OP0UGSGN87RB2M8zBBDvA=",
+    "owner": "tekunotri",
+    "repo": "optive-hud",
+    "rev": "3bceb979b0f7106dc8baa69266713d445b285194"
+  },
+  "otl-hud": {
+    "directory": ".",
+    "folder": "otl-hud",
+    "hash": "sha256-vTNDqxbORY9LE0e6u6VRwu3jQnRQjkN/6r2WKjvVCLM=",
+    "owner": "TF2HUDsArchive",
+    "repo": "OTL-Hud",
+    "rev": "1c3c2e4df64f9922731e7a00e08a6e32f9279233"
+  },
+  "overwatch-hud": {
+    "directory": ".",
+    "folder": "overwatch-hud",
+    "hash": "sha256-Ry6xbd78gbaNSDfRgHWHX5O/GpIbjFwVeh+72x44Kjc=",
+    "owner": "kmarcie",
+    "repo": "overwatchhud",
+    "rev": "64902b034350bcbf31b4f4d5c2485105e18af1a1"
+  },
+  "oxide-hud": {
+    "directory": ".",
+    "folder": "oxide-hud",
+    "hash": "sha256-hooHThhYv+uVMRlncGZtgzShmr4JDXw1NM9xJ5RiHcQ=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Oxide-Hud",
+    "rev": "1f18bf46252f80f4a5244d437aaebcdd2930338b"
+  },
+  "oxide-lansky": {
+    "directory": ".",
+    "folder": "oxide-lansky",
+    "hash": "sha256-dfHvx2TeIXUKPDEw1WTxGadXFtzLFcyBpwAEeyG9z9I=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Lanskys-Oxide",
+    "rev": "852dde2a1c1a249967c5a128b5286d7c8420b3d5"
+  },
+  "painhud": {
+    "directory": ".",
+    "folder": "painhud",
+    "hash": "sha256-f7un38/PdNyBeTa2gSVZt87EMiGgdeNO2qLX8LDyXbY=",
+    "owner": "SeppiaOmbra08",
+    "repo": "PainHUD",
+    "rev": "6be5f180f3ec12af022b706e53e81ccef97771bb"
+  },
+  "peachhud": {
+    "directory": ".",
+    "folder": "peachhud",
+    "hash": "sha256-LO765LqbQcmWq2Zi1IMaz2ENWo5quFk6r73O/7ffQOc=",
+    "owner": "PapaPeach",
+    "repo": "PeachHUD",
+    "rev": "000969350e1399def203e308089f75cf080b4a16"
+  },
+  "phud": {
+    "directory": ".",
+    "folder": "phud",
+    "hash": "sha256-TTpb0zuzt4hAVS83UuEf421AZ3XJ63EZHA6xXN1ysRY=",
+    "owner": "Pickleknotts",
+    "repo": "phud",
+    "rev": "1f574112982a02c67a27c97c5581509b473dbc2a"
+  },
+  "prism-hud": {
+    "directory": ".",
+    "folder": "prism-hud",
+    "hash": "sha256-1iSSgze6K7PfCklXhI97trP8gxnUBqhhFwUEwhZCVNM=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Prism-Hud",
+    "rev": "2c4650a787812fd768bd33c0a813dca13fc033fe"
+  },
+  "producthud": {
+    "directory": ".",
+    "folder": "producthud",
+    "hash": "sha256-6TSgtghJtTwgGlgLA+XwvZE/7rDG8hepxGqPXyXAryM=",
+    "owner": "Kruphixx",
+    "repo": "producthud",
+    "rev": "621289720ea4bc35c7b6d817decf7ea043bc3e2a"
+  },
+  "pv-hud": {
+    "directory": ".",
+    "folder": "pv-hud",
+    "hash": "sha256-gkE7XK713nmq4rQIAk3KD1lanuK50xLbeLS4II/FZlY=",
+    "owner": "TF2HUDsArchive",
+    "repo": "PV-Hud",
+    "rev": "12e5783514b2baf6bde43555bfdc32d18e8310c7"
+  },
+  "qtc-hud": {
+    "directory": ".",
+    "folder": "qtc-hud",
+    "hash": "sha256-66PhcWQt56XFSj9FSja5bxlhpGkAd7zoKnll4NnJ994=",
+    "owner": "TF2HUDsArchive",
+    "repo": "QTC-Hud",
+    "rev": "ac47e2002bd13c1ec5758a73fe0c9c64d9d5f71e"
+  },
+  "quakehud": {
+    "directory": ".",
+    "folder": "quakehud",
+    "hash": "sha256-nX9XEYU1nE/FmVQG85+T4/XvNMXg0lmXBLJ+Pq49e6M=",
+    "owner": "quickkennedy",
+    "repo": "quakehud",
+    "rev": "a4c8a401bb2c537c0974f78058b69554c9cbd792"
+  },
+  "quotehud": {
+    "directory": "quotehud",
+    "folder": "quotehud",
+    "hash": "sha256-pZlN7/Y9XVyKtX1GSgHjvNueDIlEpUzy3k33StVL7Ts=",
+    "owner": "Silk-OT",
+    "repo": "QuoteHUD",
+    "rev": "c33c8d51ed265dc12170df77885c45f782cc11b6"
+  },
+  "rads-hud": {
+    "directory": ".",
+    "folder": "rads-hud",
+    "hash": "sha256-Ua1Si4aal5FwQV+IMbJpjgTeoir9ItYABtH/yQKCyvU=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Rads-Hud",
+    "rev": "74f68a4d8fdc8aeb5aaa4c726642d0d4e54a3ada"
+  },
+  "rain-hud": {
+    "directory": ".",
+    "folder": "rain-hud",
+    "hash": "sha256-FzzqiFuhagwXmn5LqSVrKavvJRy/bZPzky38bGRycYU=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Rain-Hud",
+    "rev": "873d01fe31c9a05d1af3b76c95d15b69abd3a21b"
+  },
+  "rayshud": {
+    "directory": ".",
+    "folder": "rayshud",
+    "hash": "sha256-fJtKmSBSIQt2woSDCeBR6WhVYwv1LqEU8DsJVrUc1ew=",
+    "owner": "raysfire",
+    "repo": "rayshud",
+    "rev": "7ea06c1d1efa84937c4d3fdfe3ca7b7f3a626aba"
+  },
+  "reaper-hud": {
+    "directory": ".",
+    "folder": "reaper-hud",
+    "hash": "sha256-Rzl6V3MVqhyN0jBKiwf68h5IUHX4VDTIZETO/O/cnOQ=",
+    "owner": "Ingalther",
+    "repo": "ReaperHUD",
+    "rev": "3423fb1bdb4951e693afe0452ed5b457358ac63d"
+  },
+  "rebel-hud": {
+    "directory": "custom/RebelHud",
+    "folder": "rebel-hud",
+    "hash": "sha256-FV8m7eSxD1eguaKD2zjqJrs7jJSm0LIcPrO+b2lPaxA=",
+    "owner": "TheRebelCreeper",
+    "repo": "RebelHud",
+    "rev": "9b070a7ace64ce2251f940fcf4247a94b2d413f7"
+  },
+  "redx-m0re": {
+    "directory": ".",
+    "folder": "redx-m0re",
+    "hash": "sha256-hDdxlVcmlhmMC74m3w94j754fcw3i5vY/egSbr6H8/8=",
+    "owner": "Red-X1",
+    "repo": "RedX_m0re",
+    "rev": "32e1376382bd1e05cc67b9d10a13530cf1e2b359"
+  },
+  "rev-hud": {
+    "directory": ".",
+    "folder": "rev-hud",
+    "hash": "sha256-zoofz+fe+DMGUhgT1i2fOKBPZqAfID0nH2gLjJTh7N4=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Rev-Hud",
+    "rev": "e642877bbdbaa297991133ce1109356685b6c761"
+  },
+  "reverto-hud": {
+    "directory": ".",
+    "folder": "reverto-hud",
+    "hash": "sha256-MKr+ohmJS358OwKiyqaYvT0kvMwYulC/3YqyfY8DjVI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Reverto-Hud",
+    "rev": "d05eeece4945fd29adc4ce653e57169dc2c16adc"
+  },
+  "rhb-hud": {
+    "directory": ".",
+    "folder": "rhb-hud",
+    "hash": "sha256-/wh8nj+n+Cbda7b+i3yOVWELtijphHmr4pw4NwHqoKA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "rhB-Hud",
+    "rev": "df6af320a921c6900efce252f23931f44b9daa2e"
+  },
+  "riet-hud": {
+    "directory": ".",
+    "folder": "riet-hud",
+    "hash": "sha256-nesQNNvbRx3sUiIbGUZQJVnRf/69KorzrpEvkpjujfw=",
+    "owner": "tf2huds",
+    "repo": "riethud",
+    "rev": "afc96641001907f5f84f46460f5a009f8a09bf54"
+  },
+  "rosehud": {
+    "directory": ".",
+    "folder": "rosehud",
+    "hash": "sha256-OlWMgMQrwePzkbALnpshIeZSIBr+XV7gM8tt7B1Bi8s=",
+    "owner": "RoseyLemonz",
+    "repo": "rosehud",
+    "rev": "cfb1d3dc433a6e52639c39d9d3d8ce30b898c958"
+  },
+  "sammyhud": {
+    "directory": ".",
+    "folder": "sammyhud",
+    "hash": "sha256-Ea7ywWMtqD2o+KN287yztcf0O992tUXyatcg2hneqk4=",
+    "owner": "sammybun",
+    "repo": "sammyhud",
+    "rev": "25e514f066178d761ff457a5d6c937bdadd174a7"
+  },
+  "shlaner-hud": {
+    "directory": ".",
+    "folder": "shlaner-hud",
+    "hash": "sha256-w+NkJqctqO14Ox9izmbz0rdFRbP9IvPKCDAKWMuHpK8=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Shlaner-Hud",
+    "rev": "25a029bd82513c54d3d2bb742499487635877eb7"
+  },
+  "shrekhud": {
+    "directory": ".",
+    "folder": "shrekhud",
+    "hash": "sha256-yLVmeRdHKVWdu0REAgFOCKU6ZQYyfMKLMQ9j+uYTWcg=",
+    "owner": "Hypnootize",
+    "repo": "ShrekHUD",
+    "rev": "bec18281772cfa6797c8486f92baa3ca58d487a9"
+  },
+  "sigma-wolf-hud": {
+    "directory": ".",
+    "folder": "sigma-wolf-hud",
+    "hash": "sha256-3n0Rta/OCu3pV/4XiY4jAbO6+svOsQbii6Hrx3rhYkg=",
+    "owner": "zxxtlz",
+    "repo": "sigmawolfhud",
+    "rev": "c11bc5870f8781fd66c248c6ef99ad9b5d9df6ea"
+  },
+  "sk-hud": {
+    "directory": ".",
+    "folder": "sk-hud",
+    "hash": "sha256-DcoDJ/A04uVFCSgPLBkpSZg2R0Ikx6ekHHKnqWvogRQ=",
+    "owner": "TF2HUDsArchive",
+    "repo": "SK-Hud",
+    "rev": "2e72380af133aad46f2a1d2bbd8476340d1edfa2"
+  },
+  "skyhud": {
+    "directory": ".",
+    "folder": "skyhud",
+    "hash": "sha256-8iZrlTpl207FT3bPN/nUyI1anB2RZGOyakuCGWr/RwU=",
+    "owner": "skaiTF",
+    "repo": "skyhud",
+    "rev": "8e2706147785be530bddad031963a9f6cd32de02"
+  },
+  "slay-hud": {
+    "directory": ".",
+    "folder": "slay-hud",
+    "hash": "sha256-ScQ0UKhu9Dm8KXjB3M61nkpAiU+GKgcWDd8Z2mCsb1o=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Slay-Hud",
+    "rev": "9471ff7e978b0d9e8ccf8548459a14e6ff50724e"
+  },
+  "slinfire-hud": {
+    "directory": "SlinHud",
+    "folder": "slinfire-hud",
+    "hash": "sha256-5xguQv0XfBbr8wRmNuLx1dODrgPRLV6eN1oWfr48fZs=",
+    "owner": "misterslin",
+    "repo": "SlinFireHUD",
+    "rev": "66671f11c90c7754d29d6cae5dc4f04c95832edd"
+  },
+  "soft-hud": {
+    "directory": ".",
+    "folder": "soft-hud",
+    "hash": "sha256-tapwxHYA/ekheVQ7IPCUV6cMzfsCbZPG03223CVxNQM=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Soft-Hud",
+    "rev": "6cc067193e1d64393b2d4de153e5b679c3571ef0"
+  },
+  "solarhud": {
+    "directory": ".",
+    "folder": "solarhud",
+    "hash": "sha256-UCtqX/qfaRwdo7NFC1uW6wbtIfORMw+rXhp4FEw+/Ac=",
+    "owner": "Stochast1c",
+    "repo": "solarhud",
+    "rev": "ae24f9b59f15a7e5bc7e27d8bdb760a75d17d6f4"
+  },
+  "solarlight-hud": {
+    "directory": ".",
+    "folder": "solarlight-hud",
+    "hash": "sha256-KcQGz9prLvFOlb/ME5vh9+Cw5nCnm3Gnnn3oUOkV1rQ=",
+    "owner": "SolarLightTF2",
+    "repo": "SolarLightHUD",
+    "rev": "b7059e253051b24b2b90b37576cbc35baec005c6"
+  },
+  "solarlighthud-redux": {
+    "directory": ".",
+    "folder": "solarlighthud-redux",
+    "hash": "sha256-jKWw2eDr+P/ofy7pjMbuLiodwnBB46KLCfuliZAzO28=",
+    "owner": "SolarLightTF2",
+    "repo": "solarlighthud-redux",
+    "rev": "f37b089da7c13bb69488d256189589d7e8cb1b36"
+  },
+  "spacehud": {
+    "directory": ".",
+    "folder": "spacehud",
+    "hash": "sha256-GRtVwcPW+Xuc7g12DCEB9lVFOd/A49ReXzsn/XA33Is=",
+    "owner": "BingBongBonky",
+    "repo": "SpaceHud",
+    "rev": "caf2d37dc78242bfe4c827b401a9f178aaa285c2"
+  },
+  "srshud": {
+    "directory": ".",
+    "folder": "srshud",
+    "hash": "sha256-uxGwZnw6lG6FjFsqF0E62Mk/w5vI8QD/+i/db2g2vlw=",
+    "owner": "tekunotri",
+    "repo": "srshud",
+    "rev": "3c6890f951156cb9934184ac788e88b0d268be18"
+  },
+  "stabbyhud": {
+    "directory": ".",
+    "folder": "stabbyhud",
+    "hash": "sha256-NDD+q83iz14NfB4GRIrdNcOIdwJtjnP+kRL2SPv1csc=",
+    "owner": "tekunotri",
+    "repo": "stabbyhud",
+    "rev": "b4bf8cdac9d06aae6a5db44453eb8bd77c45f24d"
+  },
+  "statichud": {
+    "directory": ".",
+    "folder": "statichud",
+    "hash": "sha256-dUzwXAyo5lEH55BM3tosSNzuclquCsjl/TaPYdwcd/w=",
+    "owner": "cjrose",
+    "repo": "staticHUD",
+    "rev": "2f39f9f609fa422e29cf9904e3501a6785f02787"
+  },
+  "sunsethud": {
+    "directory": ".",
+    "folder": "sunsethud",
+    "hash": "sha256-9y9BGjjzTEZa9SrwmNPxHIvaNtvULmDllghPGsy8TbM=",
+    "owner": "Hypnootize",
+    "repo": "sunsethud",
+    "rev": "c587bc5d84dda6cb848425c9053d55abb9c35010"
+  },
+  "supercomphud-omega": {
+    "directory": ".",
+    "folder": "supercomphud-omega",
+    "hash": "sha256-8yK+ocVN1M1lMFFgxrgn7yftZwlzIkFn5bgNFUaEN7U=",
+    "owner": "lavaOnoes",
+    "repo": "SUPERCOMPHUD-OMEGA",
+    "rev": "d7da5e1769b415b912a179dd439186c7c0ee2f99"
+  },
+  "sweethud": {
+    "directory": "sweet_hud",
+    "folder": "sweethud",
+    "hash": "sha256-tKwDCQvZsj7J8+xN7LgdIdTX53qNWlsW7lx1Oe/3dhA=",
+    "owner": "FireStarW",
+    "repo": "sweetHud",
+    "rev": "24065b4638ca9422ef1b9419ede7c2ee70da8722"
+  },
+  "teahud": {
+    "directory": ".",
+    "folder": "teahud",
+    "hash": "sha256-P+as3HjCipH7H88z0V4BzYh0rXEsS0IHv/M/twc2QHg=",
+    "owner": "DrinkinTea22",
+    "repo": "TeaHud",
+    "rev": "cb01f10547e6a95c34f06c80ee3c72a1a7a6a868"
+  },
+  "teahud-v2": {
+    "directory": ".",
+    "folder": "teahud-v2",
+    "hash": "sha256-PkreAg5o4FdWlVpoTNc95ktFPF4iwqIMAJe9b/VAXac=",
+    "owner": "DrinkinTea22",
+    "repo": "teahudv2",
+    "rev": "49307a37b77769143953383d819dddbbec469d36"
+  },
+  "technohud": {
+    "directory": ".",
+    "folder": "technohud",
+    "hash": "sha256-0A7zvjKnoszo6rdVkZeIwumg9TjPlUihovn18WRad3Q=",
+    "owner": "tekunotri",
+    "repo": "technohud",
+    "rev": "c0a726a841ace48c3a4f3089895779e55ac693b4"
+  },
+  "tf2-recording-hud": {
+    "directory": ".",
+    "folder": "tf2-recording-hud",
+    "hash": "sha256-Ka5YzLKB1s+XrDHWpmsXGEFihQCM5o3ACBTvgS4ziTY=",
+    "owner": "Hypnootize",
+    "repo": "TF2-Recording-HUD",
+    "rev": "68b1912d8edbadfaa144f25b870bb1f45d0ec649"
+  },
+  "tf2-twelvefhud": {
+    "directory": ".",
+    "folder": "tf2hud-fixes",
+    "hash": "sha256-/xU/lDpmswM5DrtY4gb+oe2tXAPqU/1DLORshvBRnEA=",
+    "owner": "twelvefdev",
+    "repo": "twelvefHUD",
+    "rev": "ba8aa096f58c74a094b01f5ef3b4672e01516e98"
+  },
+  "tf2hud-plus": {
+    "directory": ".",
+    "folder": "tf2hud-plus",
+    "hash": "sha256-ee7NejYYfIACOqetthR6ApjulfpTpx38vFHiNYDDm4s=",
+    "owner": "SnowshoeIceboot",
+    "repo": "TF2HudPlus",
+    "rev": "b55a5dbca81938d5b249ae18d41ab2d5d7c9ef2f"
+  },
+  "tftv-hud": {
+    "directory": ".",
+    "folder": "tftv-hud",
+    "hash": "sha256-tUN+zUT6P4RKBuDIAlhxD8hIWHAU9gybg7yh7j1W1BE=",
+    "owner": "TF2HUDsArchive",
+    "repo": "TFTV-Hud",
+    "rev": "f8fe757dbe773a613038e5eac488bebfced392ee"
+  },
+  "thughud": {
+    "directory": ".",
+    "folder": "thughud",
+    "hash": "sha256-lajw2nonBzvm3Y9P7IZfsoygD+2UBFbQclqzsAVJq+4=",
+    "owner": "RussTIB",
+    "repo": "thughud",
+    "rev": "90374efd3fa3c6c9717aec48f5dd4882d14ab903"
+  },
+  "thwartzki-hud": {
+    "directory": ".",
+    "folder": "thwartzki-hud",
+    "hash": "sha256-vnrE0VSSU7zJO2drsjIGb2T8RFgMPH4kBFTfP5/xWmg=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Thwartzki-Hud",
+    "rev": "a4178ef940d470715df583f5f776deff470d65fa"
+  },
+  "toasty-hud": {
+    "directory": ".",
+    "folder": "toasty-hud",
+    "hash": "sha256-JbJzAKoyquB8TVDR0B+aRKOJVSs7gDSLMefTbIJGxqI=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Toasty-Hud",
+    "rev": "9158992f377fc8aa45f8095def34f794b6c74aa3"
+  },
+  "topsh_it-hud": {
+    "directory": ".",
+    "folder": "topsh_it-hud",
+    "hash": "sha256-0Hld9L33HFQAZSnsZQ2rLo+CoXHkKFnu6DfqU81l8hM=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Topsh_it-Hud",
+    "rev": "aacd8519fe93f0feb1423fb178000ecffce4b410"
+  },
+  "toucahud": {
+    "directory": ".",
+    "folder": "toucahud",
+    "hash": "sha256-7g7MEvqm645Bi2qRBoloCdJ4GCjSwK8INxohenZ2ZZ8=",
+    "owner": "toucaknight",
+    "repo": "toucaHUD",
+    "rev": "a765221a6c0927faee145dfe30908340648468c7"
+  },
+  "tresh-hud": {
+    "directory": ".",
+    "folder": "tresh-hud",
+    "hash": "sha256-eHQdHrkSEyU5jJtCMBaSxe27gqT7te72aoodvw7Igks=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Tresh-Hud",
+    "rev": "8311bd84d69d552213ef1e0eadab873c1498a287"
+  },
+  "ultrahud-tf2": {
+    "directory": ".",
+    "folder": "ULTRAHUD-TF2",
+    "hash": "sha256-v342GPQXwK6jWgCqewKXaLR4cwHi7SLH0fKUIbB4NOA=",
+    "owner": "heaven-piercer",
+    "repo": "ULTRAHUD-TF2",
+    "rev": "a92d84398c69f5765c0cce0fadd5999ede3884f5"
+  },
+  "uwui": {
+    "directory": ".",
+    "folder": "uwui",
+    "hash": "sha256-3LRAKHS071ok1q1qncWAc09xq+B3cwDkV6w+h5u/Bh8=",
+    "owner": "Pigby",
+    "repo": "uwui",
+    "rev": "cfaed542ec808f6c5e9fd0750b7584bd02063d2c"
+  },
+  "vabe-hud": {
+    "directory": ".",
+    "folder": "vabe-hud",
+    "hash": "sha256-BZDd6LmDSBrwVrNUbt+Bbp6KTwM30V8Vfs7W7IiaJoc=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Vabe-Hud",
+    "rev": "325e37aae49f14d50f2d4dd02e9e42ffdc87a278"
+  },
+  "vcr-hud": {
+    "directory": ".",
+    "folder": "vcr-hud",
+    "hash": "sha256-ad1rPsRivq1I0nPawGDd6p8b5Psa6d5CqhE75WeenRg=",
+    "owner": "VillageGreenPreserver",
+    "repo": "VCRHud",
+    "rev": "6d94453e62dc5d21cda8c8ac5b1260521e7ebbcb"
+  },
+  "voidhud": {
+    "directory": ".",
+    "folder": "voidhud",
+    "hash": "sha256-l5brkIX7yx8oh26nB651+ZFHiVvlF41cEbJvaDCCLvQ=",
+    "owner": "cjrose",
+    "repo": "voidHUD",
+    "rev": "2cc08c4d8e08085549bdb5cd0080e6f28ba12921"
+  },
+  "voidhud-classic": {
+    "directory": ".",
+    "folder": "voidhud-classic",
+    "hash": "sha256-ccAhZFJlqJqe7CvitX136nfj3bzD0EjLh/qMkx/IR8U=",
+    "owner": "TheStaticVoid",
+    "repo": "VoidHUD2.0",
+    "rev": "c91a7a59794c2e412373eff412641b6edb1ee5df"
+  },
+  "wavesui": {
+    "directory": ".",
+    "folder": "wavesui",
+    "hash": "sha256-yh7yzzHvQpLmWn6nO0G24Uzlth/MKz9FimIIwBpdtkA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Wavesui-Hud",
+    "rev": "864234983fbd38cc827318ffa7f2416c4aa45a8a"
+  },
+  "weirdcorehud": {
+    "directory": ".",
+    "folder": "WeirdcoreHUD",
+    "hash": "sha256-7U0Jv+3VeYotjl9zjH/5mAgnJqCVMt6wmZdijjXqono=",
+    "owner": "zTomma",
+    "repo": "WeirdcoreHUD",
+    "rev": "5e06fdcde28bc88a4bb198abe9b8a8726f1de9bc"
+  },
+  "wiethud": {
+    "directory": ".",
+    "folder": "wiethud",
+    "hash": "sha256-0dZTDoWt0PvfIaTnML2vMYDgh7RaTRuV5R4E3LGQIr8=",
+    "owner": "Wiethoofd",
+    "repo": "WietHUD",
+    "rev": "9362740508deb33ad54b378f056fcd2dd1e8ef34"
+  },
+  "woolhud": {
+    "directory": ".",
+    "folder": "woolhud",
+    "hash": "sha256-81TdKH3lucFGSO7ZcuHLnM8sVoTCrz/v96szKOpxTG0=",
+    "owner": "Beventar",
+    "repo": "WoolHUD",
+    "rev": "c0a091aed7a6826fc0e8af43e0c057ab0a602517"
+  },
+  "x-hud": {
+    "directory": ".",
+    "folder": "x-hud",
+    "hash": "sha256-zKQFbwsLN5DVpfdu65f6w99E/fWSrEvZzucPRg3ldpE=",
+    "owner": "TF2HUDsArchive",
+    "repo": "X-Hud",
+    "rev": "982257c47d56639b11ab51196673f6421306433a"
+  },
+  "xhud": {
+    "directory": ".",
+    "folder": "xhud",
+    "hash": "sha256-byDMx8jBnfvOYaXBAfTnaa58ROIwd5/sXcPrca52KBc=",
+    "owner": "PapaPeach",
+    "repo": "xhud",
+    "rev": "1e2f554594a49655bbd94d096eef31d8e6250e48"
+  },
+  "yahud-5md": {
+    "directory": ".",
+    "folder": "yahud-5md",
+    "hash": "sha256-wtjZFWYfcXoq1DbQYSH9g4xyhRMAJsh8+2j/A4eBnzA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Yahud-5MD",
+    "rev": "1d9fec62671028e0815e9e57c11e6b4ee49d0b5c"
+  },
+  "yahud-black": {
+    "directory": ".",
+    "folder": "yahud-black",
+    "hash": "sha256-cCGgafoupKh4UTvsWnVCKs2qvHWxm+6wLwJaUkYRupY=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Yahud-Black",
+    "rev": "bc9671739c63279d4c013b724d74c62206b18dfb"
+  },
+  "yahud-cmyk": {
+    "directory": ".",
+    "folder": "yahud-cmyk",
+    "hash": "sha256-Rib8s5VkjnXlY5pJSN3dqTjJgd4gNXDp0KeXda1OtrY=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Yahud-CMYK",
+    "rev": "077cf8493bdbdb6e2bed4f6dd1718ae1127c8e19"
+  },
+  "yahud-cx": {
+    "directory": ".",
+    "folder": "yahud-cx",
+    "hash": "sha256-hgVaMGPak8/gQk6bXtDJfrRjRT2gja7Pd2toKASrSF4=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Yahud-CX",
+    "rev": "2ee8ce0da1f9c3f4e2753da8b4a675ed58828de0"
+  },
+  "yahud-fragvid": {
+    "directory": ".",
+    "folder": "yahud-fragvid",
+    "hash": "sha256-v3kGeeAorpnhVeazKb61EoZUVwxjoO1FBzHNU5TKs0Y=",
+    "owner": "tekunotri",
+    "repo": "Yahud-Fragvid",
+    "rev": "16f270e1dd173686414368261c128910e7a78576"
+  },
+  "yahud-mx": {
+    "directory": ".",
+    "folder": "yahud-mx",
+    "hash": "sha256-syWHto0YVvoGJitKd40DJRsiFKJLzFICMcag+S7QCWk=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Yahud-M-X",
+    "rev": "c779a19d93ff3934d465541918cb91942ae270bf"
+  },
+  "yahud-old": {
+    "directory": ".",
+    "folder": "yahud-old",
+    "hash": "sha256-6rgQxNkxhWc8HIUikgtmf7TupBrBNRZr+E9aSnEXVvk=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Yahud-Old",
+    "rev": "05ca7c1bb8d95d17538a2b3438687e9a16c69e4e"
+  },
+  "yayahud": {
+    "directory": ".",
+    "folder": "yayahud",
+    "hash": "sha256-qDglBba4QXouf04hnVgg4NPeDC3a9hGl/gmr0ggsGKo=",
+    "owner": "TF2HUDsArchive",
+    "repo": "yayahud",
+    "rev": "c332ff5857adca1923a1394f88362c1300394c0d"
+  },
+  "yesod-hud": {
+    "directory": ".",
+    "folder": "yesod-hud",
+    "hash": "sha256-F2RBmeNnnsQWyFhL8zkGuQ0PUCGeyEPrUgA7ZtUHYUs=",
+    "owner": "yesod404",
+    "repo": "yesodCollyHUD",
+    "rev": "195b3a512536d7172a8b8ec0c38bb49d63772f1d"
+  },
+  "zhud": {
+    "directory": ".",
+    "folder": "zhud",
+    "hash": "sha256-09MPsVsnjnmziAlRuocACCy3QrCU8kZ7zMRliAHoIpA=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Z-Hud",
+    "rev": "b2ae9f066d11b0b99340f2a1036c701f5737838e"
+  },
+  "zim-hud": {
+    "directory": ".",
+    "folder": "zim-hud",
+    "hash": "sha256-byk5RueDDxtauhqtUatt7nJ2pnIlrtbAxrNzZYu4+nw=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Zim-Hud",
+    "rev": "feaa72913dd4e4fb975c72969dfb70c35c52ab5c"
+  },
+  "zonahud": {
+    "directory": ".",
+    "folder": "zonahud",
+    "hash": "sha256-VTdPl6KyeBHHu1qIQklsRL4DTqHRgp0rHcLJAKUbOjw=",
+    "owner": "tf2huds",
+    "repo": "zonahud",
+    "rev": "d705b3db25955a33d011b7e2525731b7400bbff5"
+  },
+  "zoub-hud": {
+    "directory": ".",
+    "folder": "zoub-hud",
+    "hash": "sha256-IgvDsbtHsim3rHfuVY3JtpGy2wr11zc641h8x9OI5f8=",
+    "owner": "TF2HUDsArchive",
+    "repo": "Zoub-Hud",
+    "rev": "9548228c89903e0b6b437523eb94772dfe66692e"
+  }
+}

@@ -70,6 +70,42 @@ programs.tf2 = {
 ffmpeg -i input.mp3 -ar 44100 -c:a pcm_s16le hitsound.wav
 ```
 
+### HUD
+
+```nix
+programs.tf2.hud = {
+  name = "budhud";
+  files."resource/ui/hudplayerhealth.res" = ./hudplayerhealth.res;
+};
+```
+
+[`huds.json`](./modules/hud/huds.json) lists the HUDs, at the versions in mastercomfig's [hud-db](https://github.com/mastercomfig/hud-db). HUDs that are not on GitHub or come in several variants are left out. To use one of those, or another version, set `source` to the folder that has its `info.vdf`:
+
+```nix
+programs.tf2.hud = {
+  name = "flat-hud";
+  source = "${inputs.flat-hud}/Flat Hud Red";
+};
+```
+
+`files` adds files to the HUD or replaces its own. Use the same capitals as the HUD's file names. Some HUDs, such as budhud, have you copy files to turn on their options, which looks like this:
+
+```nix
+{ config, ... }:
+let
+  inherit (config.programs.tf2) hud;
+in
+{
+  programs.tf2.hud = {
+    name = "budhud";
+    files."#customization/_enabled/bh_speedometer.res" =
+      "${hud.source}/#customization/bh_speedometer.res";
+  };
+}
+```
+
+Remove any other HUD from `tf/custom` first. A few HUDs come with their own weapon scripts or hit sounds. If the HUD's folder comes before `nix-fortress` in the alphabet, the game uses those instead of the ones from this module.
+
 ### mastercomfig
 
 ```nix

@@ -30,7 +30,7 @@ fix: fetch && fmt
 
 # Build the module tests
 test:
-    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig ./dev#checks.x86_64-linux.weapons ./dev#checks.x86_64-linux.binds ./dev#checks.x86_64-linux.settings --no-link --print-build-logs
+    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig ./dev#checks.x86_64-linux.weapons ./dev#checks.x86_64-linux.binds ./dev#checks.x86_64-linux.settings ./dev#checks.x86_64-linux.hud --no-link --print-build-logs
 
 # Run lint and all flake checks
 check: lint
@@ -51,6 +51,10 @@ update-weapons:
 # Update the settings from the Advanced Options menu
 update-settings:
     update-settings
+
+# Update the HUDs from mastercomfig's hud-db
+update-huds:
+    update-huds
 
 [private]
 fetch:

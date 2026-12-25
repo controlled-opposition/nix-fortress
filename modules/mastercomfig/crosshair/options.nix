@@ -44,6 +44,6 @@ let
 in
 {
   options.programs.tf2.mastercomfig.crosshair = builtins.mapAttrs (_: _: classOptions) (
-    import ./files.nix
+    import ../class-files.nix
   );
 }

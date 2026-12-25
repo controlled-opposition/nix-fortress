@@ -30,7 +30,7 @@ fix: fetch && fmt
 
 # Build the module tests
 test:
-    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig ./dev#checks.x86_64-linux.weapons --no-link --print-build-logs
+    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig ./dev#checks.x86_64-linux.weapons ./dev#checks.x86_64-linux.binds --no-link --print-build-logs
 
 # Run lint and all flake checks
 check: lint

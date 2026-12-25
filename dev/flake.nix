@@ -40,10 +40,12 @@
             module
           ];
         };
+      mkTest = test: home: import test { inherit pkgs home; };
       homeConfigurations = {
         test = mkHome ./test-home.nix;
         mastercomfig = mkHome ./mastercomfig-home.nix;
         weapons = mkHome ./weapons-home.nix;
+        binds = mkHome ./binds-home.nix;
       };
     in
     {
@@ -62,20 +64,10 @@
       };
 
       checks.${system} = {
-        module = import ./module-test.nix {
-          inherit pkgs;
-          home = homeConfigurations.test;
-        };
-
-        mastercomfig = import ./mastercomfig-test.nix {
-          inherit pkgs;
-          home = homeConfigurations.mastercomfig;
-        };
-
-        weapons = import ./weapons-test.nix {
-          inherit pkgs;
-          home = homeConfigurations.weapons;
-        };
+        module = mkTest ./module-test.nix homeConfigurations.test;
+        mastercomfig = mkTest ./mastercomfig-test.nix homeConfigurations.mastercomfig;
+        weapons = mkTest ./weapons-test.nix homeConfigurations.weapons;
+        binds = mkTest ./binds-test.nix homeConfigurations.binds;
 
         lint = pkgs.runCommand "check-lint" { nativeBuildInputs = [ tools.strict-nib ]; } ''
           cd ${nix-fortress}

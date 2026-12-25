@@ -47,6 +47,7 @@ let
 in
 {
   imports = [
+    ./binds
     ./crosshair
     ./options.nix
     ./weapons

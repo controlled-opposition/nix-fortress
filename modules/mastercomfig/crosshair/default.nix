@@ -1,7 +1,7 @@
 { config, lib, ... }:
 let
   inherit (config.programs.tf2.mastercomfig) enable crosshair;
-  files = import ./files.nix;
+  files = import ../class-files.nix;
 
   withoutNulls = lib.attrsets.filterAttrs (_: value: value != null);
 

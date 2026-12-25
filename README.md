@@ -69,6 +69,29 @@ Shapes and effects are set per weapon, and every weapon follows `weapons.default
 
 [`crosshairs.json`](./modules/mastercomfig/weapons/crosshairs.json) lists the shapes, which you can preview on [comfig.app](https://comfig.app/app). See the [weapon](./modules/mastercomfig/weapons/options.nix) and [crosshair](./modules/mastercomfig/crosshair/options.nix) options.
 
+### Binds
+
+```nix
+programs.tf2.mastercomfig.binds = {
+  default = {
+    MOUSE4 = "voicemenu 0 0";
+    SPACE = [
+      "+jump"
+      "+duck"
+    ];
+    F10 = null;
+    q = "lastinv";
+  };
+  engineer.q = "cmd build 2 0";
+};
+```
+
+A list runs its commands in order, and `null` unbinds the key. A key that a class binds also needs an entry in `default`, which the other classes go back to.
+
+[`keys.json`](./modules/mastercomfig/binds/keys.json) lists the key names, for keyboard and mouse. For anything else, such as controllers or commands with quotes, use `cfg."overrides/autoexec"`. The `null-canceling-movement` addon needs your movement keys bound to `+mf`, `+mb`, `+ml` and `+mr`.
+
+The game saves binds in its own `config.cfg`, so a key you remove from Nix stays bound. Set it to `null` or bind it to something else instead.
+
 ### Moving from comfig.app
 
 Move `tf/custom/comfig-custom` out of `tf/custom` once its settings are in Nix. The game loads it first, so its files hide the ones from this module.

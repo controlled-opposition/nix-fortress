@@ -46,7 +46,11 @@ let
   ];
 in
 {
-  imports = [ ./options.nix ];
+  imports = [
+    ./crosshair
+    ./options.nix
+    ./weapons
+  ];
 
   config = lib.modules.mkIf cfg.enable {
     assertions = [

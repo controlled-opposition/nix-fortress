@@ -1,0 +1,758 @@
+{
+  "images": {
+    "bigcross": {
+      "hash": "sha256-/S1Un+VKYXIwdisxXgiL46ydU6qokfghQhYsqG72v84=",
+      "size": "64"
+    },
+    "bigcrosshair7": {
+      "hash": "sha256-pZQDHMfo3/xWg1whg/+cvuu76DpfT5sKNfg5H4ZTKEs=",
+      "size": "64"
+    },
+    "bigcrosshair7OL": {
+      "hash": "sha256-5UQ2MvzRAkyElglUREMTbQlsDo3YbtNV+p33jb4NcVU=",
+      "size": "64"
+    },
+    "bighair1": {
+      "hash": "sha256-XOvH5zt8BfDtlj4B/98mKJElMi/5RKrtwF77UtjTn7A=",
+      "size": "64"
+    },
+    "bomo1": {
+      "hash": "sha256-AOIm05WbRfPP7fRtbng8mAt8gurbiW+C+vr34OfKccQ=",
+      "size": "64"
+    },
+    "bomo2": {
+      "hash": "sha256-xzhRuXkk8j31hPK+pWrNFqKshDC0XeMn9KHwmRJRFos=",
+      "size": "64"
+    },
+    "bomo3": {
+      "hash": "sha256-3cXjrT2JozJZpDQZ/5+TxUmylwW+Bfazpg7zW8YZT7I=",
+      "size": "64"
+    },
+    "bomo3w": {
+      "hash": "sha256-7haTq5qlZ8TGPtxPT46TGFCt9Pn+amc/D7YPyhj8S5g=",
+      "size": "64"
+    },
+    "bomo4": {
+      "hash": "sha256-1k/I1vbwk3sPuGUMglPccVZLlB2zvzqY0JXiPwTY9ow=",
+      "size": "64"
+    },
+    "bomo5": {
+      "hash": "sha256-iUH1kMHBFSPHYK008B92tJ2YT6Sj3vFZLFMOfADAFwA=",
+      "size": "64"
+    },
+    "bomo5OL": {
+      "hash": "sha256-qlXxkzrokLysZ/hJDnioi7NMJhQ7k71iaXaDB+PBhjE=",
+      "size": "64"
+    },
+    "bomo6": {
+      "hash": "sha256-7VbFSdy0yN+k80plr4F/dS3nuMVSzS95pNy568FWBhI=",
+      "size": "64"
+    },
+    "bomo7": {
+      "hash": "sha256-kgRyEXIEoCIspgBkdfbQ8Mhm7n9xR4l9dOiwFVifsoU=",
+      "size": "64"
+    },
+    "bomoseeker": {
+      "hash": "sha256-SoRNX8etgOuW6mg/uk0s072Pzmpj4ZHURSvOK+kh/a8=",
+      "size": "64"
+    },
+    "ceno_REALscout": {
+      "hash": "sha256-yQ1+d+GZi8fWUi1Xz1Xf9FyoVC+ToUzUG78mclmkhaY=",
+      "size": "64"
+    },
+    "chevron": {
+      "hash": "sha256-G6yP318qr0j7fle0Bgj3IbegTMLcdpSsL+HJTMbSM1M=",
+      "size": "64"
+    },
+    "chevron_outline": {
+      "hash": "sha256-fo/J7YFdi6XyD3q0C4gkOnGPBVKSWXM+UqhW8DMAGNo=",
+      "size": "64"
+    },
+    "circledot": {
+      "hash": "sha256-Lx89mQdyy+hncNuBDapM3eblSb/UauWYcbwFkiQqvLc=",
+      "size": "64"
+    },
+    "circlering": {
+      "hash": "sha256-/+O3FYQ7uM/orMhpEZ6NNaZpKY+Xtpuk/1jN+Q6g/vo=",
+      "size": "64"
+    },
+    "cpma_1": {
+      "hash": "sha256-ENu6rpv9X9dL4oC2mVFPjdtzGdqRqXt3SML/Mi9f8GA=",
+      "size": "32"
+    },
+    "cpma_10": {
+      "hash": "sha256-0oMWyybVfk57LbUGhOQTVQl20/T4fDu+3TGxWmKU+CQ=",
+      "size": "32"
+    },
+    "cpma_11": {
+      "hash": "sha256-opeCoQZENeFFnHvSUXqL684OR219JtdtwmBEWpfvb9k=",
+      "size": "64"
+    },
+    "cpma_12": {
+      "hash": "sha256-GRP3jYP3CWrMrdMAiOaIgsuqa3KlDHjGRJA7e/Weo50=",
+      "size": "64"
+    },
+    "cpma_13": {
+      "hash": "sha256-Rku8utt5/ePZcOKvWNusoiqsh1lf5K9A3ui2p+comzM=",
+      "size": "64"
+    },
+    "cpma_14": {
+      "hash": "sha256-DsdX+kd2ebp7MrtM6WABH2PfmBlinIwF/Op3qscNhgQ=",
+      "size": "64"
+    },
+    "cpma_15": {
+      "hash": "sha256-hu0iqnODBRA788/eWAEZY8qq9m686RBMrHS5NbAyE7c=",
+      "size": "64"
+    },
+    "cpma_16": {
+      "hash": "sha256-RjYiuaG1IQnnolsPS9RgcgNcHLtwWctMNVJvA/yTNd0=",
+      "size": "64"
+    },
+    "cpma_17": {
+      "hash": "sha256-FlkhuxMwqvzXqbQ9knH51TGKE20zda60iiRzQ6mKOr0=",
+      "size": "64"
+    },
+    "cpma_18": {
+      "hash": "sha256-upS9mWSC2tI98JnuHwt2X1MIA/QSBrh5e2E3w9vT0zs=",
+      "size": "64"
+    },
+    "cpma_19": {
+      "hash": "sha256-FlJ45L/G8QofyUp6Wgc5TcnogUrUYS6iVJHsKsu1oxA=",
+      "size": "64"
+    },
+    "cpma_2": {
+      "hash": "sha256-yWgws/aDp6n29RZY+bp+kyl21zrYh1cPZ3C5a72wbyg=",
+      "size": "32"
+    },
+    "cpma_3": {
+      "hash": "sha256-BEpadIXmbuN74+T7v/xu1Hjuu4lHYC9pNjqSw3wXE+s=",
+      "size": "32"
+    },
+    "cpma_4": {
+      "hash": "sha256-y2N1rRLLkGYlahFyGUQDfkuLj263ZSROos+UAO9JYXI=",
+      "size": "32"
+    },
+    "cpma_5": {
+      "hash": "sha256-ENu6rpv9X9dL4oC2mVFPjdtzGdqRqXt3SML/Mi9f8GA=",
+      "size": "32"
+    },
+    "cpma_6": {
+      "hash": "sha256-hjToOiIQ6seyDHJiLIr6hZ2Zg5Dny9ACesZB6pIe9Ws=",
+      "size": "32"
+    },
+    "cpma_7": {
+      "hash": "sha256-qzMwn3svyJhvieuG4R5tZjJy5nuyiFZOK/zexha+89w=",
+      "size": "32"
+    },
+    "cpma_8": {
+      "hash": "sha256-j+70fof8PkzdOTQrsRuW5cRFDyQJnHyG5p4sD5qyo5A=",
+      "size": "32"
+    },
+    "cpma_9": {
+      "hash": "sha256-NNOOzwDbJwYaR2w3Hx4EkyLf1gRc37ETAOOnKWBt7EY=",
+      "size": "32"
+    },
+    "crossdot": {
+      "hash": "sha256-xWkpuMG6DSwgSCuXvYEm8nnPE4zFyRFQSH4ZP5gDYt8=",
+      "size": "64"
+    },
+    "crosshair1": {
+      "hash": "sha256-g8X2zfRQh9T/z5eX7nK174pZj+mF/uk6I0ARAlu0ZwU=",
+      "size": "64"
+    },
+    "crosshair11": {
+      "hash": "sha256-opeCoQZENeFFnHvSUXqL684OR219JtdtwmBEWpfvb9k=",
+      "size": "64"
+    },
+    "crosshair1OL": {
+      "hash": "sha256-5zCqsPESNoK1nn0aiavnOw27avJAhJcuo158Z61kfJY=",
+      "size": "64"
+    },
+    "crosshair2": {
+      "hash": "sha256-FxSkRjsX0nOy1p+EZB3JCT7M8LPaVHe0AjkmfsEdZQA=",
+      "size": "64"
+    },
+    "crosshair2OL": {
+      "hash": "sha256-6LsZVS+8YPlTv/fXugGV1hp6BNKb9gn2o2f5irLZPMo=",
+      "size": "64"
+    },
+    "crosshair3": {
+      "hash": "sha256-9Uuj7nJZGsM5imbuFgboUPmvhIimX0fZn9mSTQ2EKgk=",
+      "size": "64"
+    },
+    "crosshair3OL": {
+      "hash": "sha256-4SVljj5bZLGOYFcUuV6jHeWk0bYsI7SDaSw6uDCHe1U=",
+      "size": "64"
+    },
+    "crosshair5": {
+      "hash": "sha256-ugkk1gfwdQhGjCSBgtkeWXHigwec98qvrXSFQUsKYX8=",
+      "size": "64"
+    },
+    "crosshair5OL": {
+      "hash": "sha256-SZ/aEyYzvNRoxp4IwX7AV+ySulcWDGApgcNndXPuHJM=",
+      "size": "64"
+    },
+    "crosshair5circle": {
+      "hash": "sha256-l595bU5HUgUWDoxqjuhopTClyvhtMEuUBXnqVpqt2eA=",
+      "size": "64"
+    },
+    "crosshair5circleOL": {
+      "hash": "sha256-xlV2IX+jTesdLBzc4YavN9BYhkZcwFrh4yWPs9DYahI=",
+      "size": "64"
+    },
+    "crosshair6": {
+      "hash": "sha256-LLGXQKopwP/3D9qYNO3pjk+niuLWyb76Rihjbhc2rIE=",
+      "size": "64"
+    },
+    "crosshair6OL": {
+      "hash": "sha256-GIsA0H6FN6T81MeLq0sQ2KqWmi7VYaifPGGPN9qO/Dc=",
+      "size": "64"
+    },
+    "crosshair6circle": {
+      "hash": "sha256-YTjRr/bFNsw7AKNkHiP70ySh0InzRnyU44zV1GW1mFc=",
+      "size": "64"
+    },
+    "crosshair6circleOL": {
+      "hash": "sha256-VbBtnNRicwmG+DEjiS7vk3b3H+ESPcF+iFGA04O2WzI=",
+      "size": "64"
+    },
+    "crosshair7": {
+      "hash": "sha256-+81giAPQkdFKzMgIdNDiygSg/m+f6uf1iJhtI2lxNbQ=",
+      "size": "64"
+    },
+    "crosshair7OL": {
+      "hash": "sha256-meIWSA6iH+94UqOoXlqIywiamnZo3nCbgF+Vw8wkl2E=",
+      "size": "64"
+    },
+    "crosshair7circle": {
+      "hash": "sha256-mg2MQwRKi97M7FhGqhWLCQa0a+QKvp8ZBs8GoIlG6Xk=",
+      "size": "64"
+    },
+    "crosshair7circleOL": {
+      "hash": "sha256-Twcgnc93hFYxlg9HsqIXn0NT5Zfr0ShyWE2yq49XoqE=",
+      "size": "64"
+    },
+    "crosshair7short": {
+      "hash": "sha256-opeCoQZENeFFnHvSUXqL684OR219JtdtwmBEWpfvb9k=",
+      "size": "64"
+    },
+    "csgo": {
+      "hash": "sha256-5ryxarfGLQJuyPga4Ud6OLr4gMhq08jrUmUpJyMBVwQ=",
+      "size": "64"
+    },
+    "csgo_gradient": {
+      "hash": "sha256-sq6+O67lydqC11Ioa4I5qbGxHs8p7JTJonEnnRESXxw=",
+      "size": "64"
+    },
+    "csgo_shadow": {
+      "hash": "sha256-WNDeOiN7ltahqxSLy82weMgFps9St2KXy9uoqCesvK8=",
+      "size": "64"
+    },
+    "diabotical_closed": {
+      "hash": "sha256-yo86RTzaXK3nW1MtfppYOjLZCj2p96d1eMrDCUxGDW4=",
+      "size": "64"
+    },
+    "diabotical_open": {
+      "hash": "sha256-yRJyA+/l+I5Oxtg97Oy9OtfX8y/cJKfm2AXB3XpG3ZE=",
+      "size": "64"
+    },
+    "dot": {
+      "hash": "sha256-AqvwQrY/Wy8d2WlCGHdsAJ9zgw96ksEPvJMeQJjVKlk=",
+      "size": "64"
+    },
+    "dot_dolphinrider_smalleroutercircle": {
+      "hash": "sha256-pdYBA5hNcWMW2gBbjWledF0bSGPwl9x12/GJrNGZras=",
+      "size": "64"
+    },
+    "eggseeker": {
+      "hash": "sha256-W2XhjtEGltILIbasUJcYrIletbO0IIttxhZRdM77N1c=",
+      "size": "64"
+    },
+    "fatcross": {
+      "hash": "sha256-P/rKAXBtVLXlAgB39F4++JttiRlVTiT8419Vtcx1BXk=",
+      "size": "64"
+    },
+    "fatcrossOL": {
+      "hash": "sha256-6o7i3Nkv6iy3BGeS/BB/I7Dc+aLDj2xmK3wEVqRuc1k=",
+      "size": "64"
+    },
+    "fatcrosscircle": {
+      "hash": "sha256-M0+KoYO8zSoOoy1WEzZVTPzpUjdYmxljq0FLuu2Eo3w=",
+      "size": "64"
+    },
+    "fatcrosscircleOL": {
+      "hash": "sha256-JwdP/UuqoO9O4fuk6ZnR/tys8pFHm6UfLeisR6UBRic=",
+      "size": "64"
+    },
+    "g0R3bat": {
+      "hash": "sha256-X6/s+acs83Swwf0mHRGUcVrUIyOs10jZHjpGRLvD6r8=",
+      "size": "64"
+    },
+    "g0R3cross": {
+      "hash": "sha256-rv0lBHzSd7eaJbLT0JthJE3Mepk1mvl1UKogER6i5Q4=",
+      "size": "64"
+    },
+    "g0R3fang": {
+      "hash": "sha256-NltDN8v4KZXI3LvLKxuA4s3UOnsYM4MZAQlO8kArsl0=",
+      "size": "64"
+    },
+    "g0R3wings": {
+      "hash": "sha256-rbohyGmWYGBFIz9Xr+YcljFABgWFc6s/WxTRB7VpLO0=",
+      "size": "64"
+    },
+    "habibCross": {
+      "hash": "sha256-t9uuX7zBczFjQljFbzMRPXa9B589ud+2x7iPZKz9Gqc=",
+      "size": "64"
+    },
+    "heart2": {
+      "hash": "sha256-TqLbNBUBU7NdmV0+Jxm7t3HEoRZgn7DJmTo9FUgR6lk=",
+      "size": "64"
+    },
+    "highfive": {
+      "hash": "sha256-TqElYfLkngzyg+OtHfAvWTcgJMHzfTTyCYF4TI80mQ0=",
+      "size": "64"
+    },
+    "konr_dot": {
+      "hash": "sha256-jYtjJFc41wTt7o4kPKOpkgOjVo7zR4UDOJnRcNm5xII=",
+      "size": "64"
+    },
+    "kosei": {
+      "hash": "sha256-5ecxFHSgJ+mDHDNrdSAKsMzRoDkfNtsu6o3bQ732QmY=",
+      "size": "64"
+    },
+    "kovaaks_bigplus": {
+      "hash": "sha256-p+x0WIAoi/BG4JTBmXEjnRhAf/VuxoFFDPMsVcaNXPI=",
+      "size": "64"
+    },
+    "kovaaks_emptyplus": {
+      "hash": "sha256-EsWL3CO2nTdGCGHPR8N+W7nhsN+nlXXXRk3lXVjFmK8=",
+      "size": "64"
+    },
+    "kovaaks_hash": {
+      "hash": "sha256-LskD0e4WW5eFR1P0aU7JrEC310JpHvf6kKvBsfvJwt0=",
+      "size": "64"
+    },
+    "kovaaks_plus": {
+      "hash": "sha256-0MkofvUAr9cmsoxk3xB+Xjp7aQeDi8hNPBBOGDw+oBE=",
+      "size": "64"
+    },
+    "kovaaks_plusdot": {
+      "hash": "sha256-mVf+X1dAX49awcHOGu8wpQER0rZPbMNzScTznF7jMso=",
+      "size": "64"
+    },
+    "ktwings": {
+      "hash": "sha256-bf+2UI/BXN9QgeniNleJbWzj0AssNYfVigJc4gma/Vg=",
+      "size": "64"
+    },
+    "ktwings_OG": {
+      "hash": "sha256-FQ6dGb/c5iPd5af4sXKvPLJRh/+6//CSV/PqeaY3iCM=",
+      "size": "64"
+    },
+    "ktwings_medic": {
+      "hash": "sha256-aK1RLPpfj+rJ0TBl1RhGsRo7PaMeYwLtT0+OH86XU+A=",
+      "size": "64"
+    },
+    "ktwings_solly": {
+      "hash": "sha256-I3vn3/RMSruJav2PxLn/a5/KWOkXBAB+NWaAqA3CNuw=",
+      "size": "64"
+    },
+    "lapiDarkShadowCross": {
+      "hash": "sha256-qUAPNnav0T5EvOL/AmPh+3yr5hv1Q9so7MNbov53Kug=",
+      "size": "64"
+    },
+    "lapiDarkShadowDot": {
+      "hash": "sha256-ElawsCPnJX2DECA6M7YAq4KAMGSKdCHnr795vN4Ei3I=",
+      "size": "64"
+    },
+    "lapiHeavyCrosshair": {
+      "hash": "sha256-lSBpzCINLS2MzzEw969sdqYBhk/jOuecKcbFkJzEy7M=",
+      "size": "64"
+    },
+    "lapiHole": {
+      "hash": "sha256-jQVlJI2etcy7CCalWIRdv2JfI1NwjoJCnvAHjDapqUU=",
+      "size": "64"
+    },
+    "lapiSeeker": {
+      "hash": "sha256-zdVdBFkpACIpERu7M8ufcv2mA+e1/gIskuFkDKfV6eU=",
+      "size": "64"
+    },
+    "lapiSeeker_pointsample": {
+      "hash": "sha256-JkyywMtTcgfnylod+AevfkOLOtfvHuxTQDQzmiY+sxM=",
+      "size": "64"
+    },
+    "lapiShortstop": {
+      "hash": "sha256-6qWT9h5+rQxA7eHunWEDLJegxOsY6qiNEhbhhjtTMbM=",
+      "size": "64"
+    },
+    "lapiSmallDarkShadowCross": {
+      "hash": "sha256-D4nTaYl3UAdReDDwK/tnTKJAqfQLVs1XMZZQUm3H36k=",
+      "size": "64"
+    },
+    "lapiTarget": {
+      "hash": "sha256-BVKkvm05ywAkQRTP6v3aN1NxN4TsRKtRTy5B6CNRXsE=",
+      "size": "64"
+    },
+    "me_mdot_64edited": {
+      "hash": "sha256-T5sDp4ewRz8Q2koIo/uxVAQxqlvj4mGDNM5tmjo39dM=",
+      "size": "64"
+    },
+    "mediccrossbig": {
+      "hash": "sha256-WZ7co2cBwaLKUrIuJsreBlUssgRcnfiQq+v9FjSFlwU=",
+      "size": "64"
+    },
+    "none": {
+      "hash": "sha256-6Oda3/pkRaRUi1vlcPpO7hPwcnUKWk1tcCKIJUdlJDc=",
+      "size": "64"
+    },
+    "nubbicrossOL": {
+      "hash": "sha256-RUoZWNcVChFu4myln0O8Dn/H4Jva4Dt+vLQQkQwgNfE=",
+      "size": "64"
+    },
+    "opencross": {
+      "hash": "sha256-+MlU1rjjtUlmi75PcvEdtlbQvoP/8SLg/4beO2wpfvQ=",
+      "size": "64"
+    },
+    "opencrossOL": {
+      "hash": "sha256-RQwLxpteWnq3KPcDwD+WaCUjsRk3ZgN/Avrg7XB5hOk=",
+      "size": "64"
+    },
+    "prodg_diamond": {
+      "hash": "sha256-GQsWftfOa1hAyyzW2L8R7fjjrJNTXWXucsFgklTUj+Q=",
+      "size": "64"
+    },
+    "prodg_diamond_brackets": {
+      "hash": "sha256-hZNAdy0UXHU8Kq9IYdovlgWqBggzo93RaditCYv5bk0=",
+      "size": "64"
+    },
+    "prodg_diamond_dot": {
+      "hash": "sha256-9/tsH0c9+Iy4SmK8Ne4IHhPPBZf9z3PfWrqbx3MGshk=",
+      "size": "64"
+    },
+    "prodg_diamond_dot_small": {
+      "hash": "sha256-ROgdJ3cF/8lJDPcg06yFyBNBS+joFvnUUNERyLOVcDk=",
+      "size": "64"
+    },
+    "prodg_diamond_offcenter": {
+      "hash": "sha256-yLCLQbMP2QGD2QjGjFRIlYduqHnI7MV5cX51dgv+OH8=",
+      "size": "64"
+    },
+    "prodg_diamond_quartered": {
+      "hash": "sha256-+C3t/dnGiSl4beqUyJVu40DCsRelVALKWo5ZhfQtcio=",
+      "size": "64"
+    },
+    "prodg_mediccross_sharp": {
+      "hash": "sha256-HGsHvB+s+scm8c7bOlJ7GD7CwJEoF77YVz2t6GeVQN0=",
+      "size": "64"
+    },
+    "ql_1": {
+      "hash": "sha256-BKZg/f3unL5Y/9cNDUzFjTnrAddsBkkVgEL2dhlebVc=",
+      "size": "64"
+    },
+    "ql_10": {
+      "hash": "sha256-ByANvgwUW8Q+/mdZnDqcU+aTGI39NEX3Jm8eDSkgzc4=",
+      "size": "64"
+    },
+    "ql_11": {
+      "hash": "sha256-HsxWZrrNSu2L8RwtiyPcNxqy4tAjTyE2NG+I3jwpcOM=",
+      "size": "64"
+    },
+    "ql_12": {
+      "hash": "sha256-S7SQiPIu7/Y2GKS8WWahz9zP1WObyIbRg5kJRPdgG4g=",
+      "size": "64"
+    },
+    "ql_13": {
+      "hash": "sha256-woZca/7KGMMaFh53fIRuL1YrGK4Aak3Xx79x8/dtVXw=",
+      "size": "64"
+    },
+    "ql_14": {
+      "hash": "sha256-y95qVTg9jcxsA6FZTcyQn3GrDyHIY9M8HXBuNI2qEvw=",
+      "size": "64"
+    },
+    "ql_15": {
+      "hash": "sha256-ySpyGatyusViyuLMobaWBsGayOEhVzwhpWwpF/+TNSY=",
+      "size": "64"
+    },
+    "ql_16": {
+      "hash": "sha256-TfBjR+ceK4U8SjNobs8bftwxsXy5OWLN1dWhVqLKkYA=",
+      "size": "64"
+    },
+    "ql_17": {
+      "hash": "sha256-XiBWAS6fLULtisKhPKPfuov4tFU1FdJc/das0xooik4=",
+      "size": "64"
+    },
+    "ql_18": {
+      "hash": "sha256-6nId2vvMzO+L/xt3wlokgwIgSJyD/GdrMGaeSzV7vzU=",
+      "size": "64"
+    },
+    "ql_19": {
+      "hash": "sha256-O8yL643uGyQ9ZYD0gA1V+TrfMWdc7RVWYSErXJLdqHs=",
+      "size": "64"
+    },
+    "ql_2": {
+      "hash": "sha256-P14Tl3Mf2X17zIjWsQSp9qVmN8q5SjdFCvxlxEFQRHE=",
+      "size": "64"
+    },
+    "ql_3": {
+      "hash": "sha256-B4AAdPndxInkf03cbYlNQwG0nAeJL+Hn5rW4twfU0iw=",
+      "size": "64"
+    },
+    "ql_4": {
+      "hash": "sha256-ijyzK3OcnIPM45x4kaZcKpPNc8U8wf3E/8Sl/Zw85ZM=",
+      "size": "64"
+    },
+    "ql_5": {
+      "hash": "sha256-3FQNUvBh3chmGTTvtetJBvF7D+CI9/pai2QT/n3AVas=",
+      "size": "64"
+    },
+    "ql_6": {
+      "hash": "sha256-hY/5yFEggPYi6oxrZKPiUG9hM10uCTA9gc7dDn60iMw=",
+      "size": "32"
+    },
+    "ql_7": {
+      "hash": "sha256-raqheDb0naB1kXn90q9II1ltJ3V5sNmaLqoZkaS4eeA=",
+      "size": "64"
+    },
+    "ql_8": {
+      "hash": "sha256-WNT9fzezTZp9Yv6sr/gWbQlbfgJmNNoTpQZiaaXRy8E=",
+      "size": "64"
+    },
+    "ql_9": {
+      "hash": "sha256-9+LcocdD+i4Gdjk0LP5QmNDppo7B03wKNMbXdXn99fk=",
+      "size": "64"
+    },
+    "ql_stor": {
+      "hash": "sha256-ov6r5d3EwGtd0566nmzijitKvVm/BxJ/0EZ0le+uy5c=",
+      "size": "64"
+    },
+    "rays": {
+      "hash": "sha256-4gb76gaT3yqAMvONqF1Ny1LDFksVmz2BtfUcOH0HUJ4=",
+      "size": "64"
+    },
+    "rays_shadow": {
+      "hash": "sha256-SwNIFZe8P6m7NCQDAaTkw1ZoHWlT/p9Nc2sR7svxtPc=",
+      "size": "64"
+    },
+    "seeker": {
+      "hash": "sha256-rbA4Tn9HJBkmHH4OkF7vfvuQpg0/+FMHlXmoDw4wHoE=",
+      "size": "64"
+    },
+    "seekerOL": {
+      "hash": "sha256-03b7fb2EpXXy8iVJyjziiiPUeBtVFmoApWhV1MApBKU=",
+      "size": "64"
+    },
+    "seekerOLdot": {
+      "hash": "sha256-+65vxXipmu2R2rIvOsjSn9JrADZfL09RwpV1cqh1NE8=",
+      "size": "64"
+    },
+    "seekerOLdotthicker": {
+      "hash": "sha256-GRdsCIO2g+RitZSE6blk8LWNEJsVv4Vbi47AGMil9cY=",
+      "size": "64"
+    },
+    "seekerOLsmallerthicker": {
+      "hash": "sha256-1qt5SYtynf8WQkAsMDUj7ZkjitlmM5ZHiv1CaXeBi4I=",
+      "size": "64"
+    },
+    "seekersmall_dropshadow": {
+      "hash": "sha256-T0wo8cklTPAb7IZlm4a2Z2glgmCXQSRPdlyV+Oe2u2E=",
+      "size": "64"
+    },
+    "smallcrosshair7": {
+      "hash": "sha256-DX+OK78i/IDsajKG0r6gv8Qh2q26c7BMeC+mqGAP26M=",
+      "size": "64"
+    },
+    "smallcrosshair7OL": {
+      "hash": "sha256-pxRAN5hRhYb9XZw6oG7y5E4Ouy0aR2hUvqNsmnJwC7k=",
+      "size": "64"
+    },
+    "smallcrosshair7circle": {
+      "hash": "sha256-cThXdHVxJr2/gmP/ijD3NtkTpK42+LqA/JcxKyx1vNA=",
+      "size": "64"
+    },
+    "smallcrosshair7circleOL": {
+      "hash": "sha256-SvfJZL5+QosClzmRrBgnHjFsTEAcqjPc2q2zsM+57s0=",
+      "size": "64"
+    },
+    "sniperOL": {
+      "hash": "sha256-fA6ZO8D74Wuz9W4kr9ievt8KPlBwo/CWdUAWx9QdwK8=",
+      "size": "64"
+    },
+    "sniperbig": {
+      "hash": "sha256-ezBugJPF60Ws7bcIhwBXUAsfuIte49tHHQ8ArPYumdw=",
+      "size": "64"
+    },
+    "sniperbigOL": {
+      "hash": "sha256-yNajoYlCdiOqK48/pRV9gmM/z37NZ1QBtdqRzrs7wRA=",
+      "size": "64"
+    },
+    "snipercircle": {
+      "hash": "sha256-wOW52LX1CQqQhTRGVKNQXliaqcWqA/v6cMCcBKAxFL8=",
+      "size": "64"
+    },
+    "snipercircleOL": {
+      "hash": "sha256-gN+IWZ+EIXN3Y63iXyTPRFDAOTZ79nOeN7/VBPfoHSY=",
+      "size": "64"
+    },
+    "tealdot": {
+      "hash": "sha256-RSWapRwo6h0ET8JmAEQb8MvOaWPVNNjulST4iKwjJyI=",
+      "size": "64"
+    },
+    "tealdotbig": {
+      "hash": "sha256-lkks++SGOqGuqn+KaQKeW4Zk+i5m1KSxzRO/qV+oosE=",
+      "size": "64"
+    },
+    "thalashseeker": {
+      "hash": "sha256-CtRRpa70EtEK5Qs4pKT4I22aIcz2PZdG8kxBitwYhtI=",
+      "size": "64"
+    },
+    "tob_AMS": {
+      "hash": "sha256-En0gL2HliUb/YaLYeRexJCjJVG13epOiPcpw9i/kzdE=",
+      "size": "64"
+    },
+    "tob_YZ": {
+      "hash": "sha256-FcX3E4EtW96w6HYIv6qqHTOzE5dYttbY/rgOd2Re1Os=",
+      "size": "64"
+    },
+    "tob_miniSeeker": {
+      "hash": "sha256-7w2iCPX9binU8Sd7atrgWqUZ+HtU7ACoZfgYwwltXTA=",
+      "size": "64"
+    },
+    "tob_miniSeekerOL": {
+      "hash": "sha256-abJh839mt7Fiq6QL6XAc0QuRGwvFRDbcp3w/hrd4mDc=",
+      "size": "64"
+    },
+    "tob_ql2_big": {
+      "hash": "sha256-XmlTXYHwsyHncmeW/rlwzYD0UClRy30PaqWFDFyzjnw=",
+      "size": "64"
+    },
+    "tob_ql3_smallgap": {
+      "hash": "sha256-zaOnGLxPtOEw6kgKXRUnk1RQW+vlTwmBYwFhmyk3Yo4=",
+      "size": "64"
+    },
+    "tob_ql3_thick": {
+      "hash": "sha256-6uSVDSGnWYphbE/iRvJCvZEl5npj+1es1xDfPQPT0nA=",
+      "size": "64"
+    },
+    "tob_rocketcross": {
+      "hash": "sha256-laMebWeYS+4Z8Pwu0kAXHCVDrrz1YIxXh2MsLfPvKH0=",
+      "size": "64"
+    },
+    "tob_seeker": {
+      "hash": "sha256-4M9kp7tqoLqMRwCSLSsqm/yMbvY4UXLMf8GC5y3+RAQ=",
+      "size": "64"
+    },
+    "tob_wingscross": {
+      "hash": "sha256-gSYwqWCgX4So87/J1BsF4JpJ1RzEmUobw/T9v8e20DU=",
+      "size": "64"
+    },
+    "tob_wingscross_thick": {
+      "hash": "sha256-J6YufkFjJWmxFmogkbjhUlwCvvrAuigXZqU7znepPpE=",
+      "size": "64"
+    },
+    "tob_wingsdot": {
+      "hash": "sha256-xgPCM+1Estgp9OV1VNuV1FyaOvF0wiE4/mZLVAwjIpE=",
+      "size": "64"
+    },
+    "ut2k4_shock": {
+      "hash": "sha256-+4S01PoYlL0b/GHOAtk6hdQFRZsQK4AAo/o+jhJGzwQ=",
+      "size": "64"
+    },
+    "ut2k4_shock_shadow": {
+      "hash": "sha256-98qM3CEpWC4G6J4Uh8wLG9UMY6wr6H080d4lh1GhjNs=",
+      "size": "64"
+    },
+    "ut2k4_shock_short": {
+      "hash": "sha256-yfFZ1DUYPOI6uKp6JXGx4kAg+TIX30X8/8VT7UjDnKw=",
+      "size": "64"
+    },
+    "ut99_1": {
+      "hash": "sha256-3r8EsyVmKHUq/m/3MT7lRQvZq85LeYJI3PW1oqi6ZDk=",
+      "size": "64"
+    },
+    "wings": {
+      "hash": "sha256-q5RJaXpE90jLB1o10CSNSxWdJQdw6HBA40GsBBibzFY=",
+      "size": "64"
+    },
+    "wingsdot": {
+      "hash": "sha256-hR+rLLaZP9oZHrID8eUgX+lT40IQkvHttehSrIviTuc=",
+      "size": "64"
+    },
+    "xhairshadowdefault": {
+      "hash": "sha256-vH1Vmuaj1uU39BkF3mamTdGR4F1MscwznC3ySfvyXyo=",
+      "size": "64"
+    },
+    "xhairshadowdots": {
+      "hash": "sha256-0ln3Dmc7mZUU3j0GtT1tNjZD+PUvkq2x+sOowXwEg5I=",
+      "size": "64"
+    },
+    "xhairshadowplus": {
+      "hash": "sha256-ZpcLajehB4NOhD9Uch2hKeGmh6vl4tvxTcbxE0k9IkE=",
+      "size": "64"
+    },
+    "xhairshadowpluss": {
+      "hash": "sha256-wsuuAneLydC8oUtmcnJJAt4kl3s1yomsGg2aJCOH9Bo=",
+      "size": "64"
+    },
+    "xhairshadowrocketsthick": {
+      "hash": "sha256-Er/5JmQxV6GnpruuIkCftsf+/G+O/j9Sqn7m7MRRrVE=",
+      "size": "64"
+    },
+    "yz50remake": {
+      "hash": "sha256-K3489RZ6zNzZC+q3/uY9CNCF/8+TGeQgJJamBq9BjEQ=",
+      "size": "64"
+    },
+    "yz50sollyremake": {
+      "hash": "sha256-Vo1BmasKPw59djVHGKXx1BlBH/ZvhkkSS7Dw94CMMgc=",
+      "size": "64"
+    },
+    "yzdefault": {
+      "hash": "sha256-fiVcJTWiXzw85Tq70YyDPMl+Hr9qOxkVWAzgWkR3DJg=",
+      "size": "64"
+    },
+    "yzwings": {
+      "hash": "sha256-6iD5RDnrR0d2gGTrJ2uu61e9siaVk1dyKaZ34jMQXy8=",
+      "size": "64"
+    },
+    "zeeq_plus": {
+      "hash": "sha256-X5FRUcoVCl3snE8O85dtB+DZ69v/wfAWZ6S7WjDtKuQ=",
+      "size": "64"
+    }
+  },
+  "revision": "5933e7103552c874ff4393bc4e89e8c36e17848a",
+  "sprites": {
+    "valve_brackets": {
+      "size": "32",
+      "x": "0",
+      "y": "0"
+    },
+    "valve_circle": {
+      "size": "32",
+      "x": "32",
+      "y": "32"
+    },
+    "valve_large_circle": {
+      "size": "64",
+      "x": "64",
+      "y": "64"
+    },
+    "valve_medic_cross": {
+      "size": "32",
+      "x": "0",
+      "y": "64"
+    },
+    "valve_sniper": {
+      "size": "32",
+      "x": "64",
+      "y": "0"
+    },
+    "valve_sniper_center_fix": {
+      "size": "32",
+      "x": "64",
+      "y": "-1"
+    },
+    "valve_square_bracket": {
+      "size": "24",
+      "x": "0",
+      "y": "48"
+    }
+  }
+}

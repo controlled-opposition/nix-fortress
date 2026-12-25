@@ -30,7 +30,7 @@ fix: fetch && fmt
 
 # Build the module tests
 test:
-    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig --no-link --print-build-logs
+    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig ./dev#checks.x86_64-linux.weapons --no-link --print-build-logs
 
 # Run lint and all flake checks
 check: lint
@@ -43,6 +43,10 @@ update *inputs:
 # Update mastercomfig's version, hashes and module levels
 update-mastercomfig:
     update-mastercomfig
+
+# Update the stock weapon scripts and crosshair images
+update-weapons:
+    update-weapons
 
 [private]
 fetch:

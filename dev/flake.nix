@@ -43,6 +43,7 @@
       homeConfigurations = {
         test = mkHome ./test-home.nix;
         mastercomfig = mkHome ./mastercomfig-home.nix;
+        weapons = mkHome ./weapons-home.nix;
       };
     in
     {
@@ -51,11 +52,8 @@
       formatter.${system} = formatter;
 
       devShells.${system}.default = pkgs.mkShellNoCC {
-        packages = [
+        packages = builtins.attrValues tools ++ [
           formatter
-          tools.flatness
-          tools.strict-nib
-          tools.update-mastercomfig
           nibPackage
           pkgs.ast-grep
           pkgs.just
@@ -72,6 +70,11 @@
         mastercomfig = import ./mastercomfig-test.nix {
           inherit pkgs;
           home = homeConfigurations.mastercomfig;
+        };
+
+        weapons = import ./weapons-test.nix {
+          inherit pkgs;
+          home = homeConfigurations.weapons;
         };
 
         lint = pkgs.runCommand "check-lint" { nativeBuildInputs = [ tools.strict-nib ]; } ''

@@ -43,7 +43,35 @@ programs.tf2 = {
 };
 ```
 
-Presets, addons and module levels are checked when you rebuild. Set a module to `custom` to stop mastercomfig from changing its settings. Your own `autoexec` and class configs need the `overrides/` prefix. If you have a `tf/custom/comfig-custom` folder from the mastercomfig app, delete its `cfg/app/addons.cfg`, which would take priority over `addons`. See [`modules/mastercomfig/options.nix`](./modules/mastercomfig/options.nix) for all options.
+Presets, addons and module levels are checked when you rebuild. Set a module to `custom` to stop mastercomfig from changing its settings. Your own `autoexec` and class configs need the `overrides/` prefix. See [`modules/mastercomfig/options.nix`](./modules/mastercomfig/options.nix) for all options.
+
+### Weapons and crosshairs
+
+```nix
+programs.tf2.mastercomfig = {
+  weapons = {
+    default = {
+      crosshair = "crosshair5";
+      tracers = false;
+    };
+    tf_weapon_sniperrifle.scopedCrosshair = "cpma_1";
+  };
+  crosshair = {
+    default.scale = 32;
+    sniper.scale = 24;
+  };
+};
+```
+
+Shapes and effects are set per weapon, and every weapon follows `weapons.default` unless you set it. TF2 only has one crosshair color, opacity and scale at a time, so `crosshair` sets those per class.
+
+[`weapons.json`](./modules/mastercomfig/weapons/weapons.json) lists the in-game `names` behind each option. One option can cover several weapons, because the game reads the same script for all of them: `tf_weapon_jar` covers Jarate, Mad Milk, the Flying Guillotine and the Gas Passer, and `tf_weapon_builder` covers the Sapper.
+
+[`crosshairs.json`](./modules/mastercomfig/weapons/crosshairs.json) lists the shapes, which you can preview on [comfig.app](https://comfig.app/app). See the [weapon](./modules/mastercomfig/weapons/options.nix) and [crosshair](./modules/mastercomfig/crosshair/options.nix) options.
+
+### Moving from comfig.app
+
+Move `tf/custom/comfig-custom` out of `tf/custom` once its settings are in Nix. The game loads it first, so its files hide the ones from this module.
 
 ## Development
 

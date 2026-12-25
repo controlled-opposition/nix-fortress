@@ -1,0 +1,83 @@
+"WeaponData"
+{
+"BrassModel" ""
+"BuiltRightHanded" "0"
+"BulletsPerShot" "1"
+"Damage" "4"
+"DoInstantEjectBrass" "0"
+"HasTeamSkins_Viewmodel" "1"
+"ITEM_FLAG_NOITEMPICKUP" "1"
+"MuzzleFlashParticleEffect" "muzzle_sniperrifle"
+"ProjectileType" "projectile_bullet"
+"Range" "8192"
+"SoundData"
+{
+"burst" "Weapon_SniperRifle.SingleCrit"
+"empty" "Weapon_SniperRifle.ClipEmpty"
+"reload" "Weapon_SniperRifle.WorldReload"
+"single_shot" "Weapon_SniperRifle.Single"
+}
+"Spread" "0.0"
+"TextureData"
+{
+"ammo"
+{
+"file" "sprites/a_icons1"
+"height" "15"
+"width" "73"
+"x" "55"
+"y" "60"
+}
+"autoaim"
+{
+"file" "sprites/crosshairs"
+"height" "24"
+"width" "24"
+"x" "0"
+"y" "48"
+}
+"crosshair"
+{
+"file" "sprites/crosshairs"
+"height" "32"
+"width" "32"
+"x" "64"
+"y" "-1"
+}
+"weapon"
+{
+"file" "sprites/bucket_sniper"
+"height" "128"
+"width" "200"
+"x" "0"
+"y" "0"
+}
+"weapon_s"
+{
+"file" "sprites/bucket_sniper"
+"height" "128"
+"width" "200"
+"x" "0"
+"y" "0"
+}
+"zoom"
+{
+"file" "vgui/replay/thumbnails/cpma_1"
+"height" "32"
+"width" "32"
+"x" "0"
+"y" "0"
+}
+}
+"TimeFireDelay" "1.5"
+"WeaponType" "primary"
+"anim_prefix" "shotgun"
+"bucket" "0"
+"bucket_position" "0"
+"clip_size" "-1"
+"default_clip" "75"
+"primary_ammo" "TF_AMMO_PRIMARY"
+"printname" "#TF_Weapon_SniperRifle"
+"secondary_ammo" "None"
+"weight" "3"
+}

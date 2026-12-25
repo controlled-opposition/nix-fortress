@@ -25,4 +25,15 @@
     ];
     text = builtins.readFile ./update-mastercomfig.sh;
   };
+
+  update-weapons = pkgs.writeShellApplication {
+    name = "update-weapons";
+    runtimeInputs = [
+      pkgs.git
+      pkgs.jq
+      pkgs.python3Minimal
+    ];
+    runtimeEnv.WEAPON_DATA = ./weapon-data.py;
+    text = builtins.readFile ./update-weapons.sh;
+  };
 }

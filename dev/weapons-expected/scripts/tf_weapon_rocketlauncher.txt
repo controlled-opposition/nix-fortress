@@ -1,0 +1,79 @@
+"WeaponData"
+{
+"BuiltRightHanded" "0"
+"BulletsPerShot" "1"
+"Damage" "90"
+"ExplosionEffect" "electrocuted_red_flash"
+"ExplosionPlayerEffect" "ExplosionCore_MidAir"
+"ExplosionSound" "BaseExplosionEffect.Sound"
+"ExplosionWaterEffect" "electrocuted_red_flash"
+"HasTeamSkins_Viewmodel" "1"
+"ITEM_FLAG_NOITEMPICKUP" "1"
+"ProjectileType" "projectile_rocket"
+"PunchAngle" "0.0"
+"Range" "0"
+"SoundData"
+{
+"burst" "Weapon_RPG.SingleCrit"
+"single_shot" "Weapon_RPG.Single"
+}
+"Spread" "0.0"
+"TextureData"
+{
+"ammo"
+{
+"file" "sprites/a_icons1"
+"height" "15"
+"width" "73"
+"x" "55"
+"y" "60"
+}
+"autoaim"
+{
+"file" "sprites/crosshairs"
+"height" "24"
+"width" "24"
+"x" "0"
+"y" "48"
+}
+"crosshair"
+{
+"file" "vgui/replay/thumbnails/crosshair5ol"
+"height" "64"
+"width" "64"
+"x" "0"
+"y" "0"
+}
+"weapon"
+{
+"file" "sprites/bucket_rl"
+"height" "128"
+"width" "200"
+"x" "0"
+"y" "0"
+}
+"weapon_s"
+{
+"file" "sprites/bucket_rl"
+"height" "128"
+"width" "200"
+"x" "0"
+"y" "0"
+}
+}
+"TimeFireDelay" "0.8"
+"TimeIdle" "0.8"
+"TimeIdleEmpty" "0.8"
+"TimeReload" "0.83"
+"TimeReloadStart" "0.1"
+"WeaponType" "primary"
+"anim_prefix" "gl"
+"bucket" "0"
+"bucket_position" "0"
+"clip_size" "4"
+"default_clip" "4"
+"primary_ammo" "TF_AMMO_PRIMARY"
+"printname" "#TF_Weapon_RocketLauncher"
+"secondary_ammo" "None"
+"weight" "3"
+}

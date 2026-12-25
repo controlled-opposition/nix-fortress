@@ -1,0 +1,5098 @@
+{
+  "tf_weapon_bat": {
+    "names": [
+      "Bat",
+      "Candy Cane",
+      "Boston Basher",
+      "Sun-on-a-Stick",
+      "Fan O'War",
+      "Atomizer"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "35",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Bat.MissCrit",
+        "melee_hit": "Weapon_Bat.HitFlesh",
+        "melee_hit_world": "Weapon_Bat.HitWorld",
+        "melee_miss": "Weapon_Bat.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bat_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bat_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.5",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "bat",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Bat",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_bat_fish": {
+    "names": [
+      "Holy Mackerel"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "35",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Bat.MissCrit",
+        "melee_hit": "Weapon_Bat.HitFlesh",
+        "melee_hit_world": "Weapon_Bat.HitWorld",
+        "melee_miss": "Weapon_Bat.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bat_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bat_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.5",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "bat",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Fish",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_bat_giftwrap": {
+    "names": [
+      "Wrap Assassin"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "35",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Bat.MissCrit",
+        "melee_hit": "Weapon_BaseballBat.HitFlesh",
+        "melee_hit_world": "Weapon_BaseballBat.HitWorld",
+        "melee_miss": "Weapon_Bat.Miss",
+        "special1": "Weapon_Baseball.HitWorld",
+        "special2": "Weapon_BaseballBat.HitBall"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bat_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bat_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.5",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "bat",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "TF_AMMO_GRENADES1",
+      "printname": "#TF_Weapon_Bat",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_bat_wood": {
+    "names": [
+      "Sandman"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "35",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Bat.MissCrit",
+        "melee_hit": "Weapon_BaseballBat.HitFlesh",
+        "melee_hit_world": "Weapon_BaseballBat.HitWorld",
+        "melee_miss": "Weapon_Bat.Miss",
+        "special1": "Weapon_Baseball.HitWorld",
+        "special2": "Weapon_BaseballBat.HitBall"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bat_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bat_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.5",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "bat",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "TF_AMMO_GRENADES1",
+      "printname": "#TF_Weapon_Bat",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_bonesaw": {
+    "names": [
+      "Bonesaw",
+      "\u00dcbersaw",
+      "Vita-Saw",
+      "Amputator",
+      "Solemn Vow"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_BoneSaw.MissCrit",
+        "melee_hit": "Weapon_Bonesaw.HitFlesh",
+        "melee_hit_world": "Weapon_Bonesaw.HitWorld",
+        "melee_miss": "Weapon_Bonesaw.Miss",
+        "taunt": "Taunt.MedicViolin"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bonesaw",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bonesaw",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "bonesaw",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Bonesaw",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_bottle": {
+    "names": [
+      "Bottle",
+      "Scottish Handshake",
+      "Pain Train"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Bottle.MissCrit",
+        "melee_hit": "Weapon_Bottle.HitFlesh",
+        "melee_hit_world": "Weapon_Bottle.HitWorld",
+        "melee_miss": "Weapon_Bottle.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bottle_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bottle_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "bottle",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Bottle",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_breakable_sign": {
+    "names": [
+      "Neon Annihilator"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_FireAxe.MissCrit",
+        "melee_hit": "Weapon_FireAxe.HitFlesh",
+        "melee_hit_world": "Weapon_FireAxe.HitWorld",
+        "melee_miss": "Weapon_FireAxe.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_fireaxe",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_fireaxe",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "brandingiron",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Sign",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_buff_item": {
+    "names": [
+      "Buff Banner",
+      "Battalion's Backup",
+      "Concheror"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "DontDrop": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Fist.MissCrit",
+        "melee_hit": "Weapon_Fist.HitFlesh",
+        "melee_hit_world": "Weapon_Fist.HitWorld",
+        "melee_miss": "Weapon_Fist.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_fists_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_fists_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "pipe",
+      "bucket": "1",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Unique_Achievement_SoldierBuff1",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_builder": {
+    "names": [
+      "Toolbox",
+      "Sapper"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "SoundData": {},
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "weapon": {
+          "character": "c",
+          "font": "WeaponIcons"
+        },
+        "weapon_s": {
+          "character": "c",
+          "font": "WeaponIcons"
+        }
+      },
+      "WeaponType": "building",
+      "anim_prefix": "wrench",
+      "bucket": "5",
+      "bucket_position": "0",
+      "playermodel": "models/weapons/c_models/c_toolbox/c_toolbox.mdl",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Builder",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_wrench/c_wrench.mdl",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_cannon": {
+    "names": [
+      "Loose Cannon"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "explosion",
+      "playerExplosion"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "DamageRadius": "146",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "Weapon_LooseCannon.Explode",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_grenadelauncher",
+      "ProjectileType": "projectile_cannonball",
+      "PunchAngle": "3.0",
+      "SoundData": {
+        "burst": "Weapon_LooseCannon.Shootcrit",
+        "reload": "Weapon_GrenadeLauncher.WorldReload",
+        "single_shot": "Weapon_LooseCannon.Shoot",
+        "special3": "Weapon_GrenadeLauncher.ModeSwitch"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_grenlaunch",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_grenlaunch",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.6",
+      "TimeIdle": "0.6",
+      "TimeIdleEmpty": "0.6",
+      "TimeReload": "0.6",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "4",
+      "damage": "100",
+      "default_clip": "4",
+      "playermodel": "models/weapons/w_models/w_grenadelauncher.mdl",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Cannon",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/v_models/v_grenadelauncher_demo.mdl",
+      "weight": "4"
+    }
+  },
+  "tf_weapon_charged_smg": {
+    "names": [
+      "Cleaner's Carbine"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_pistol.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "8",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_smg",
+      "ProjectileType": "projectile_bullet",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_SMG.SingleCrit",
+        "empty": "Weapon_SMG.ClipEmpty",
+        "reload": "Weapon_SMG.WorldReload",
+        "single_shot": "Weapon_SMG.Single"
+      },
+      "Spread": "0.025",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_smg",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_smg",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.1",
+      "TimeIdle": "10.0",
+      "TimeIdleEmpty": "1.0",
+      "TracerEffect": "bullet_pistol_tracer01",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "secondary",
+      "anim_prefix": "ac",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "25",
+      "default_clip": "25",
+      "playermodel": "models/weapons/c_models/c_smg/c_smg.mdl",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_SMG",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_smg/c_smg.mdl",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_club": {
+    "names": [
+      "Kukri",
+      "Tribalman's Shiv",
+      "Bushwacka",
+      "Shahanshah"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Machete.MissCrit",
+        "melee_hit": "Weapon_Machete.HitFlesh",
+        "melee_hit_world": "Weapon_Machete.HitWorld",
+        "melee_miss": "Weapon_Machete.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_machete",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_machete",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "club",
+      "bucket": "2",
+      "bucket_position": "0",
+      "playermodel": "models/weapons/c_models/c_machete/c_machete.mdl",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Club",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_machete/c_machete.mdl",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_compound_bow": {
+    "names": [
+      "Huntsman"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "70",
+      "ExplosionEffect": "flaregun_destroyed",
+      "ExplosionPlayerEffect": "flaregun_destroyed",
+      "ExplosionSound": "Default.FlareImpact",
+      "ExplosionWaterEffect": "flaregun_destroyed",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_arrow",
+      "PunchAngle": "2.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_CompoundBow.SingleCrit",
+        "empty": "Weapon_CompoundBow.ClipEmpty",
+        "reload": "Weapon_CompoundBow.WorldReload",
+        "single_shot": "Weapon_CompoundBow.Single",
+        "special2": "Player.UseDeny"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "2.0",
+      "TimeIdle": "0.6",
+      "TimeIdleEmpty": "0.6",
+      "TimeReload": "1.0",
+      "TimeReloadStart": "0",
+      "WeaponType": "item2",
+      "anim_prefix": "ac",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "1",
+      "default_clip": "12",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_CompoundBow",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_crossbow": {
+    "names": [
+      "Crusader's Crossbow"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "75",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "BaseExplosionEffect.Sound",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "ProjectileType": "projectile_healing_bolt",
+      "PunchAngle": "0.0",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_CompoundBow.SingleCrit",
+        "reload": "Weapon_CompoundBow.WorldReload",
+        "single_shot": "Weapon_CompoundBow.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.23",
+      "TimeIdle": "0.0",
+      "TimeIdleEmpty": "0.0",
+      "TimeReload": "1.5",
+      "TimeReloadStart": "0.0",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "1",
+      "default_clip": "1",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Crossbow",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_drg_pomson": {
+    "names": [
+      "Pomson 6000"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_energy_ring",
+      "PunchAngle": "2.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Shotgun.SingleCrit",
+        "empty": "Weapon_Shotgun.Empty",
+        "reload": "Weapon_Shotgun.WorldReload",
+        "single_shot": "Weapon_Shotgun.Single",
+        "special1": "Weapon_Shotgun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_DRG_Pomson",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_fireaxe": {
+    "names": [
+      "Fire Axe",
+      "Axtinguisher",
+      "Homewrecker",
+      "Powerjack",
+      "Back Scratcher",
+      "Sharpened Volcano Fragment",
+      "Postal Pummeler",
+      "Maul",
+      "Third Degree",
+      "Lollichop"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_FireAxe.MissCrit",
+        "melee_hit": "Weapon_FireAxe.HitFlesh",
+        "melee_hit_world": "Weapon_FireAxe.HitWorld",
+        "melee_miss": "Weapon_FireAxe.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_fireaxe",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_fireaxe",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "brandingiron",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_FireAxe",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_fists": {
+    "names": [
+      "Fists and Gloves"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "DontDrop": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Fist.MissCrit",
+        "melee_hit": "Weapon_Fist.HitFlesh",
+        "melee_hit_world": "Weapon_Fist.HitWorld",
+        "melee_miss": "Weapon_Fist.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_fists_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_fists_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "pipe",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Fists",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_flamethrower": {
+    "names": [
+      "Flame Thrower"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "170",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_FlameThrower.FireLoopCrit",
+        "double_shot": "Weapon_FlameThrower.AirBurstAttack",
+        "single_shot": "Weapon_FlameThrower.Fire",
+        "special1": "Weapon_FlameThrower.FireLoop",
+        "special2": "Weapon_FlameThrower.PilotLoop",
+        "special3": "Weapon_FlameThrower.WindDown"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_flamethrower_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_flamethrower_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.04",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "playermodel": "models/weapons/c_models/c_flamethrower/c_flamethrower.mdl",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_FlameThrower",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_flamethrower/c_flamethrower.mdl",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_flaregun": {
+    "names": [
+      "Flare Guns"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "30",
+      "ExplosionEffect": "flaregun_destroyed",
+      "ExplosionPlayerEffect": "flaregun_destroyed",
+      "ExplosionSound": "Default.FlareImpact",
+      "ExplosionWaterEffect": "flaregun_destroyed",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_flare",
+      "PunchAngle": "2.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_FlareGun.SingleCrit",
+        "empty": "Weapon_FlareGun.ClipEmpty",
+        "reload": "Weapon_FlareGun.WorldReload",
+        "single_shot": "Weapon_FlareGun.Single",
+        "special2": "Player.UseDeny"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "2.0",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "item1",
+      "anim_prefix": "ac",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "default_clip": "12",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_FlareGun",
+      "secondary_ammo": "None",
+      "weight": "4"
+    }
+  },
+  "tf_weapon_flaregun_revenge": {
+    "names": [
+      "Manmelter"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "30",
+      "ExplosionEffect": "flaregun_destroyed",
+      "ExplosionPlayerEffect": "flaregun_destroyed",
+      "ExplosionSound": "Default.FlareImpact",
+      "ExplosionWaterEffect": "flaregun_destroyed",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_flare",
+      "PunchAngle": "2.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_ManMelter.SingleCrit",
+        "double_shot": "Weapon_ManMelter.altfire_lp",
+        "empty": "Weapon_FlareGun.ClipEmpty",
+        "reload": "Weapon_FlareGun.WorldReload",
+        "single_shot": "Weapon_ManMelter.Single",
+        "special2": "Player.UseDeny"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "2.0",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "secondary",
+      "anim_prefix": "mm",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "default_clip": "12",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Raygun",
+      "secondary_ammo": "None",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_grapplinghook": {
+    "names": [
+      "Grappling Hook"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "AmmoPerShot": "0",
+      "AutoSwitchTo": "0",
+      "BuiltRightHanded": "0",
+      "Damage": "10",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "BaseExplosionEffect.Sound",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "ProjectileType": "tf_projectile_grapplinghook",
+      "PunchAngle": "0.0",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_CompoundBow.SingleCrit",
+        "reload": "Weapon_CompoundBow.WorldReload",
+        "single_shot": "WeaponGrapplingHook.Shoot"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.0",
+      "TimeIdle": "0.0",
+      "TimeIdleEmpty": "0.0",
+      "TimeReload": "0.0",
+      "TimeReloadStart": "0.0",
+      "WeaponType": "item1",
+      "anim_prefix": "gl",
+      "bucket": "5",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_GrapplingHook",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_grenadelauncher": {
+    "names": [
+      "Grenade Launcher",
+      "Loch-n-Load",
+      "Iron Bomber"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "explosion",
+      "playerExplosion"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "DamageRadius": "146",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "Weapon_Grenade_Pipebomb.Explode",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_grenadelauncher",
+      "ProjectileType": "projectile_pipe",
+      "PunchAngle": "3.0",
+      "SoundData": {
+        "burst": "Weapon_GrenadeLauncher.SingleCrit",
+        "reload": "Weapon_GrenadeLauncher.WorldReload",
+        "single_shot": "Weapon_GrenadeLauncher.Single",
+        "special3": "Weapon_GrenadeLauncher.ModeSwitch"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_grenlaunch",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_grenlaunch",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.6",
+      "TimeIdle": "0.6",
+      "TimeIdleEmpty": "0.6",
+      "TimeReload": "0.6",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "4",
+      "damage": "100",
+      "default_clip": "4",
+      "playermodel": "models/weapons/w_models/w_grenadelauncher.mdl",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_GrenadeLauncher",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/v_models/v_grenadelauncher_demo.mdl",
+      "weight": "4"
+    }
+  },
+  "tf_weapon_handgun_scout_primary": {
+    "names": [
+      "Shortstop"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_pistol.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "4",
+      "Damage": "12",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_pistol",
+      "ProjectileType": "projectile_bullet",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Pistol.SingleCrit",
+        "empty": "Weapon_Pistol.ClipEmpty",
+        "reload": "Weapon_Pistol.WorldReload",
+        "single_shot": "Weapon_Pistol.Single"
+      },
+      "Spread": "0.04",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.35",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TracerEffect": "bullet_pistol_tracer01",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "primary",
+      "anim_prefix": "ac",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "4",
+      "default_clip": "4",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Peppergun",
+      "secondary_ammo": "None",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_handgun_scout_secondary": {
+    "names": [
+      "Winger",
+      "Pretty Boy's Pocket Pistol"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_pistol.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "15",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_pistol",
+      "ProjectileType": "projectile_bullet",
+      "Range": "4096",
+      "SoundData": {
+        "burst": "Weapon_Pistol.SingleCrit",
+        "empty": "Weapon_Pistol.ClipEmpty",
+        "reload": "Weapon_Pistol.WorldReload",
+        "single_shot": "Weapon_Pistol.Single"
+      },
+      "Spread": "0.04",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.15",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TracerEffect": "bullet_pistol_tracer01",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "secondary",
+      "anim_prefix": "ac",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "12",
+      "default_clip": "12",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Pistol",
+      "secondary_ammo": "None",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_jar": {
+    "names": [
+      "Jarate",
+      "Flying Guillotine",
+      "Mad Milk",
+      "Gas Passer"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "5",
+      "DamageRadius": "200",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "ProjectileType": "projectile_jar",
+      "SoundData": {
+        "burst": "Weapon_Machete.MissCrit",
+        "melee_hit": "Weapon_Machete.HitFlesh",
+        "melee_hit_world": "Weapon_Machete.HitWorld",
+        "melee_miss": "Weapon_Machete.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_machete",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_machete",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "item1",
+      "anim_prefix": "pj",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "default_clip": "1",
+      "playermodel": "models/weapons/c_models/urinejar.mdl",
+      "primary_ammo": "TF_AMMO_GRENADES1",
+      "printname": "#TF_Weapon_Jar",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/urinejar.mdl",
+      "weight": "5"
+    }
+  },
+  "tf_weapon_katana": {
+    "names": [
+      "Half-Zatoichi"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Katana.MissCrit",
+        "deploy": "Weapon_Katana.Draw",
+        "melee_hit": "Weapon_Katana.HitFlesh",
+        "melee_hit_world": "Weapon_Katana.HitWorld",
+        "melee_miss": "Weapon_Katana.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bottle_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bottle_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "shovel",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_SoldierKatana",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_knife": {
+    "names": [
+      "Knife"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "40",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "Secondary_SmackDelay": "0.3",
+      "SmackDelay": "0.1",
+      "SoundData": {
+        "burst": "Weapon_Knife.MissCrit",
+        "melee_hit": "Weapon_Knife.HitFlesh",
+        "melee_hit_world": "Weapon_Knife.HitWorld",
+        "melee_miss": "Weapon_Knife.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_knife",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_knife",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "knife",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Knife",
+      "secondary_ammo": "None",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_laser_pointer": {
+    "names": [
+      "Wrangler"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_sniperrifle.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "4",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "MuzzleFlashParticleEffect": "muzzle_sniperrifle",
+      "ProjectileType": "projectile_bullet",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_SniperRifle.SingleCrit",
+        "empty": "Weapon_SniperRifle.ClipEmpty",
+        "reload": "Weapon_SniperRifle.WorldReload",
+        "single_shot": "Weapon_SniperRifle.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_sniper",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_sniper",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "1.5",
+      "WeaponType": "item1",
+      "anim_prefix": "shotgun",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "default_clip": "75",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Laser_Pointer",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_lunchbox": {
+    "names": [
+      "Lunchbox Consumables"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "AutoSwitchTo": "1",
+      "BuiltRightHanded": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {},
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pda",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pda",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "WeaponType": "item1",
+      "anim_prefix": "secondary",
+      "bucket": "1",
+      "bucket_position": "0",
+      "playermodel": "models/weapons/w_models/w_cigarette_case.mdl",
+      "primary_ammo": "TF_AMMO_GRENADES1",
+      "printname": "#TF_Weapon_LunchBox",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/v_models/v_pda_spy.mdl",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_lunchbox_drink": {
+    "names": [
+      "Bonk! Atomic Punch",
+      "Crit-a-Cola"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "AutoSwitchTo": "1",
+      "BuiltRightHanded": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {},
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pda",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pda",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "WeaponType": "item1",
+      "anim_prefix": "secondary",
+      "bucket": "1",
+      "bucket_position": "0",
+      "playermodel": "models/weapons/w_models/w_cigarette_case.mdl",
+      "primary_ammo": "TF_AMMO_GRENADES2",
+      "printname": "#TF_Weapon_LunchBox",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/v_models/v_pda_spy.mdl",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_mechanical_arm": {
+    "names": [
+      "Short Circuit"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "7",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_pistol",
+      "ProjectileType": "projectile_bullet",
+      "Range": "256",
+      "SoundData": {
+        "burst": "Weapon_Pistol.SingleCrit",
+        "empty": "Weapon_Pistol.ClipEmpty",
+        "reload": "Weapon_Pistol.WorldReload",
+        "single_shot": "Weapon_Pistol.Single"
+      },
+      "Spread": "0.04",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.15",
+      "WeaponType": "secondary",
+      "anim_prefix": "ac",
+      "bucket": "1",
+      "bucket_position": "0",
+      "primary_ammo": "TF_AMMO_METAL",
+      "printname": "#TF_Weapon_Mechanical_Arm",
+      "secondary_ammo": "None",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_medigun": {
+    "names": [
+      "Medi Gun"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "24",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashModel": "models/effects/sentry1_muzzle/sentry1_muzzle.mdl",
+      "MuzzleFlashModelDuration": "0.1",
+      "Range": "450",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "64"
+        },
+        "weapon": {
+          "file": "sprites/bucket_medigun_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_medigun_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.5",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "secondary",
+      "anim_prefix": "shotgun",
+      "bucket": "1",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Medigun",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_minigun": {
+    "names": [
+      "Miniguns"
+    ],
+    "options": [
+      "crosshair",
+      "shells"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_minigun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "4",
+      "Damage": "9",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_minigun",
+      "ProjectileType": "projectile_bullet",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Minigun.FireCrit",
+        "double_shot": "Weapon_Minigun.Fire",
+        "empty": "Weapon_Minigun.ClipEmpty",
+        "reload": "Weapon_Minigun.Reload",
+        "special1": "Weapon_Minigun.WindUp",
+        "special2": "Weapon_Minigun.WindDown",
+        "special3": "Weapon_Minigun.Spin"
+      },
+      "Spread": "0.08",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "64",
+          "width": "64",
+          "x": "64",
+          "y": "64"
+        },
+        "weapon": {
+          "file": "sprites/bucket_minigun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_minigun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.1",
+      "TracerEffect": "bullet_tracer01",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "primary",
+      "anim_prefix": "ac",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Minigun",
+      "secondary_ammo": "TF_AMMO_PRIMARY",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_particle_cannon": {
+    "names": [
+      "Cow Mangler 5000"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "90",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "BaseExplosionEffect.Sound",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "ProjectileType": "projectile_energy_ball",
+      "PunchAngle": "0.0",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_RPG.SingleCrit",
+        "single_shot": "Weapon_RPG.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "0.8",
+      "TimeIdleEmpty": "0.8",
+      "TimeReload": "0.83",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "4",
+      "default_clip": "4",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_FocusedWaveProjector",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_passtime_gun": {
+    "names": [
+      "PASS Time JACK"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "Damage": "60",
+      "DontDrop": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "SoundData": {
+        "burst": "Weapon_Wrench.MissCrit",
+        "melee_hit": "Rubber.ImpactHard",
+        "melee_hit_world": "Rubber.ImpactSoft",
+        "melee_miss": "Weapon_Wrench.Miss",
+        "special1": "Weapon_Wrench.HitBuilding_Success",
+        "special2": "Weapon_Wrench.HitBuilding_Failure"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_wrench",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_wrench",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "utility",
+      "anim_prefix": "ball",
+      "autoswitchto": "0",
+      "bucket": "0",
+      "bucket_position": "1",
+      "playermodel": "models/passtime/ball/passtime_ball.mdl",
+      "primary_ammo": "None",
+      "printname": "PASS Time",
+      "secondary_ammo": "None",
+      "viewmodel": "models/passtime/ball/passtime_ball.mdl",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_pep_brawler_blaster": {
+    "names": [
+      "Baby Face's Blaster"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BrassModel": "models/weapons/shells/shell_shotgun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_scattergun",
+      "ProjectileType": "projectile_bullet",
+      "PunchAngle": "3.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Scatter_Gun.SingleCrit",
+        "empty": "Weapon_Scatter_Gun.Empty",
+        "reload": "Weapon_Scatter_Gun.WorldReload",
+        "single_shot": "Weapon_Scatter_Gun.Single",
+        "special1": "Weapon_Scatter_Gun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_scatgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_scatgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "TracerEffect": "bullet_scattergun_tracer01",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Scattergun",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_pipebomblauncher": {
+    "names": [
+      "Stickybomb Launcher"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "explosion",
+      "playerExplosion"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "DamageRadius": "146",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "Weapon_Grenade_Pipebomb.Explode",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_pipelauncher",
+      "ProjectileType": "projectile_pipe_remote",
+      "PunchAngle": "3.0",
+      "SoundData": {
+        "burst": "Weapon_StickyBombLauncher.SingleCrit",
+        "reload": "Weapon_StickyBombLauncher.WorldReload",
+        "single_shot": "Weapon_StickyBombLauncher.Single",
+        "special2": "Player.UseDeny",
+        "special3": "Weapon_StickyBombLauncher.ModeSwitch"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pipelaunch",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pipelaunch",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.6",
+      "TimeIdle": "0.6",
+      "TimeIdleEmpty": "0.6",
+      "TimeReload": "0.67",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "secondary",
+      "anim_prefix": "pipe",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "8",
+      "damage": "120",
+      "default_clip": "8",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_StickybombLauncher",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_pistol": {
+    "names": [
+      "Pistol"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_pistol.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "15",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_pistol",
+      "ProjectileType": "projectile_bullet",
+      "Range": "4096",
+      "SoundData": {
+        "burst": "Weapon_Pistol.SingleCrit",
+        "empty": "Weapon_Pistol.ClipEmpty",
+        "reload": "Weapon_Pistol.WorldReload",
+        "single_shot": "Weapon_Pistol.Single"
+      },
+      "Spread": "0.04",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.15",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TracerEffect": "bullet_pistol_tracer01",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "secondary",
+      "anim_prefix": "ac",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "12",
+      "default_clip": "12",
+      "playermodel": "models/weapons/c_models/c_pistol/c_pistol.mdl",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Pistol",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_pistol/c_pistol.mdl",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_pistol_scout": {
+    "names": [
+      "Pistol"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_pistol.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "15",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_pistol",
+      "ProjectileType": "projectile_bullet",
+      "Range": "4096",
+      "SoundData": {
+        "burst": "Weapon_Pistol.SingleCrit",
+        "empty": "Weapon_Pistol.ClipEmpty",
+        "reload": "Weapon_Pistol.WorldReload",
+        "single_shot": "Weapon_Pistol.Single"
+      },
+      "Spread": "0.04",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_pistol",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.15",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TracerEffect": "bullet_pistol_tracer01",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "secondary",
+      "anim_prefix": "ac",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "12",
+      "default_clip": "12",
+      "playermodel": "models/weapons/c_models/c_pistol/c_pistol.mdl",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Pistol",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_pistol/c_pistol.mdl",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_raygun": {
+    "names": [
+      "Righteous Bison"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_energy_ring",
+      "PunchAngle": "2.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Shotgun.SingleCrit",
+        "empty": "Weapon_Shotgun.Empty",
+        "reload": "Weapon_Shotgun.WorldReload",
+        "single_shot": "Weapon_Shotgun.Single",
+        "special1": "Weapon_Shotgun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "secondary",
+      "anim_prefix": "shotgun",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Raygun",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_revolver": {
+    "names": [
+      "Revolver"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "tracers"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "40",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_revolver",
+      "ProjectileType": "projectile_bullet",
+      "Range": "4096",
+      "SoundData": {
+        "burst": "Weapon_Revolver.SingleCrit",
+        "empty": "Weapon_Revolver.ClipEmpty",
+        "reload": "Weapon_Revolver.WorldReload",
+        "single_shot": "Weapon_Revolver.Single"
+      },
+      "Spread": "0.025",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_revolver",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_revolver",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.5",
+      "TracerEffect": "bullet_pistol_tracer01",
+      "WeaponType": "secondary",
+      "anim_prefix": "ac",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Revolver",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_robot_arm": {
+    "names": [
+      "Gunslinger"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Wrench.MissCrit",
+        "melee_hit": "Weapon_Wrench.HitFlesh",
+        "melee_hit_world": "Weapon_Wrench.HitWorld",
+        "melee_miss": "Weapon_Wrench.Miss",
+        "special1": "Weapon_Wrench.HitBuilding_Success",
+        "special2": "Weapon_Wrench.HitBuilding_Failure"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_wrench",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_wrench",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "item2",
+      "anim_prefix": "wrench",
+      "bucket": "2",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "playermodel": "models/weapons/c_models/c_wrench/c_wrench.mdl",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_RobotArm",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_wrench/c_wrench.mdl",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_rocketlauncher": {
+    "names": [
+      "Rocket Launcher",
+      "Black Box",
+      "Rocket Jumper",
+      "Liberty Launcher",
+      "Original",
+      "Beggar's Bazooka"
+    ],
+    "options": [
+      "crosshair",
+      "explosion",
+      "playerExplosion"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "90",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "BaseExplosionEffect.Sound",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "ProjectileType": "projectile_rocket",
+      "PunchAngle": "0.0",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_RPG.SingleCrit",
+        "single_shot": "Weapon_RPG.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "0.8",
+      "TimeIdleEmpty": "0.8",
+      "TimeReload": "0.83",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "4",
+      "default_clip": "4",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_RocketLauncher",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_rocketlauncher_airstrike": {
+    "names": [
+      "Air Strike"
+    ],
+    "options": [
+      "crosshair",
+      "explosion",
+      "playerExplosion"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "90",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "BaseExplosionEffect.Sound",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "ProjectileType": "projectile_rocket",
+      "PunchAngle": "0.0",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_RPG.SingleCrit",
+        "single_shot": "Weapon_RPG.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "0.8",
+      "TimeIdleEmpty": "0.8",
+      "TimeReload": "0.83",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "4",
+      "default_clip": "4",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_RocketLauncher",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_rocketlauncher_directhit": {
+    "names": [
+      "Direct Hit"
+    ],
+    "options": [
+      "crosshair",
+      "explosion",
+      "playerExplosion"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "90",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "Weapon_RPG_DirectHit.Explode",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "ProjectileType": "projectile_rocket",
+      "PunchAngle": "0.0",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_RPG_DirectHit.SingleCrit",
+        "single_shot": "Weapon_RPG_DirectHit.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "0.8",
+      "TimeIdleEmpty": "0.8",
+      "TimeReload": "0.83",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "4",
+      "default_clip": "4",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_RocketLauncher",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_rocketlauncher_fireball": {
+    "names": [
+      "Dragon's Fury"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "90",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "BaseExplosionEffect.Sound",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_dragons_fury",
+      "ProjectileType": "tf_projectile_balloffire",
+      "PunchAngle": "1.5",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_RPG.SingleCrit",
+        "double_shot": "Weapon_FlameThrower.AirBurstAttack",
+        "single_shot": "Weapon_RPG.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "0.8",
+      "TimeIdleEmpty": "0.8",
+      "TimeReload": "0.83",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_RocketLauncher",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_rocketpack": {
+    "names": [
+      "Thermal Thruster"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "35",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_FireAxe.MissCrit",
+        "melee_hit": "Weapon_FireAxe.HitFlesh",
+        "melee_hit_world": "Weapon_FireAxe.HitWorld",
+        "melee_miss": "Weapon_FireAxe.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_fireaxe",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_fireaxe",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.5",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "default_clip": "2",
+      "playermodel": "models/weapons/c_models/c_rocketpack/c_rocketpack.mdl",
+      "primary_ammo": "TF_AMMO_GRENADES1",
+      "printname": "#TF_Weapon_RocketPack",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_rocketpack/c_rocketpack.mdl",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_scattergun": {
+    "names": [
+      "Scattergun",
+      "Force-a-Nature",
+      "Back Scatter"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BrassModel": "models/weapons/shells/shell_shotgun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_scattergun",
+      "ProjectileType": "projectile_bullet",
+      "PunchAngle": "3.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Scatter_Gun.SingleCrit",
+        "empty": "Weapon_Scatter_Gun.Empty",
+        "reload": "Weapon_Scatter_Gun.WorldReload",
+        "single_shot": "Weapon_Scatter_Gun.Single",
+        "special1": "Weapon_Scatter_Gun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_scatgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_scatgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "TracerEffect": "bullet_scattergun_tracer01",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Scattergun",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_sentry_revenge": {
+    "names": [
+      "Frontier Justice"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BrassModel": "models/weapons/shells/shell_shotgun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_bullet",
+      "PunchAngle": "3.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Shotgun.SingleCrit",
+        "empty": "Weapon_Shotgun.Empty",
+        "reload": "Weapon_Shotgun.WorldReload",
+        "single_shot": "Weapon_Shotgun.Single",
+        "special1": "Weapon_Shotgun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "TracerEffect": "bullet_shotgun_tracer01",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Shotgun",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_shotgun_building_rescue": {
+    "names": [
+      "Rescue Ranger"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "40",
+      "ExplosionEffect": "ExplosionCore_wall",
+      "ExplosionPlayerEffect": "ExplosionCore_MidAir",
+      "ExplosionSound": "BaseExplosionEffect.Sound",
+      "ExplosionWaterEffect": "ExplosionCore_MidAir_underwater",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "ProjectileType": "projectile_arrow",
+      "PunchAngle": "3.0",
+      "Range": "0",
+      "SoundData": {
+        "burst": "Weapon_Shotgun.SingleCrit",
+        "empty": "Weapon_Shotgun.Empty",
+        "reload": "Weapon_Shotgun.WorldReload",
+        "single_shot": "Weapon_Shotgun.Single",
+        "special1": "Weapon_Shotgun.Pump"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_rl",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "1.0",
+      "TimeReloadStart": "0.1",
+      "WeaponType": "primary",
+      "anim_prefix": "gl",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Shotgun_Building_Rescue",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_shotgun_hwg": {
+    "names": [
+      "Shotguns"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BrassModel": "models/weapons/shells/shell_shotgun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_bullet",
+      "PunchAngle": "2.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Shotgun.SingleCrit",
+        "empty": "Weapon_Shotgun.Empty",
+        "reload": "Weapon_Shotgun.WorldReload",
+        "single_shot": "Weapon_Shotgun.Single",
+        "special1": "Weapon_Shotgun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "TracerEffect": "bullet_shotgun_tracer01",
+      "WeaponType": "secondary",
+      "anim_prefix": "shotgun",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Shotgun",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_shotgun_primary": {
+    "names": [
+      "Shotgun",
+      "Widowmaker",
+      "Panic Attack"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BrassModel": "models/weapons/shells/shell_shotgun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_bullet",
+      "PunchAngle": "3.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Shotgun.SingleCrit",
+        "empty": "Weapon_Shotgun.Empty",
+        "reload": "Weapon_Shotgun.WorldReload",
+        "single_shot": "Weapon_Shotgun.Single",
+        "special1": "Weapon_Shotgun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "TracerEffect": "bullet_shotgun_tracer01",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Shotgun",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_shotgun_pyro": {
+    "names": [
+      "Shotguns"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BrassModel": "models/weapons/shells/shell_shotgun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_bullet",
+      "PunchAngle": "2.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Shotgun.SingleCrit",
+        "empty": "Weapon_Shotgun.Empty",
+        "reload": "Weapon_Shotgun.WorldReload",
+        "single_shot": "Weapon_Shotgun.Single",
+        "special1": "Weapon_Shotgun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "TracerEffect": "bullet_shotgun_tracer01",
+      "WeaponType": "secondary",
+      "anim_prefix": "shotgun",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Shotgun",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_shotgun_soldier": {
+    "names": [
+      "Shotguns"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BrassModel": "models/weapons/shells/shell_shotgun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_shotgun",
+      "ProjectileType": "projectile_bullet",
+      "PunchAngle": "2.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Shotgun.SingleCrit",
+        "empty": "Weapon_Shotgun.Empty",
+        "reload": "Weapon_Shotgun.WorldReload",
+        "single_shot": "Weapon_Shotgun.Single",
+        "special1": "Weapon_Shotgun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_shotgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "TracerEffect": "bullet_shotgun_tracer01",
+      "WeaponType": "secondary",
+      "anim_prefix": "shotgun",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_Shotgun",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_shovel": {
+    "names": [
+      "Shovel",
+      "Equalizer",
+      "Market Gardener",
+      "Disciplinary Action",
+      "Escape Plan",
+      "Pain Train"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Shovel.MissCrit",
+        "melee_hit": "Weapon_Shovel.HitFlesh",
+        "melee_hit_world": "Weapon_Shovel.HitWorld",
+        "melee_miss": "Weapon_Shovel.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_shovel",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_shovel",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "shovel",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Shovel",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_slap": {
+    "names": [
+      "Hot Hand"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "35",
+      "DontDrop": "1",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "Secondary_SmackDelay": "0.3",
+      "SmackDelay": "0.2",
+      "SoundData": {
+        "burst": "Weapon_Slap.SwingCrit",
+        "deploy": "Weapon_Slap.Draw",
+        "melee_miss": "Weapon_Slap.Swing"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_fists_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_fists_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "1.f",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "pipe",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Slap",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_smg": {
+    "names": [
+      "SMG"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_pistol.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "8",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_smg",
+      "ProjectileType": "projectile_bullet",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_SMG.SingleCrit",
+        "empty": "Weapon_SMG.ClipEmpty",
+        "reload": "Weapon_SMG.WorldReload",
+        "single_shot": "Weapon_SMG.Single"
+      },
+      "Spread": "0.025",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_smg",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_smg",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.1",
+      "TimeIdle": "10.0",
+      "TimeIdleEmpty": "1.0",
+      "TracerEffect": "bullet_pistol_tracer01",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "secondary",
+      "anim_prefix": "ac",
+      "bucket": "1",
+      "bucket_position": "0",
+      "clip_size": "25",
+      "default_clip": "25",
+      "playermodel": "models/weapons/c_models/c_smg/c_smg.mdl",
+      "primary_ammo": "TF_AMMO_SECONDARY",
+      "printname": "#TF_Weapon_SMG",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_smg/c_smg.mdl",
+      "weight": "2"
+    }
+  },
+  "tf_weapon_sniperrifle": {
+    "names": [
+      "Sniper Rifle",
+      "Sydney Sleeper",
+      "Machina",
+      "Hitman's Heatmaker",
+      "AWPer Hand"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "scopedCrosshair"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_sniperrifle.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "4",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_sniperrifle",
+      "ProjectileType": "projectile_bullet",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_SniperRifle.SingleCrit",
+        "empty": "Weapon_SniperRifle.ClipEmpty",
+        "reload": "Weapon_SniperRifle.WorldReload",
+        "single_shot": "Weapon_SniperRifle.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_sniper",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_sniper",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "zoom": null
+      },
+      "TimeFireDelay": "1.5",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "default_clip": "75",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_SniperRifle",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_sniperrifle_classic": {
+    "names": [
+      "Classic"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "scopedCrosshair"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_sniperrifle.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "4",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_sniperrifle",
+      "ProjectileType": "projectile_bullet",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_SniperRifle.SingleCrit",
+        "empty": "Weapon_SniperRifle.ClipEmpty",
+        "reload": "Weapon_SniperRifle.WorldReload",
+        "single_shot": "Weapon_SniperRifle.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_sniper",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_sniper",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "zoom": null
+      },
+      "TimeFireDelay": "1.5",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "default_clip": "75",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_SniperRifle",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_sniperrifle_decap": {
+    "names": [
+      "Bazaar Bargain"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "scopedCrosshair"
+    ],
+    "script": {
+      "BrassModel": "models/weapons/shells/shell_sniperrifle.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "4",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_sniperrifle",
+      "ProjectileType": "projectile_bullet",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_SniperRifle.SingleCrit",
+        "empty": "Weapon_SniperRifle.ClipEmpty",
+        "reload": "Weapon_SniperRifle.WorldReload",
+        "single_shot": "Weapon_SniperRifle.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "64",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_sniper",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_sniper",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "zoom": null
+      },
+      "TimeFireDelay": "1.5",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "default_clip": "75",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_SniperRifle",
+      "secondary_ammo": "None",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_soda_popper": {
+    "names": [
+      "Soda Popper"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash",
+      "shells",
+      "tracers"
+    ],
+    "script": {
+      "AmmoPerShot": "1",
+      "BrassModel": "models/weapons/shells/shell_shotgun.mdl",
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "10",
+      "Damage": "6",
+      "DoInstantEjectBrass": "0",
+      "HasTeamSkins": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_scattergun",
+      "ProjectileType": "projectile_bullet",
+      "PunchAngle": "3.0",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_Scatter_Gun.SingleCrit",
+        "empty": "Weapon_Scatter_Gun.Empty",
+        "reload": "Weapon_Scatter_Gun.WorldReload",
+        "single_shot": "Weapon_Scatter_Gun.Single",
+        "special1": "Weapon_Scatter_Gun.Pump"
+      },
+      "Spread": "0.0675",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_scatgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_scatgun",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.625",
+      "TimeIdle": "5.0",
+      "TimeIdleEmpty": "0.25",
+      "TimeReload": "0.5",
+      "TimeReloadStart": "0.1",
+      "TracerEffect": "bullet_scattergun_tracer01",
+      "WeaponType": "primary",
+      "anim_prefix": "shotgun",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "6",
+      "default_clip": "6",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_Scattergun",
+      "weight": "3"
+    }
+  },
+  "tf_weapon_spellbook": {
+    "names": [
+      "Fancy Spellbook"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "AutoSwitchTo": "0",
+      "BuiltRightHanded": "0",
+      "Damage": "5",
+      "DamageRadius": "200",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "ProjectileType": "projectile_throwable",
+      "SoundData": {
+        "burst": "Weapon_Machete.MissCrit",
+        "melee_hit": "Weapon_Machete.HitFlesh",
+        "melee_hit_world": "Weapon_Machete.HitWorld",
+        "melee_miss": "Weapon_Machete.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_machete",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_machete",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.6",
+      "TimeIdle": "0.5",
+      "WeaponType": "item1",
+      "anim_prefix": "pj",
+      "bucket": "5",
+      "bucket_position": "1",
+      "clip_size": "-1",
+      "default_clip": "1",
+      "playermodel": "models/workshop/weapons/c_models/c_madmilk/c_madmilk.mdl",
+      "primary_ammo": "TF_AMMO_GRENADES3",
+      "printname": "#TF_Weapon_Throwable",
+      "secondary_ammo": "None",
+      "viewmodel": "models/workshop/weapons/c_models/c_madmilk/c_madmilk.mdl",
+      "weight": "5"
+    }
+  },
+  "tf_weapon_stickbomb": {
+    "names": [
+      "Ullapool Caber"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "55",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Bottle.MissCrit",
+        "melee_hit": "Weapon_Bottle.HitFlesh",
+        "melee_hit_world": "Weapon_Bottle.HitWorld",
+        "melee_miss": "Weapon_Bottle.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bottle_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bottle_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "bottle",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_StickBomb",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_sword": {
+    "names": [
+      "Swords"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Bottle.MissCrit",
+        "melee_hit": "Weapon_Bottle.HitFlesh",
+        "melee_hit_world": "Weapon_Bottle.HitWorld",
+        "melee_miss": "Weapon_Bottle.Miss"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_bottle_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_bottle_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "bottle",
+      "bucket": "2",
+      "bucket_position": "0",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Sword",
+      "secondary_ammo": "None",
+      "weight": "1"
+    }
+  },
+  "tf_weapon_syringegun_medic": {
+    "names": [
+      "Syringe Gun",
+      "Blutsauger",
+      "Overdose"
+    ],
+    "options": [
+      "crosshair",
+      "muzzleFlash"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "BulletsPerShot": "1",
+      "Damage": "10",
+      "HasTeamSkins_Viewmodel": "1",
+      "HasTeamSkins_Worldmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MuzzleFlashParticleEffect": "muzzle_syringe",
+      "ProjectileType": "projectile_syringe",
+      "Range": "8192",
+      "SoundData": {
+        "burst": "Weapon_SyringeGun.SingleCrit",
+        "empty": "Weapon_SyringeGun.ClipEmpty",
+        "reload": "Weapon_SyringeGun.WorldReload",
+        "single_shot": "Weapon_SyringeGun.Single"
+      },
+      "Spread": "0.0",
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon": {
+          "file": "sprites/bucket_syrgun_red",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_syrgun_blue",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.1",
+      "UseRapidFireCrits": "1",
+      "WeaponType": "primary",
+      "anim_prefix": "ac",
+      "bucket": "0",
+      "bucket_position": "0",
+      "clip_size": "40",
+      "default_clip": "40",
+      "primary_ammo": "TF_AMMO_PRIMARY",
+      "printname": "#TF_Weapon_SyringeGun",
+      "secondary_ammo": "None",
+      "weight": "4"
+    }
+  },
+  "tf_weapon_wrench": {
+    "names": [
+      "Wrench"
+    ],
+    "options": [
+      "crosshair"
+    ],
+    "script": {
+      "BuiltRightHanded": "0",
+      "Damage": "65",
+      "HasTeamSkins_Viewmodel": "1",
+      "ITEM_FLAG_NOITEMPICKUP": "1",
+      "MeleeWeapon": "1",
+      "SoundData": {
+        "burst": "Weapon_Wrench.MissCrit",
+        "melee_hit": "Weapon_Wrench.HitFlesh",
+        "melee_hit_world": "Weapon_Wrench.HitWorld",
+        "melee_miss": "Weapon_Wrench.Miss",
+        "special1": "Weapon_Wrench.HitBuilding_Success",
+        "special2": "Weapon_Wrench.HitBuilding_Failure"
+      },
+      "TextureData": {
+        "ammo": {
+          "file": "sprites/a_icons1",
+          "height": "15",
+          "width": "73",
+          "x": "55",
+          "y": "60"
+        },
+        "autoaim": {
+          "file": "sprites/crosshairs",
+          "height": "24",
+          "width": "24",
+          "x": "0",
+          "y": "48"
+        },
+        "crosshair": {
+          "file": "sprites/crosshairs",
+          "height": "32",
+          "width": "32",
+          "x": "32",
+          "y": "32"
+        },
+        "weapon": {
+          "file": "sprites/bucket_wrench",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        },
+        "weapon_s": {
+          "file": "sprites/bucket_wrench",
+          "height": "128",
+          "width": "200",
+          "x": "0",
+          "y": "0"
+        }
+      },
+      "TimeFireDelay": "0.8",
+      "TimeIdle": "5.0",
+      "WeaponType": "melee",
+      "anim_prefix": "wrench",
+      "bucket": "2",
+      "bucket_position": "0",
+      "clip_size": "-1",
+      "playermodel": "models/weapons/c_models/c_wrench/c_wrench.mdl",
+      "primary_ammo": "None",
+      "printname": "#TF_Weapon_Wrench",
+      "secondary_ammo": "None",
+      "viewmodel": "models/weapons/c_models/c_wrench/c_wrench.mdl",
+      "weight": "1"
+    }
+  }
+}

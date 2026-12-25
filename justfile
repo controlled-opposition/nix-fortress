@@ -30,7 +30,7 @@ fix: fetch && fmt
 
 # Build the module tests
 test:
-    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig ./dev#checks.x86_64-linux.weapons ./dev#checks.x86_64-linux.binds --no-link --print-build-logs
+    nix build ./dev#checks.x86_64-linux.module ./dev#checks.x86_64-linux.mastercomfig ./dev#checks.x86_64-linux.weapons ./dev#checks.x86_64-linux.binds ./dev#checks.x86_64-linux.settings --no-link --print-build-logs
 
 # Run lint and all flake checks
 check: lint
@@ -47,6 +47,10 @@ update-mastercomfig:
 # Update the stock weapon scripts and crosshair images
 update-weapons:
     update-weapons
+
+# Update the settings from the Advanced Options menu
+update-settings:
+    update-settings
 
 [private]
 fetch:

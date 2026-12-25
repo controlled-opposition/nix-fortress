@@ -29,6 +29,47 @@ Then import the module in your Home Manager configuration:
 
 See [`modules/home.nix`](./modules/home.nix) for all options.
 
+### Settings
+
+```nix
+programs.tf2.settings = {
+  cl_autoreload = true;
+  hud_combattext = true;
+  viewmodel_fov = 70;
+  sensitivity = 1.5;
+};
+```
+
+Settings use the names from the game's console, and their values are checked when you rebuild. [`settings.json`](./modules/settings/settings.json) lists them all: most of the Advanced Options menu, plus field of view and mouse sensitivity. Settings that a mastercomfig module controls are left to that module. For anything else, use `cfg`.
+
+The game saves settings in its own `config.cfg`, so a setting you remove from Nix keeps its last value.
+
+### Hit and kill sounds
+
+```nix
+programs.tf2 = {
+  hitSound = {
+    enable = true;
+    sound = ./hitsound.wav;
+    volume = 0.8;
+    pitch = {
+      lowDamage = 100;
+      highDamage = 50;
+    };
+  };
+  killSound = {
+    enable = true;
+    sound = "retro";
+  };
+};
+```
+
+`sound` is one of the game's [own sounds](./modules/sounds/names.nix) or a 16-bit WAV file with a sample rate of 44100, 22050 or 11025 Hz. The format is not checked. To convert another file, run:
+
+```sh
+ffmpeg -i input.mp3 -ar 44100 -c:a pcm_s16le hitsound.wav
+```
+
 ### mastercomfig
 
 ```nix
@@ -43,7 +84,7 @@ programs.tf2 = {
 };
 ```
 
-Presets, addons and module levels are checked when you rebuild. Set a module to `custom` to stop mastercomfig from changing its settings. Your own `autoexec` and class configs need the `overrides/` prefix. See [`modules/mastercomfig/options.nix`](./modules/mastercomfig/options.nix) for all options.
+Presets, addons and module levels are checked when you rebuild. Set a module to `custom` to stop mastercomfig from changing its settings. Your own `autoexec` and class configs need the `overrides/` prefix. Options such as `settings` run after `overrides/autoexec`, so they win if both set the same thing. See [`modules/mastercomfig/options.nix`](./modules/mastercomfig/options.nix) for all options.
 
 ### Weapons and crosshairs
 

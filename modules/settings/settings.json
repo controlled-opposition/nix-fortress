@@ -1,0 +1,278 @@
+{
+  "cl_autoreload": {
+    "description": "Automatically reload weapons when you're not firing. If set, you'll automatically reload your weapon whenever you're not firing, if the weapon needs reloading and you have ammo.",
+    "type": "boolean"
+  },
+  "cl_autorezoom": {
+    "description": "SNIPER: Sniper rifle will re-zoom after firing a zoomed shot. If set, the Sniper's sniper rifle will automatically zoom back in after it reloads, if you were zoomed in when you shot.",
+    "type": "boolean"
+  },
+  "cl_flipviewmodels": {
+    "description": "Flip viewmodels. If set, the first person view of your active weapon will be drawn on the left hand side of the screen, instead of the right.",
+    "type": "boolean"
+  },
+  "cl_hud_minmode": {
+    "description": "Enable Minimal HUD. Minimal HUD mode uses a smaller, denser HUD so that you can see more. Some explanatory information is removed as well, so you should be familiar with the standard HUD before you turn on Minimal HUD.",
+    "type": "boolean"
+  },
+  "cl_spec_carrieditems": {
+    "description": "Show non-standard items on spectated player. If set, you'll be shown the loadout items being used by the player you're spectating.",
+    "type": "boolean"
+  },
+  "cl_steamscreenshots": {
+    "description": "If set, screenshots will automatically be saved to Steam.",
+    "type": "boolean"
+  },
+  "cl_use_tournament_specgui": {
+    "description": "Use advanced spectator HUD in tournament mode. The Advanced Spectator HUD is used in tournament mode only, and is designed to show you more information in 6 v 6 matches.",
+    "type": "boolean"
+  },
+  "ds_autodelete": {
+    "description": "Auto-delete recordings. Auto-delete recordings with no associated bookmark or kill streak events.",
+    "type": "boolean"
+  },
+  "ds_dir": {
+    "description": "Folder to be used. This folder will be used for the demo recordings and associated demo support files. The folder must be under the game directory.",
+    "type": "string"
+  },
+  "ds_enable": {
+    "choices": {
+      "0": "Manual",
+      "1": "Auto-Record Competitive Matches",
+      "2": "Auto-Record All Matches",
+      "3": "Auto-Record Tournament Matches"
+    },
+    "description": "Recording Mode. Manual vs. Auto-Record. When set to Manual, recordings can be started/stopped using the ds_record/ds_stop commands. Auto-Record can be set to All matches, Competitive matches, and Tournament matches (servers using mp_tournament).",
+    "type": "choice"
+  },
+  "ds_kill_delay": {
+    "description": "Max time between kills. This is the maximum time between kills before the killstreak count is reset to zero.",
+    "max": 1000,
+    "min": 5,
+    "type": "integer"
+  },
+  "ds_log": {
+    "description": "Log events. If set, all events are logged to the general _events.txt file and to a specific .json file that contains the events for each associated .dem file.",
+    "type": "boolean"
+  },
+  "ds_min_streak": {
+    "description": "Min killstreak count. This is the minimum killstreak count before the killstreaks are logged.",
+    "max": 1000,
+    "min": 2,
+    "type": "integer"
+  },
+  "ds_notify": {
+    "choices": {
+      "0": "Console only",
+      "1": "Console and chat window",
+      "2": "Console and HUD"
+    },
+    "description": "Location of the in-game notifications.",
+    "type": "choice"
+  },
+  "ds_prefix": {
+    "description": "Filename prefix. This string will be used to prefix the files that are created.",
+    "type": "string"
+  },
+  "ds_screens": {
+    "description": "Auto-save a scores screenshot at the end of a match.",
+    "type": "boolean"
+  },
+  "ds_sound": {
+    "description": "Play sounds for start/stop events.",
+    "type": "boolean"
+  },
+  "fov_desired": {
+    "description": "Field of view.",
+    "max": 90,
+    "min": 20,
+    "type": "number"
+  },
+  "hud_classautokill": {
+    "description": "Suicide after choosing a player class. If set, then you'll immediately kill yourself whenever you change class while out in the field. If unset, you'll change to your new class the next time you respawn.",
+    "type": "boolean"
+  },
+  "hud_combattext": {
+    "description": "Display damage done as text over your target. If set, you'll see damage amounts appear over the heads of enemies whenever you damage them.",
+    "type": "boolean"
+  },
+  "hud_combattext_batching": {
+    "description": "Accumulate combat text damage events into a single number. If set, and using the Combat Text option, consecutive damage done to the same target will be added together into a single number.",
+    "type": "boolean"
+  },
+  "hud_combattext_blue": {
+    "description": "Combat Text Blue Channel (Default: 0). Change the color of text that appears over your target's head.",
+    "max": 255,
+    "min": 0,
+    "type": "integer"
+  },
+  "hud_combattext_doesnt_block_overhead_text": {
+    "description": "Damage text doesn't prevent overhead effects (e.g. \"CRIT!\"). If set, damage text won't prevent bonus-effect text from appearing above players' heads as well. (e.g. \"CRIT!\").",
+    "type": "boolean"
+  },
+  "hud_combattext_green": {
+    "description": "Combat Text Green Channel (Default: 0). Change the color of text that appears over your target's head.",
+    "max": 255,
+    "min": 0,
+    "type": "integer"
+  },
+  "hud_combattext_red": {
+    "description": "Combat Text Red Channel (Default: 255). Change the color of text that appears over your target's head.",
+    "max": 255,
+    "min": 0,
+    "type": "integer"
+  },
+  "hud_fastswitch": {
+    "description": "Fast weapon switch. If set, you can change weapons without using the weapon selection menu.",
+    "type": "boolean"
+  },
+  "hud_freezecamhide": {
+    "description": "Hide HUD during freezecam screenshots. If set, the HUD will be hidden during freezecam screenshots.",
+    "type": "boolean"
+  },
+  "hud_medicautocallers": {
+    "description": "MEDIC: Injured teammates automatically call out. If set, you'll receive an automatic request for assistance from any nearby teammates when their health falls below a threshold.",
+    "type": "boolean"
+  },
+  "hud_medicautocallersthreshold": {
+    "description": "MEDIC: Auto-call Health percentage. The threshold at which your teammates will automatically request assistance.",
+    "max": 99,
+    "min": 10,
+    "type": "number"
+  },
+  "hud_medichealtargetmarker": {
+    "description": "MEDIC: Display a marker over the player you are healing. If set, a marker will be displayed above the friendly target that you're currently healing with your medigun.",
+    "type": "boolean"
+  },
+  "hud_takesshots": {
+    "description": "If set, you'll automatically have a screenshot taken of the final scoreboard at the end of every map you play.",
+    "type": "boolean"
+  },
+  "m_rawinput": {
+    "description": "Read the mouse directly, which ignores the system's mouse settings.",
+    "type": "boolean"
+  },
+  "replay_enableeventbasedscreenshots": {
+    "description": "Take event-based screenshots during replays. If set, screenshots will automatically be taken, during replays, whenever something interesting happens (you kill an enemy, you deploy an ÜberCharge, etc). On some graphics cards this can cause rendering hitches.",
+    "type": "boolean"
+  },
+  "replay_maxscreenshotsperreplay": {
+    "description": "Max screenshots per replay. If event-based screenshots are enabled, this is the maximum number of screenshots that'll be taken for a single replay.",
+    "max": 1000,
+    "min": 1,
+    "type": "integer"
+  },
+  "replay_mintimebetweenscreenshots": {
+    "description": "Min time between screenshots. If event-based screenshots are enabled, this is the minimum amount of time after one is taken before another is taken (in seconds).",
+    "max": 1000,
+    "min": 1,
+    "type": "integer"
+  },
+  "replay_postdeathrecordtime": {
+    "description": "Post-death replay record time. This is the amount of time, in seconds, to continue recording your replay after you've died.",
+    "max": 10,
+    "min": 0,
+    "type": "number"
+  },
+  "replay_screenshotresolution": {
+    "description": "Take high-resolution replay screenshots. If set, replay screenshots will be taken in high resolution. On some graphics cards this can cause rendering hitches.",
+    "type": "boolean"
+  },
+  "sb_close_browser_on_connect": {
+    "description": "Close the server browser after connecting to a server.",
+    "type": "boolean"
+  },
+  "sensitivity": {
+    "description": "Mouse sensitivity.",
+    "max": 10000000,
+    "min": 0.0001,
+    "type": "number"
+  },
+  "tf_colorblindassist": {
+    "description": "Turn on colorblind mode. If set, several in-game effects that are harder for colorblind players to see will use alternate, more visible effects.",
+    "type": "boolean"
+  },
+  "tf_hud_no_crosshair_on_scope_zoom": {
+    "description": "SNIPER: Hide crosshair when zoomed in. If set, when zoomed in with any sniper rifles, the default and custom crosshairs will automatically disappear leaving only the rifle targeting laser.",
+    "type": "boolean"
+  },
+  "tf_hud_target_id_disable_floating_health": {
+    "description": "TargetID - Disable Floating HealthBar. If set, places TargetID HealthBar inside the character nameplate.",
+    "type": "boolean"
+  },
+  "tf_medigun_autoheal": {
+    "description": "MEDIC: Medigun continues healing without holding down fire button. If set, your Medic's medigun will stay locked onto your heal target until you press the fire button again. If unset, you'll be required to hold the button down to keep the medigun locked on.",
+    "type": "boolean"
+  },
+  "tf_remember_activeweapon": {
+    "description": "Remember the active weapon between lives. If set, you'll respawn holding the same weapon you were holding when you died (assuming you still have it equipped in your loadout).",
+    "type": "boolean"
+  },
+  "tf_remember_lastswitched": {
+    "description": "Remember the 'previous weapon' between lives. If set, respawning won't affect the weapon you'll switch to when you hit your 'previous weapon' key. If unset, your 'previous weapon' will always be set to be your secondary weapon when you respawn.",
+    "type": "boolean"
+  },
+  "tf_replay_pyrovision": {
+    "description": "Replays are viewed from the eyes of a Pyro. If set, replays are viewed with Pyrovision enabled.",
+    "type": "boolean"
+  },
+  "tf_respawn_on_loadoutchanges": {
+    "description": "Automatically respawn after loadout changes in respawn zones. If set, then you'll respawn immediately whenever you change your loadout while inside a respawn zone. If unset, your loadout changes will take effect the next time you respawn.",
+    "type": "boolean"
+  },
+  "tf_scoreboard_alt_class_icons": {
+    "description": "Display alternate class icons on the scoreboard.",
+    "type": "boolean"
+  },
+  "tf_scoreboard_mouse_mode": {
+    "choices": {
+      "0": "Never",
+      "1": "Always",
+      "2": "After a click"
+    },
+    "description": "Enable mouse input on the scoreboard.",
+    "type": "choice"
+  },
+  "tf_scoreboard_ping_as_text": {
+    "description": "Display ping values as text on the scoreboard.",
+    "type": "boolean"
+  },
+  "tf_simple_disguise_menu": {
+    "description": "SPY: Enable Concise Disguise Menu. The Concise Disguise Menu for the Spy is an alternate menu that requires more keypresses in the disguising process, but only uses the number keys 1 through 4.",
+    "type": "boolean"
+  },
+  "tf_sniper_fullcharge_bell": {
+    "description": "Play a sound when the Sniper rifle is fully charged. If set, the Sniper rifle will automatically play a sound when fully charged.",
+    "type": "boolean"
+  },
+  "tf_spectate_pyrovision": {
+    "description": "When Spectating, view world from the eyes of a Pyro. If set, world will be viewed under Pyrovision when spectating.",
+    "type": "boolean"
+  },
+  "tf_spectator_target_location": {
+    "choices": {
+      "0": "Default",
+      "1": "Bottom Left Corner",
+      "2": "Bottom Center",
+      "3": "Bottom Right Corner"
+    },
+    "description": "Spectator Target ID Location.",
+    "type": "choice"
+  },
+  "tf_use_min_viewmodels": {
+    "description": "Use minimized viewmodels. If set, the first person view of your active weapon will be drawn using minimal screen space.",
+    "type": "boolean"
+  },
+  "viewmodel_fov": {
+    "description": "Viewmodel field of view. The Field-of-View to use when drawing the first person view of your active weapon. Larger values will make the weapon smaller onscreen.",
+    "max": 179.9,
+    "min": 0.1,
+    "type": "number"
+  },
+  "zoom_sensitivity_ratio": {
+    "description": "Mouse sensitivity while zoomed in, as a multiple of `sensitivity`.",
+    "max": 100,
+    "min": 0,
+    "type": "number"
+  }
+}

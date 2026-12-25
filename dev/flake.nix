@@ -46,6 +46,7 @@
         mastercomfig = mkHome ./mastercomfig-home.nix;
         weapons = mkHome ./weapons-home.nix;
         binds = mkHome ./binds-home.nix;
+        settings = mkHome ./settings-home.nix;
       };
     in
     {
@@ -68,6 +69,7 @@
         mastercomfig = mkTest ./mastercomfig-test.nix homeConfigurations.mastercomfig;
         weapons = mkTest ./weapons-test.nix homeConfigurations.weapons;
         binds = mkTest ./binds-test.nix homeConfigurations.binds;
+        settings = mkTest ./settings-test.nix homeConfigurations.settings;
 
         lint = pkgs.runCommand "check-lint" { nativeBuildInputs = [ tools.strict-nib ]; } ''
           cd ${nix-fortress}

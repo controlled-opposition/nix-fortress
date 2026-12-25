@@ -16,7 +16,11 @@ let
   ) cfg.custom;
 in
 {
-  imports = [ ./mastercomfig ];
+  imports = [
+    ./mastercomfig
+    ./settings
+    ./sounds
+  ];
 
   options.programs.tf2 = {
     enable = lib.options.mkEnableOption "declarative Team Fortress 2 configuration";

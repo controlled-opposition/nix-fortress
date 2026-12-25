@@ -36,4 +36,15 @@
     runtimeEnv.WEAPON_DATA = ./weapon-data.py;
     text = builtins.readFile ./update-weapons.sh;
   };
+
+  update-settings = pkgs.writeShellApplication {
+    name = "update-settings";
+    runtimeInputs = [
+      pkgs.git
+      pkgs.jq
+      pkgs.python3Minimal
+    ];
+    runtimeEnv.SETTINGS_DATA = ./settings-data.py;
+    text = builtins.readFile ./update-settings.sh;
+  };
 }

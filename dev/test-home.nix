@@ -8,6 +8,7 @@
 
   programs.tf2 = {
     enable = true;
+    settings.fov_desired = 80;
     cfg = {
       autoexec = "fov_desired 90";
       "overrides/autoexec" = "cl_autoreload 1";

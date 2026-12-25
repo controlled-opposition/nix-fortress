@@ -10,9 +10,9 @@ let
   moduleOption =
     name: values:
     lib.options.mkOption {
-      type = lib.types.nullOr (lib.types.enum values);
+      type = lib.types.nullOr (lib.types.enum (lib.lists.unique (values ++ [ "custom" ])));
       default = null;
-      description = "Level of the `${name}` module. Leave it null to follow the preset.";
+      description = "Level of the `${name}` module. `custom` leaves its settings to you, and null follows the preset.";
     };
 in
 {

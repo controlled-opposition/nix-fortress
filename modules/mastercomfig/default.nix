@@ -8,6 +8,7 @@ let
   inherit (config.programs) tf2;
   cfg = tf2.mastercomfig;
   release = lib.trivial.importJSON ./release.json;
+  levels = lib.trivial.importJSON ./levels.json;
 
   fetch =
     name:
@@ -19,11 +20,14 @@ let
   packageNames = [ "base" ] ++ map (addon: "addon-${addon}") cfg.addons;
   setModules = lib.attrsets.filterAttrs (_: level: level != null) cfg.modules;
 
+  # An empty alias stops mastercomfig from running a module that has no `custom` level.
+  aliased = lib.attrsets.filterAttrs (_: known: !builtins.elem "custom" known) levels;
+  customLines = builtins.mapAttrs (name: _: { custom = "alias ${name}"; }) aliased;
+  moduleLine = name: level: customLines.${name}.${level} or "${name}=${level}";
+
   cfgFiles = {
     "overrides/setup_hook" = "preset=${cfg.preset}";
-    "overrides/modules" = lib.strings.concatLines (
-      lib.attrsets.mapAttrsToList (name: level: "${name}=${level}") setModules
-    );
+    "overrides/modules" = lib.strings.concatLines (lib.attrsets.mapAttrsToList moduleLine setModules);
     "app/addons" = lib.strings.concatMapStrings (addon: "exec addons/${addon}.cfg\n") cfg.addons;
   };
 

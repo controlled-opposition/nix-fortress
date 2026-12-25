@@ -43,7 +43,7 @@ programs.tf2 = {
 };
 ```
 
-Presets, addons and module levels are checked when you rebuild. Your own `autoexec` and class configs need the `overrides/` prefix. If you have a `tf/custom/comfig-custom` folder from the mastercomfig app, delete its `cfg/app/addons.cfg`, which would take priority over `addons`. See [`modules/mastercomfig/options.nix`](./modules/mastercomfig/options.nix) for all options.
+Presets, addons and module levels are checked when you rebuild. Set a module to `custom` to stop mastercomfig from changing its settings. Your own `autoexec` and class configs need the `overrides/` prefix. If you have a `tf/custom/comfig-custom` folder from the mastercomfig app, delete its `cfg/app/addons.cfg`, which would take priority over `addons`. See [`modules/mastercomfig/options.nix`](./modules/mastercomfig/options.nix) for all options.
 
 ## Development
 

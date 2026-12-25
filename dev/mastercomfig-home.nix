@@ -18,6 +18,8 @@
       modules = {
         gibs = "off";
         fpscap = "1000";
+        ragdolls = "custom";
+        snapshot_buffer = "custom";
       };
     };
   };

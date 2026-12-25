@@ -9,7 +9,7 @@ pkgs.runCommand "mastercomfig-test" { } ''
 
   cd nix-fortress/cfg
   diff overrides/setup_hook.cfg <(printf 'preset=high')
-  diff overrides/modules.cfg <(printf 'fpscap=1000\ngibs=off\n')
+  diff overrides/modules.cfg <(printf 'fpscap=1000\ngibs=off\nalias ragdolls\nsnapshot_buffer=custom\n')
   diff app/addons.cfg <(printf 'exec addons/flat-mouse.cfg\nexec addons/no-tutorial.cfg\n')
   diff overrides/autoexec.cfg <(printf 'fov_desired 90')
 

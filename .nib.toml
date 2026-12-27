@@ -3,3 +3,13 @@
 [lint]
 select = ["all"]
 unsafe-fixes = true
+
+[eval]
+configurations = [
+  "binds",
+  "hud",
+  "mastercomfig",
+  "settings",
+  "test",
+  "weapons",
+]
